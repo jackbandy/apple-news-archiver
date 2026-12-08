@@ -1,0 +1,88 @@
+{
+  "run_time": "2026-12-08 10:01:35",
+  "story_count": 7,
+  "stories": [
+    {
+      "link": "https://apple.news/AJxF9CL_EShq_mFJu8hANLA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-08 10:01:35",
+      "pub_time": "",
+      "publication": "Los Angeles Times",
+      "author": "",
+      "headline": "Convicted California arsonist sentenced to 34 years to life in prison",
+      "article_headline": "Convicted California arsonist sentenced to 34 years to life in prison"
+    },
+    {
+      "link": "https://apple.news/AcEfkM46US-Oer4NFlSHOzw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-08 10:01:35",
+      "pub_time": "",
+      "publication": "Military Times",
+      "author": "",
+      "headline": "Thomas Begay, one of the last surviving Navajo code talkers, dies",
+      "article_headline": "Thomas Begay, one of the last surviving Navajo code talkers, dies"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "popular",
+      "run_time": "2026-12-08 10:01:35",
+      "pub_time": "",
+      "publication": "Gathered",
+      "author": "",
+      "headline": "The deadliest cancer in the world: the symptom most people miss",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "popular",
+      "run_time": "2026-12-08 10:01:35",
+      "pub_time": "",
+      "publication": "Outside",
+      "author": "",
+      "headline": "A Mother of 4 Vanished on a Mountain. 19 Years Later, They Found Her Camera Next to Her Remains. Its Last Photos Tell Why., Ted Katauskas",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 10:01:35",
+      "pub_time": "2026-12-03 10:08:50",
+      "publication": "Entertainment Weekly",
+      "author": "Marina Watts",
+      "headline": "Kyle Kennedy’s official cause of death revealed",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 10:01:35",
+      "pub_time": "",
+      "publication": "Grazia",
+      "author": "",
+      "headline": "Leonardo DiCaprio horrifically mocked for his appearance by popular star over new pictures – it’s vile",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 10:01:35",
+      "pub_time": "2026-12-02 10:08:50",
+      "publication": "Entertainment Weekly",
+      "author": "Shelby Stivale",
+      "headline": "Married Fox Sports sideline reporter speaks out after going viral for a video of Tom Brady touching her leg on Thanksgiving",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
