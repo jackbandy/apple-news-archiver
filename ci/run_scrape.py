@@ -9,7 +9,7 @@ adjustments, leaving get_stories.py itself unchanged:
    News relaunches on a fresh simulator and cover the feed.
 2. Scroll with a short press before the drag. The scraper's swipe holds for
    1 s first, which on the runner reads as a long-press and never scrolls.
-3. Save screenshots after the first long-presses to ci_debug/.
+3. Save a screenshot of the feed when collection starts to ci_debug/.
 4. Stop scrolling the home page after SCRAPE_SOFT_SECONDS (default 900)
    and save the stories found so far. get_stories.py's own limit
    (MAX_RUN_SECONDS) exits without saving anything, and a scrape on a
@@ -32,13 +32,10 @@ from selenium.webdriver.common.actions.pointer_input import PointerInput  # noqa
 from selenium.webdriver.common.actions import interaction  # noqa: E402
 
 import get_stories  # noqa: E402
-import util.gestures  # noqa: E402
 import warm_up  # noqa: E402
 
 _start_driver = get_stories.start_driver
-_long_press = util.gestures.long_press
 _driver = {}
-_presses = {'n': 0}
 
 
 def start_driver(**kwargs):
@@ -61,13 +58,6 @@ def swipe(driver, from_x, from_y, to_x, to_y, duration=1.0):
     actions.w3c_actions.pointer_action.pause(0.05)
     actions.w3c_actions.pointer_action.release()
     actions.perform()
-
-
-def long_press(driver, x, y, duration=1.5):
-    _long_press(driver, x, y, duration=duration)
-    _presses['n'] += 1
-    if _presses['n'] <= 2:
-        warm_up.dump(driver, 'scrape_longpress_{}'.format(_presses['n']))
 
 
 SOFT_SECONDS = int(os.environ.get('SCRAPE_SOFT_SECONDS', '900'))
@@ -98,7 +88,6 @@ get_stories.start_driver = start_driver
 get_stories.swipe = swipe
 get_stories.range = _range
 get_stories.MAX_RUN_SECONDS = HARD_SECONDS
-util.gestures.long_press = long_press
 
 if __name__ == '__main__':
     _run_start['t'] = time.time()
