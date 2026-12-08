@@ -14,7 +14,7 @@ adjustments, leaving get_stories.py itself unchanged:
    and save the stories found so far. get_stories.py's own limit
    (MAX_RUN_SECONDS) exits without saving anything, and a scrape on a
    hosted runner takes 9-15 minutes, so a slow runner lost the whole run.
-   That hard limit is raised to SCRAPE_HARD_SECONDS (default 1200) so the
+   That hard limit is raised to SCRAPE_HARD_SECONDS (default 1320) so the
    soft stop gets there first.
 '''
 import os
@@ -61,7 +61,7 @@ def swipe(driver, from_x, from_y, to_x, to_y, duration=1.0):
 
 
 SOFT_SECONDS = int(os.environ.get('SCRAPE_SOFT_SECONDS', '900'))
-HARD_SECONDS = int(os.environ.get('SCRAPE_HARD_SECONDS', '1200'))
+HARD_SECONDS = int(os.environ.get('SCRAPE_HARD_SECONDS', '1320'))
 _run_start = {'t': time.time()}
 _builtin_range = range
 
