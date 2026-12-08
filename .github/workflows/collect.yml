@@ -77,7 +77,10 @@ jobs:
       - name: Start Appium
         run: |
           mkdir -p logs
-          nohup appium --log-timestamp > logs/appium.log 2>&1 &
+          # Simulator boot on a hosted runner can exceed Appium's 2-minute default.
+          nohup appium --log-timestamp \
+            --default-capabilities '{"appium:simulatorStartupTimeout": 300000}' \
+            > logs/appium.log 2>&1 &
           for i in $(seq 1 30); do nc -z 127.0.0.1 4723 && exit 0; sleep 2; done
           echo "Appium did not start"; cat logs/appium.log; exit 1
 
