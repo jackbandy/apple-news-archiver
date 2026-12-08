@@ -1,13 +1,12 @@
 name: Collect Apple News stories
 
 # Runs the iPhone scraper (get_stories.py) on a GitHub-hosted macOS runner.
-# Each scheduled job scrapes every 20 minutes for about 5.5 hours, so four jobs
-# a day give roughly the same cadence as the old local cron (*/20).
-# Data is committed and pushed after every scrape.
+# One scheduled job per hour, one scrape per job. Data is committed and
+# pushed after the scrape.
 
 on:
   schedule:
-    - cron: '7 */6 * * *'   # 00:07, 06:07, 12:07, 18:07 UTC (only runs from the default branch)
+    - cron: '7 * * * *'   # hourly at :07 (only runs from the default branch)
   workflow_dispatch:
     inputs:
       scrapes:
@@ -30,10 +29,10 @@ permissions:
 jobs:
   collect:
     runs-on: macos-26
-    timeout-minutes: 355
+    timeout-minutes: 60
     env:
       TZ: America/Chicago
-      SCRAPES: ${{ github.event_name == 'schedule' && '16' || inputs.scrapes || '1' }}
+      SCRAPES: ${{ inputs.scrapes || '1' }}
       INTERVAL: ${{ inputs.interval_minutes || '20' }}
     steps:
       - uses: actions/checkout@v4
