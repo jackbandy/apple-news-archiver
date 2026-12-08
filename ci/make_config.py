@@ -91,6 +91,8 @@ def main():
         f.write("output_file = 'data_output/stories.csv'\n")
         # Visible window, as on the local Mac; headless touch input is less reliable.
         f.write('HEADLESS_SIMULATOR = False\n')
+        if os.environ.get('MAX_RUN_SECONDS'):
+            f.write('MAX_RUN_SECONDS = {}\n'.format(int(os.environ['MAX_RUN_SECONDS'])))
 
     for var in ('GITHUB_OUTPUT', 'GITHUB_ENV'):
         path = os.environ.get(var)

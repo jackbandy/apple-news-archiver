@@ -73,6 +73,9 @@ jobs:
 
       - name: Pick simulator and write config_real.py
         run: .venv/bin/python ci/make_config.py
+        env:
+          # Older images scrape slower than macos-26 and overrun the 15-minute default.
+          MAX_RUN_SECONDS: ${{ (inputs.runner || 'macos-26') != 'macos-26' && '1800' || '' }}
 
       - name: Build WebDriverAgent for the simulator
         run: |
