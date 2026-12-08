@@ -1,0 +1,115 @@
+name: Collect Apple News stories
+
+# Runs the iPhone scraper (get_stories.py) on a GitHub-hosted macOS runner.
+# One scheduled job per hour, one scrape per job. Data is committed and
+# pushed after the scrape.
+
+on:
+  schedule:
+    - cron: '7 * * * *'   # hourly at :07 (only runs from the default branch)
+  workflow_dispatch:
+    inputs:
+      scrapes:
+        description: 'Number of scrapes in this job'
+        default: '1'
+      interval_minutes:
+        description: 'Minutes between scrapes'
+        default: '20'
+  push:
+    branches: [claude/apple-news-data-collection-9jiq8b]
+    paths: ['.github/workflows/collect.yml', 'ci/**']
+
+concurrency:
+  group: collect-apple-news
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: macos-26
+    timeout-minutes: 60
+    env:
+      TZ: America/Chicago
+      SCRAPES: ${{ inputs.scrapes || '1' }}
+      INTERVAL: ${{ inputs.interval_minutes || '20' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set runner time zone to Chicago (matches earlier data)
+        run: sudo systemsetup -settimezone America/Chicago || true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Python dependencies
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -q -r requirements.txt
+
+      - name: Install Appium + XCUITest driver
+        run: |
+          npm install -g appium
+          appium driver install xcuitest
+          xcodebuild -version
+
+      - name: Pick simulator and write config_real.py
+        run: .venv/bin/python ci/make_config.py
+
+      - name: Build WebDriverAgent for the simulator
+        run: |
+          DRIVER="$HOME/.appium/node_modules/appium-xcuitest-driver"
+          WDA="$DRIVER/node_modules/appium-webdriveragent"
+          xcodebuild build-for-testing \
+            -project "$WDA/WebDriverAgent.xcodeproj" \
+            -scheme WebDriverAgentRunner \
+            -destination "platform=iOS Simulator,id=$SIM_UDID" \
+            -derivedDataPath "$DRIVER/node_modules" \
+            CODE_SIGNING_ALLOWED=NO -quiet
+          ls "$DRIVER/node_modules/Build/Products/"
+
+      - name: Start Appium
+        run: |
+          mkdir -p logs
+          nohup appium --log-timestamp > logs/appium.log 2>&1 &
+          for i in $(seq 1 30); do nc -z 127.0.0.1 4723 && exit 0; sleep 2; done
+          echo "Appium did not start"; cat logs/appium.log; exit 1
+
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      # First-launch screens and tip popovers are cleared inside the scrape
+      # session itself (ci/run_scrape.py), so no separate warm-up launch.
+      - name: Collect
+        run: |
+          rm -rf ci_debug
+          ci/collect_loop.sh "$SCRAPES" "$INTERVAL" 300
+
+      - name: Upload logs and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: collect-logs-${{ github.run_id }}
+          path: |
+            logs/
+            ci_debug/
+          retention-days: 14
+
+      - name: Push debug output (test branch only)
+        if: always() && github.ref_name == 'claude/apple-news-data-collection-9jiq8b'
+        run: |
+          mkdir -p ci_debug
+          cp logs/*.log ci_debug/ 2>/dev/null || true
+          xcrun simctl io "$SIM_UDID" screenshot ci_debug/end.png 2>/dev/null || true
+          git add -A -f ci_debug
+          git diff --cached --quiet && exit 0
+          git commit -q -m "CI debug output from run ${{ github.run_id }}"
+          git pull -q --rebase origin "${{ github.ref_name }}" && git push -q origin HEAD

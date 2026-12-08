@@ -1,0 +1,2 @@
+# Collectors (local cron, GitHub Actions) only append rows; keep both sides on merge.
+data_output/stories.csv merge=union
