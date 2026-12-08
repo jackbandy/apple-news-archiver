@@ -15,12 +15,17 @@ on:
       interval_minutes:
         description: 'Minutes between scrapes'
         default: '20'
+      runner:
+        description: 'macOS runner image (use macos-15-intel when Apple Silicon runners are short)'
+        type: choice
+        options: [macos-26, macos-15-intel]
+        default: macos-26
   push:
     branches: [claude/apple-news-data-collection-9jiq8b]
     paths: ['.github/workflows/collect.yml', 'ci/**']
 
 concurrency:
-  group: collect-apple-news
+  group: collect-apple-news-${{ github.ref_name }}
   cancel-in-progress: false
 
 permissions:
@@ -28,7 +33,7 @@ permissions:
 
 jobs:
   collect:
-    runs-on: macos-26
+    runs-on: ${{ inputs.runner || 'macos-26' }}
     timeout-minutes: 60
     env:
       TZ: America/Chicago
@@ -52,6 +57,15 @@ jobs:
         run: |
           python -m venv .venv
           .venv/bin/pip install -q -r requirements.txt
+
+      - name: Use the newest released Xcode (Intel image defaults to an older one)
+        if: contains(inputs.runner, 'intel')
+        run: |
+          ls -d /Applications/Xcode*.app
+          X=$(ls -d /Applications/Xcode_*.app | grep -viE 'beta|candidate' | sort -V | tail -1)
+          sudo xcode-select -s "$X"
+          xcodebuild -version
+          xcrun simctl list runtimes
 
       - name: Install Appium + XCUITest driver
         run: |
