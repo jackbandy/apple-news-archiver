@@ -37,9 +37,9 @@ BUTTONS = [
     'Allow While Using App', 'Allow Once',
     'Don’t Allow', "Don't Allow", 'Not Now', 'No Thanks', 'Maybe Later',
     'Skip', 'Not now', 'OK', 'Done', 'Close',
+    # Tip popovers ("Discover New Sections" etc.): the X button's name.
+    'closeActionButton',
 ]
-
-FEED_MARKERS = ['Top Stories', 'Today', 'Trending Stories']
 
 
 def dump(driver, tag):
@@ -55,15 +55,18 @@ def dump(driver, tag):
         print('page source failed: {}'.format(e))
 
 
+def popover_open(driver):
+    for name in ('PopoverDismissRegion', 'bubbleTip'):
+        if any(el.is_displayed() for el in driver.find_elements(AppiumBy.ACCESSIBILITY_ID, name)):
+            return True
+    return False
+
+
 def feed_visible(driver):
-    for marker in FEED_MARKERS:
-        for el in driver.find_elements(AppiumBy.ACCESSIBILITY_ID, marker):
-            try:
-                if el.is_displayed() and el.get_attribute('type') != 'XCUIElementTypeButton':
-                    return marker
-            except Exception:
-                pass
-    return None
+    '''The Today tab bar is showing and nothing is covering the feed.'''
+    today = [el for el in driver.find_elements(AppiumBy.ACCESSIBILITY_ID, 'Today')
+             if el.get_attribute('type') == 'XCUIElementTypeButton']
+    return bool(today) and not popover_open(driver)
 
 
 def tap_system_alert(driver):
@@ -81,14 +84,56 @@ def tap_system_alert(driver):
 
 def tap_app_button(driver):
     for label in BUTTONS:
-        for el in driver.find_elements(AppiumBy.ACCESSIBILITY_ID, label):
+        query = "type == 'XCUIElementTypeButton' AND (name == '{0}' OR label == '{0}')".format(
+            label.replace("'", "\\'"))
+        for el in driver.find_elements(AppiumBy.IOS_PREDICATE, query):
             try:
-                if el.is_displayed() and el.get_attribute('type') == 'XCUIElementTypeButton':
+                if el.is_displayed():
                     el.click()
                     return label
             except Exception:
                 pass
+    # A popover with no recognised button: tap its dismiss region.
+    for el in driver.find_elements(AppiumBy.ACCESSIBILITY_ID, 'PopoverDismissRegion'):
+        try:
+            if el.is_displayed():
+                el.click()
+                return 'PopoverDismissRegion'
+        except Exception:
+            pass
     return None
+
+
+def swipe_feed(driver, up=True):
+    size = driver.get_window_size()
+    x = size['width'] // 2
+    a, b = int(size['height'] * 0.7), int(size['height'] * 0.3)
+    start, end = (a, b) if up else (b, a)
+    driver.execute_script('mobile: dragFromToForDuration', {
+        'duration': 0.3, 'fromX': x, 'fromY': start, 'toX': x, 'toY': end})
+
+
+def clear_screens(driver, tag_prefix, max_steps=20):
+    '''Tap through prompts/popovers until the feed is uncovered.'''
+    idle = 0
+    for step in range(1, max_steps + 1):
+        tapped = tap_system_alert(driver) or tap_app_button(driver)
+        if tapped:
+            print('{} step {}: tapped {}'.format(tag_prefix, step, tapped))
+            idle = 0
+            time.sleep(3)
+            dump(driver, '{}_{:02d}_{}'.format(
+                tag_prefix, step, tapped.replace(':', '_').replace(' ', '_')))
+            continue
+        if feed_visible(driver):
+            print('{}: feed visible and uncovered after {} steps'.format(tag_prefix, step))
+            return True
+        idle += 1
+        if idle >= 4:
+            print('{}: nothing to tap and feed not visible; giving up'.format(tag_prefix))
+            return False
+        time.sleep(4)
+    return feed_visible(driver)
 
 
 def main():
@@ -106,24 +151,17 @@ def main():
     try:
         time.sleep(10)
         dump(driver, '00_start')
-        idle = 0
-        for step in range(1, 21):
-            tapped = tap_system_alert(driver) or tap_app_button(driver)
-            if tapped:
-                print('step {}: tapped {}'.format(step, tapped))
-                idle = 0
-                time.sleep(3)
-                dump(driver, '{:02d}_{}'.format(step, tapped.replace(':', '_').replace(' ', '_')))
-                continue
-            marker = feed_visible(driver)
-            if marker:
-                print('Feed visible ("{}") after {} steps'.format(marker, step))
-                break
-            idle += 1
-            if idle >= 4:
-                print('Nothing to tap and no feed marker found; giving up')
-                break
-            time.sleep(4)
+        clear_screens(driver, 'launch')
+        # Some tips only appear after the feed has been scrolled; scroll down
+        # and back up, clearing anything that pops up along the way.
+        for i in range(3):
+            swipe_feed(driver, up=True)
+            time.sleep(2)
+            clear_screens(driver, 'scroll{}'.format(i), max_steps=5)
+        for _ in range(3):
+            swipe_feed(driver, up=False)
+            time.sleep(1)
+        clear_screens(driver, 'end', max_steps=5)
         dump(driver, 'final')
     finally:
         try:
