@@ -51,6 +51,15 @@ jobs:
         with:
           node-version: '22'
 
+      # Older images default to Xcode 16 but ship the iOS 26 runtime that make_config.py picks; WDA must be built by the matching Xcode.
+      - name: Select Xcode 26 on non-default images
+        if: (inputs.runner || 'macos-26') != 'macos-26'
+        run: |
+          ls -d /Applications/Xcode*.app
+          XC=$(ls -d /Applications/Xcode_26*.app | grep -iv beta | sort -V | tail -1)
+          sudo xcode-select -s "$XC"
+          xcodebuild -version
+
       - name: Install Python dependencies
         run: |
           python -m venv .venv
