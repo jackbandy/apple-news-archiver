@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <AppiumAUT>
-  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="News" label="News" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="" processId="14111" bundleId="com.apple.news">
+  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="News" label="News" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="" processId="19660" bundleId="com.apple.news">
     <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
       <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
         <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
@@ -109,25 +109,25 @@
                                   </XCUIElementTypeCell>
                                   <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="16" y="727" width="199" height="325" index="4" traits="">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="727" width="199" height="325" index="0" traits="">
-                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="Reuters, District attorney to launch separate probe into ICE agent’s shooting of man in Texas, 2 hours ago" label="Reuters, District attorney to launch separate probe into ICE agent’s shooting of man in Texas, 2 hours ago" enabled="true" visible="true" accessible="true" x="16" y="727" width="199" height="325" index="0" traits=""/>
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="Reuters, District attorney to launch separate probe into ICE agent’s shooting of man in Texas, 3 hours ago" label="Reuters, District attorney to launch separate probe into ICE agent’s shooting of man in Texas, 3 hours ago" enabled="true" visible="true" accessible="true" x="16" y="727" width="199" height="325" index="0" traits=""/>
                                     </XCUIElementTypeOther>
                                   </XCUIElementTypeCell>
                                   <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="224" y="727" width="200" height="325" index="5" traits="">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="224" y="727" width="200" height="325" index="0" traits="">
-                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="FOX Weather, Super El Niño could grow even stronger as signs point to another major weather shake-up, 2 hours ago, Angela Fortuna" label="FOX Weather, Super El Niño could grow even stronger as signs point to another major weather shake-up, 2 hours ago, Angela Fortuna" enabled="true" visible="true" accessible="true" x="224" y="727" width="200" height="325" index="0" traits=""/>
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="FOX Weather, Super El Niño could grow even stronger as signs point to another major weather shake-up, 3 hours ago, Angela Fortuna" label="FOX Weather, Super El Niño could grow even stronger as signs point to another major weather shake-up, 3 hours ago, Angela Fortuna" enabled="true" visible="true" accessible="true" x="224" y="727" width="200" height="325" index="0" traits=""/>
                                     </XCUIElementTypeOther>
                                   </XCUIElementTypeCell>
                                   <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 12 pages" label="Vertical scroll bar, 12 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="6" traits="Adjustable">
-                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="434" y="195" width="3" height="83" index="0" traits=""/>
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="434" y="863" width="3" height="7" index="0" traits=""/>
                                   </XCUIElementTypeOther>
                                   <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="true" accessible="false" x="62" y="840" width="316" height="30" index="7" traits="Adjustable">
-                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="65" y="867" width="310" height="3" index="0" traits=""/>
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="368" y="867" width="7" height="3" index="0" traits=""/>
                                   </XCUIElementTypeOther>
                                   <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 12 pages" label="Vertical scroll bar, 12 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="8" traits="Adjustable">
-                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="434" y="195" width="3" height="83" index="0" traits=""/>
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="434" y="863" width="3" height="7" index="0" traits=""/>
                                   </XCUIElementTypeOther>
                                   <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="true" accessible="false" x="62" y="840" width="316" height="30" index="9" traits="Adjustable">
-                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="65" y="867" width="310" height="3" index="0" traits=""/>
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="368" y="867" width="7" height="3" index="0" traits=""/>
                                   </XCUIElementTypeOther>
                                 </XCUIElementTypeCollectionView>
                               </XCUIElementTypeOther>

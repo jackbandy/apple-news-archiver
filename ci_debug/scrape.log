@@ -1,21 +1,88 @@
 Device: iPhone 17 Pro Max (53F06185-FD9D-4901-B900-E241B9D45EB6)
 Opening app...
+scrape step 1: tapped Continue
+scrape step 2: tapped Close
+scrape: feed visible and uncovered after 3 steps
 Collecting home page stories...
 Attempt 1: 3 cells, headers=[]
   Long-pressing at 220, 484
-  No 'Copy Link' found, dismissing
+  [top/1]
+    Publisher:        The Associated Press
+    Display Headline: Schumer says Democratic majority will start with bills on stock trading, healthcare, and tariffs
+    Article Headline: Schumer says Democratic majority will start with bills on stock trading, healthcare, and tariffs
+    Link:             https://apple.news/AjcFy6rwIQy2g53KNYsm44g
   Long-pressing at 115, 823
-  No 'Copy Link' found, dismissing
+  [top/2]
+    Publisher:        Reuters
+    Display Headline: District attorney to launch separate probe into ICE agent’s shooting of man in Texas
+    Article Headline: District attorney to launch separate probe into ICE agent’s shooting of man in Texas
+    Link:             https://apple.news/A6hiPOlLGRm2PtUko1GDYyA
   Long-pressing at 324, 823
-  No 'Copy Link' found, dismissing
-Attempt 2: 3 cells, headers=[]
-Attempt 3: 3 cells, headers=[]
-Attempt 4: 3 cells, headers=[]
-Attempt 5: 3 cells, headers=[]
-Attempt 6: 3 cells, headers=[]
-Attempt 7: 3 cells, headers=[]
-Attempt 8: 3 cells, headers=[]
-Attempt 9: 3 cells, headers=[]
-Attempt 10: 3 cells, headers=[]
-No stories found
+  [top/3]
+    Publisher:        FOX Weather
+    Display Headline: Super El Niño could grow even stronger as signs point to another major weather shake-up
+    Article Headline: Super El Niño could grow even stronger as signs point to another major weather shake-up
+    Link:             https://apple.news/AolQ1kY42Te6IiUXTHjjHXQ
+Attempt 2: 3 cells, headers=[(629, 'trending')]
+  Long-pressing at 220, 243
+  [top/4]
+    Publisher:        BBC News
+    Display Headline: New stained-glass windows unveiled in Notre-Dame Cathedral
+    Article Headline: New stained-glass windows unveiled in Notre-Dame Cathedral
+    Link:             https://apple.news/AR8rw9XI7SziqUJj3HHOWlw
+  Apple News+ story, skipping long-press
+  [top/plus] (Apple News+)
+    Publisher:        Los Angeles Times
+    Display Headline: Should Lake Powell be drained? A shrinking reservoir reveals a stunning natural wonder., Audio, 1 min
+    Article Headline: —
+    Link:             —
+  Long-pressing at 220, 754
+  [trending/1]
+    Publisher:        BuzzFeed
+    Display Headline: "The Next Generation Isn’t Paying For That Sh*t": 29 Things That Are Seriously At Risk Of Disappearing With The Baby Boomer Generation, And This Is Making Me Feel Really, Really, Really Blue
+    Article Headline: "The Next Generation Isn’t Paying For That Sh*t": 29 Things That Are Seriously At Risk Of Disappearing With The Baby Boomer Generation, And This Is Making Me Feel Really, Really, Really Blue
+    Link:             https://apple.news/ADGyvlgxuToqZPynCRTDTug
+Attempt 3: 5 cells, headers=[(389, 'reader_favorites')]
+  Apple News+ story, skipping long-press
+  [top/plus] (Apple News+)
+    Publisher:        Does Weed Make You More Paranoid Instead of Relax Your Brain? Scientists Finally Figured Out Why.
+    Display Headline: 19 hours ago, Darren Orf
+    Article Headline: —
+    Link:             —
+  Long-pressing at 220, 280
+  [top/5]
+    Publisher:        A Joint Pain Supplement Was Linked to Faster Dementia Progression. The Risk Was 25 Percent Higher
+    Display Headline: 16 hours ago, ESTHER LIAN
+    Article Headline: A Joint Pain Supplement Was Linked to Faster Dementia Progression. The Risk Was 25 Percent Higher
+    Link:             https://apple.news/AmilHoPOcS1C_fzbPQo6iAQ
+  Apple News+ story, skipping long-press
+  [reader_favorites/1] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: Five ways to catch a liar, according to science
+    Article Headline: —
+    Link:             —
+  Apple News+ story, skipping long-press
+  [reader_favorites/2] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: The surprising real cause of prediabetes — and how to reverse it
+    Article Headline: —
+    Link:             —
+  Apple News+ story, skipping long-press
+  [reader_favorites/3] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: The three health habits that could give you 13 more years without dementia
+    Article Headline: —
+    Link:             —
+Attempt 4: 2 cells, headers=[(651, None)]
+Attempt 5: 3 cells, headers=[(332, None)]
+Attempt 6: 1 cells, headers=[]
+Attempt 7: 4 cells, headers=[]
+Attempt 8: 5 cells, headers=[]
+Attempt 9: 9 cells, headers=[]
+Attempt 10: 5 cells, headers=[(364, None), (838, None)]
+Attempt 11: 3 cells, headers=[]
+Attempt 12: 3 cells, headers=[]
+Attempt 13: 3 cells, headers=[]
+JSON saved to data_output/json/2026-12-08_03-05-02.json
+Saved 11 story rows
 wait_for_wda_teardown: WDA still listening on 127.0.0.1:8100 after 30s
