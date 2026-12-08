@@ -23,7 +23,7 @@ push_data() {
   git diff --cached --quiet && return 0
   git commit -q -m "Auto commit with data, $(date '+%Y-%m-%d %H:%M')"
   for attempt in 1 2 3 4; do
-    if git pull -q --rebase origin "$(git rev-parse --abbrev-ref HEAD)" && git push -q origin HEAD; then
+    if git pull -q --rebase --autostash origin "$(git rev-parse --abbrev-ref HEAD)" && git push -q origin HEAD; then
       echo "pushed $(git rev-parse --short HEAD)"
       return 0
     fi

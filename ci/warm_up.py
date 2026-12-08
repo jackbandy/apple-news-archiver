@@ -6,8 +6,9 @@ first-launch screens (welcome, notifications, location). This script opens
 News once, taps through those screens until the Today feed appears, and saves
 a screenshot + page source of each step to ci_debug/ for troubleshooting.
 
-get_stories.py runs with noReset=True afterwards, so the onboarding state
-carries over to the real collection runs on the same simulator.
+The workflow no longer runs this as a separate step: ci/run_scrape.py calls
+clear_screens() inside the scraper's own session, because News shows these
+screens again when the scraper relaunches it. Run it by hand to debug.
 '''
 import os
 import sys

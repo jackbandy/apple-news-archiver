@@ -81,20 +81,17 @@ jobs:
           for i in $(seq 1 30); do nc -z 127.0.0.1 4723 && exit 0; sleep 2; done
           echo "Appium did not start"; cat logs/appium.log; exit 1
 
-      - name: Get past Apple News first-launch screens
-        continue-on-error: true
-        run: |
-          rm -rf ci_debug
-          xcrun simctl location "$SIM_UDID" set 41.8781,-87.6298 || true
-          .venv/bin/python ci/warm_up.py
-
       - name: Configure git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      # First-launch screens and tip popovers are cleared inside the scrape
+      # session itself (ci/run_scrape.py), so no separate warm-up launch.
       - name: Collect
-        run: ci/collect_loop.sh "$SCRAPES" "$INTERVAL" 300
+        run: |
+          rm -rf ci_debug
+          ci/collect_loop.sh "$SCRAPES" "$INTERVAL" 300
 
       - name: Upload logs and screenshots
         if: always()
