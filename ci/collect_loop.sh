@@ -44,8 +44,13 @@ for ((i = 1; i <= SCRAPES; i++)); do
   xcrun simctl location "$SIM_UDID" set "$LAT,$LON" || true
 
   before=$(ls data_output/json | wc -l)
-  "$PY" ci/run_scrape.py 2>&1 | tee -a logs/scrape.log
-  after=$(ls data_output/json | wc -l)
+  for try in 1 2; do
+    "$PY" ci/run_scrape.py 2>&1 | tee -a logs/scrape.log
+    after=$(ls data_output/json | wc -l)
+    ((after > before)) && break
+    # Most failures are the simulator not finishing boot in time; retry once.
+    ((try == 1)) && echo "no data on try 1; retrying" && sleep 15
+  done
   if ((after > before)); then
     ok=$((ok + 1))
     echo "scrape $i OK: $(ls -t data_output/json | head -1)"
