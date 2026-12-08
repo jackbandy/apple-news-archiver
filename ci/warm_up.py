@@ -136,51 +136,6 @@ def clear_screens(driver, tag_prefix, max_steps=20):
     return feed_visible(driver)
 
 
-def probe_gestures(driver):
-    '''Run the scraper's own long-press and swipe once and record what the
-    screen shows, so a failed scrape can be diagnosed from ci_debug/.'''
-    from util.gestures import long_press, swipe, tap
-    size = driver.get_window_size()
-    cells = sorted(
-        [c for c in driver.find_elements(AppiumBy.CLASS_NAME, 'XCUIElementTypeCell')
-         if c.size['height'] >= 60 and c.location['y'] >= 60],
-        key=lambda c: c.location['y'])
-    if not cells:
-        print('probe: no story cells visible')
-        return
-    c = cells[0]
-    x = c.location['x'] + c.size['width'] // 2
-    y = c.location['y'] + c.size['height'] // 2
-    first_y = c.location['y']
-    print('probe: long-press at {}, {}'.format(x, y))
-    long_press(driver, x, y, duration=1.5)
-    for wait in (0.1, 1.0, 2.0):
-        time.sleep(wait)
-        found = driver.find_elements(AppiumBy.ACCESSIBILITY_ID, 'Copy Link')
-        print('probe: +{}s Copy Link found: {}'.format(wait, bool(found)))
-        if found:
-            break
-    dump(driver, 'probe_longpress')
-    labels = [el.get_attribute('label') for el in driver.find_elements(
-        AppiumBy.IOS_PREDICATE,
-        "visible == 1 AND (type == 'XCUIElementTypeButton' OR type == 'XCUIElementTypeMenuItem')")]
-    print('probe: visible buttons/menu items: {}'.format(labels[:30]))
-    tap(driver, 200, 30)
-    time.sleep(1.5)
-    from_y = min(size['height'] // 2 + 50, size['height'] - 200)
-    swipe(driver, 100, from_y, 100, max(100, from_y - 400))
-    time.sleep(1.5)
-    dump(driver, 'probe_swipe')
-    cells = sorted(
-        [c for c in driver.find_elements(AppiumBy.CLASS_NAME, 'XCUIElementTypeCell')
-         if c.size['height'] >= 60],
-        key=lambda c: c.location['y'])
-    print('probe: first cell y before swipe {}, after {}'.format(
-        first_y, cells[0].location['y'] if cells else None))
-    swipe(driver, 100, max(100, from_y - 400), 100, from_y)
-    time.sleep(1)
-
-
 def main():
     print('Warm-up on {} iOS {} ({})'.format(device_name_and_os, device_os, udid))
     reinstall = wda_needs_reinstall(udid)
@@ -208,10 +163,6 @@ def main():
             time.sleep(1)
         clear_screens(driver, 'end', max_steps=5)
         dump(driver, 'final')
-        try:
-            probe_gestures(driver)
-        except Exception as e:
-            print('probe failed: {}'.format(e))
     finally:
         try:
             driver.terminate_app('com.apple.news')

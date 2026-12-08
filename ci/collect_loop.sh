@@ -1,7 +1,7 @@
 #!/bin/bash
 # ci/collect_loop.sh SCRAPES INTERVAL_MIN BUDGET_MIN
 #
-# Runs get_stories.py SCRAPES times, one every INTERVAL_MIN minutes, and
+# Runs get_stories.py (via ci/run_scrape.py) SCRAPES times, one every INTERVAL_MIN minutes, and
 # commits + pushes data_output/ after every scrape so a killed job loses
 # at most one run. Stops starting new scrapes once BUDGET_MIN minutes have
 # passed. Expects SIM_UDID in the environment (set by ci/make_config.py).
@@ -44,7 +44,7 @@ for ((i = 1; i <= SCRAPES; i++)); do
   xcrun simctl location "$SIM_UDID" set "$LAT,$LON" || true
 
   before=$(ls data_output/json | wc -l)
-  "$PY" get_stories.py 2>&1 | tee -a logs/scrape.log
+  "$PY" ci/run_scrape.py 2>&1 | tee -a logs/scrape.log
   after=$(ls data_output/json | wc -l)
   if ((after > before)); then
     ok=$((ok + 1))
