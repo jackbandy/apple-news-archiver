@@ -45,7 +45,7 @@ for ((i = 1; i <= SCRAPES; i++)); do
 
   before=$(ls data_output/json | wc -l)
   for try in 1 2; do
-    "$PY" ci/run_scrape.py 2>&1 | tee -a logs/scrape.log
+    PYTHONUNBUFFERED=1 "$PY" ci/run_scrape.py 2>&1 | tee -a logs/scrape.log
     after=$(ls data_output/json | wc -l)
     ((after > before)) && break
     # Most failures are the simulator not finishing boot in time; retry once.
