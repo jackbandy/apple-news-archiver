@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <AppiumAUT>
-  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="News" label="News" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="" processId="12124" bundleId="com.apple.news">
+  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="News" label="News" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="" processId="14111" bundleId="com.apple.news">
     <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
-      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="440" height="956" index="0" traits=""/>
-      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="1" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
         <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
           <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
             <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
               <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
                 <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
                   <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
-                    <XCUIElementTypeNavigationBar type="XCUIElementTypeNavigationBar" name="NewsArticles.TipView" enabled="true" visible="true" accessible="false" x="0" y="62" width="440" height="54" index="0" traits="">
+                    <XCUIElementTypeNavigationBar type="XCUIElementTypeNavigationBar" name="TeaUI.LazyView" enabled="true" visible="true" accessible="false" x="0" y="62" width="440" height="54" index="0" traits="">
                       <XCUIElementTypeButton type="XCUIElementTypeButton" name="Try News+ Free" label="Try News+ Free" enabled="true" visible="true" accessible="true" x="268" y="66" width="148" height="36" index="0" traits="Button"/>
                     </XCUIElementTypeNavigationBar>
                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="1" traits="">
@@ -89,11 +88,11 @@
                                       </XCUIElementTypeOther>
                                     </XCUIElementTypeOther>
                                   </XCUIElementTypeOther>
-                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="16" y="210" width="408" height="31" index="2" traits="Header">
-                                    <XCUIElementTypeLink type="XCUIElementTypeLink" name="Top Stories" label="Top Stories" enabled="true" visible="false" accessible="false" x="16" y="210" width="408" height="31" index="0" traits="Link, Header">
-                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="16" y="210" width="147" height="31" index="0" traits="">
-                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="16" y="210" width="147" height="31" index="0" traits="">
-                                          <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Top Stories" name="Top Stories" label="Top Stories" enabled="true" visible="false" accessible="true" x="16" y="210" width="147" height="31" index="0" traits="StaticText"/>
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="210" width="408" height="31" index="2" traits="Header">
+                                    <XCUIElementTypeLink type="XCUIElementTypeLink" name="Top Stories" label="Top Stories" enabled="true" visible="true" accessible="false" x="16" y="210" width="408" height="31" index="0" traits="Link, Header">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="210" width="147" height="31" index="0" traits="">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="210" width="147" height="31" index="0" traits="">
+                                          <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Top Stories" name="Top Stories" label="Top Stories" enabled="true" visible="true" accessible="true" x="16" y="210" width="147" height="31" index="0" traits="StaticText"/>
                                         </XCUIElementTypeOther>
                                       </XCUIElementTypeOther>
                                     </XCUIElementTypeLink>
@@ -110,21 +109,21 @@
                                   </XCUIElementTypeCell>
                                   <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="16" y="727" width="199" height="325" index="4" traits="">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="727" width="199" height="325" index="0" traits="">
-                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="Reuters, District attorney to launch separate probe into ICE agent’s shooting of man in Texas, 1 hour ago" label="Reuters, District attorney to launch separate probe into ICE agent’s shooting of man in Texas, 1 hour ago" enabled="true" visible="true" accessible="true" x="16" y="727" width="199" height="325" index="0" traits=""/>
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="Reuters, District attorney to launch separate probe into ICE agent’s shooting of man in Texas, 2 hours ago" label="Reuters, District attorney to launch separate probe into ICE agent’s shooting of man in Texas, 2 hours ago" enabled="true" visible="true" accessible="true" x="16" y="727" width="199" height="325" index="0" traits=""/>
                                     </XCUIElementTypeOther>
                                   </XCUIElementTypeCell>
                                   <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="224" y="727" width="200" height="325" index="5" traits="">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="224" y="727" width="200" height="325" index="0" traits="">
-                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="FOX Weather, Super El Niño could grow even stronger as signs point to another major weather shake-up, 1 hour ago, Angela Fortuna" label="FOX Weather, Super El Niño could grow even stronger as signs point to another major weather shake-up, 1 hour ago, Angela Fortuna" enabled="true" visible="true" accessible="true" x="224" y="727" width="200" height="325" index="0" traits=""/>
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="FOX Weather, Super El Niño could grow even stronger as signs point to another major weather shake-up, 2 hours ago, Angela Fortuna" label="FOX Weather, Super El Niño could grow even stronger as signs point to another major weather shake-up, 2 hours ago, Angela Fortuna" enabled="true" visible="true" accessible="true" x="224" y="727" width="200" height="325" index="0" traits=""/>
                                     </XCUIElementTypeOther>
                                   </XCUIElementTypeCell>
-                                  <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 5 pages" label="Vertical scroll bar, 5 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="6" traits="Adjustable">
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 12 pages" label="Vertical scroll bar, 12 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="6" traits="Adjustable">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="434" y="863" width="3" height="7" index="0" traits=""/>
                                   </XCUIElementTypeOther>
                                   <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="true" accessible="false" x="62" y="840" width="316" height="30" index="7" traits="Adjustable">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="368" y="867" width="7" height="3" index="0" traits=""/>
                                   </XCUIElementTypeOther>
-                                  <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 5 pages" label="Vertical scroll bar, 5 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="8" traits="Adjustable">
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 12 pages" label="Vertical scroll bar, 12 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="8" traits="Adjustable">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="434" y="863" width="3" height="7" index="0" traits=""/>
                                   </XCUIElementTypeOther>
                                   <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="true" accessible="false" x="62" y="840" width="316" height="30" index="9" traits="Adjustable">
@@ -206,22 +205,6 @@
             </XCUIElementTypeOther>
           </XCUIElementTypeOther>
         </XCUIElementTypeOther>
-      </XCUIElementTypeOther>
-      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="2" traits="">
-        <XCUIElementTypeOther type="XCUIElementTypeOther" name="PopoverDismissRegion" label="dismiss popup" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits=""/>
-        <XCUIElementTypePopover type="XCUIElementTypePopover" enabled="true" visible="true" accessible="false" x="8" y="192" width="424" height="123" index="1" traits="">
-          <XCUIElementTypeImage type="XCUIElementTypeImage" enabled="true" visible="false" accessible="false" x="-142" y="55" width="724" height="410" index="0" traits="Image"/>
-          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="8" y="192" width="424" height="123" index="1" traits="">
-            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="8" y="192" width="424" height="123" index="0" traits="">
-              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="8" y="192" width="424" height="123" index="0" traits=""/>
-            </XCUIElementTypeOther>
-            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="8" y="192" width="424" height="123" index="1" traits="">
-              <XCUIElementTypeOther type="XCUIElementTypeOther" name="bubbleTip" label="Discover New Sections, Swipe to explore Entertainment, Tech, Health &amp; Wellness, and more." enabled="true" visible="true" accessible="true" x="8" y="192" width="424" height="123" index="0" traits="">
-                <XCUIElementTypeButton type="XCUIElementTypeButton" name="closeActionButton" label="Close" enabled="true" visible="true" accessible="false" x="386" y="221" width="30" height="30" index="0" traits="Button"/>
-              </XCUIElementTypeOther>
-            </XCUIElementTypeOther>
-          </XCUIElementTypeOther>
-        </XCUIElementTypePopover>
       </XCUIElementTypeOther>
     </XCUIElementTypeWindow>
     <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="false" accessible="false" x="0" y="0" width="440" height="956" index="1" traits="">
