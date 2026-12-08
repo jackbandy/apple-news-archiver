@@ -12,64 +12,59 @@ Attempt 1: 2 cells, headers=[]
     Article Headline: Senate struggles to pass megabill with just days until shutdown
     Link:             https://apple.news/A1SGbKj0TTgqHJHVA3qJw4g
   Long-pressing at 220, 784
-  [top/2]
-    Publisher:        Reuters
-    Display Headline: Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate
-    Article Headline: Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate
-    Link:             https://apple.news/ALKlQv1o4R7W2JU9HSpQ_UQ
-Attempt 2: 7 cells, headers=[(393, 'trending'), (941, 'reader_favorites')]
-  Long-pressing at 220, 114
+Attempt 2: 7 cells, headers=[(383, 'trending'), (951, 'reader_favorites')]
+  Long-pressing at 220, 104
   No 'Copy Link' found, dismissing
-  Long-pressing at 220, 180
+  Long-pressing at 220, 170
+  [top/2]
+    Publisher:        USA TODAY
+    Display Headline: Subway attacks are rare and falling, but Brooklyn killing has riders on edge
+    Article Headline: Subway attacks are rare and falling, but Brooklyn killing has riders on edge
+    Link:             https://apple.news/Az5oSgPbnQcCHHgZuxIuzeA
+  Long-pressing at 220, 235
+  No 'Copy Link' found, dismissing
+  Long-pressing at 220, 468
   No 'Copy Link' found, dismissing
   Navigated away from home feed, swiping back...
 Attempt 3: 0 cells, headers=[]
-Attempt 4: 0 cells, headers=[(3684, 'popular')]
-Attempt 5: 0 cells, headers=[(2864, 'popular')]
-Attempt 6: 0 cells, headers=[(2444, 'popular')]
-Attempt 7: 0 cells, headers=[(1665, 'popular')]
-Attempt 8: 1 cells, headers=[(736, 'popular')]
+Attempt 4: 0 cells, headers=[(5121, 'popular')]
+Attempt 5: 0 cells, headers=[(4248, 'popular')]
+Attempt 6: 0 cells, headers=[(3333, 'popular')]
+Attempt 7: 0 cells, headers=[(2384, 'popular')]
+Attempt 8: 0 cells, headers=[(1464, 'popular')]
+Attempt 9: 1 cells, headers=[(664, 'popular')]
   Apple News+ story, skipping long-press
   [popular/1] (Apple News+)
     Publisher:        Men’s Fitness UK
     Display Headline: Can masturbation help you live longer? What every man over 50 should know, Suzanne Baum
     Article Headline: —
     Link:             —
-Attempt 9: 4 cells, headers=[]
-  Apple News+ story, skipping long-press
-  [top/plus] (Apple News+)
-    Publisher:        Entertainment Weekly
-    Display Headline: Married Fox Sports sideline reporter speaks out after going viral for a video of Tom Brady touching her leg on Thanksgiving
-    Article Headline: —
-    Link:             —
-  Apple News+ story, skipping long-press
-  [top/plus] (Apple News+)
-    Publisher:        Sports Illustrated
-    Display Headline: ‘Huge Embarrassment’—FIFA Take Decision on President Trump’s Peace Prize
-    Article Headline: —
-    Link:             —
-  Apple News+ story, skipping long-press
-  [top/plus] (Apple News+)
-    Publisher:        New York Magazine
-    Display Headline: Trump Has Absurd New Excuse for Renaming the Kennedy Center
-    Article Headline: —
-    Link:             —
-  Apple News+ story, skipping long-press
-  [top/plus] (Apple News+)
-    Publisher:        Entertainment Weekly
-    Display Headline: Robert F. Kennedy and Ethel Kennedy's granddaughter Kyle died from complications of blunt force injuries
-    Article Headline: —
-    Link:             —
-Attempt 10: 5 cells, headers=[]
-Attempt 11: 4 cells, headers=[]
-Attempt 12: 4 cells, headers=[]
-Attempt 13: 4 cells, headers=[]
-Attempt 14: 4 cells, headers=[]
-Attempt 15: 4 cells, headers=[]
-Attempt 16: 4 cells, headers=[]
-Attempt 17: 4 cells, headers=[]
-Attempt 18: 4 cells, headers=[]
-Attempt 19: 4 cells, headers=[]
-JSON saved to data_output/json/2026-12-08_15-33-12.json
+Attempt 10: 4 cells, headers=[]
+  Long-pressing at 220, 169
+  [top/3]
+    Publisher:        The Salt Lake Tribune
+    Display Headline: Voices: Some family traditions put children at risk. I’m breaking the one I inherited.
+    Article Headline: Voices: Some family traditions put children at risk. I’m breaking the one I inherited.
+    Link:             https://apple.news/Afd46PkztT1Wd9SZm0ZldqQ
+  Long-pressing at 220, 345
+  [top/4]
+    Publisher:        The Salt Lake Tribune
+    Display Headline: Voices: I came to Utah legally. I could still be deported and imprisoned.
+    Article Headline: Voices: I came to Utah legally. I could still be deported and imprisoned.
+    Link:             https://apple.news/A4kEtxtIRSSiEXgMn-hGhOg
+  Long-pressing at 220, 521
+  [top/5]
+    Publisher:        The Washington Post
+    Display Headline: Opinion | How Amnesty International lost its conscience
+    Article Headline: Opinion | How Amnesty International lost its conscience
+    Link:             https://apple.news/A32Olx249SFOxZjp2sOlWhg
+  Long-pressing at 220, 697
+  [top/6]
+    Publisher:        The Salt Lake Tribune
+    Display Headline: CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use
+    Article Headline: CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use
+    Link:             https://apple.news/AjxmMx-qSQ7m5d-9Ew10oEg
+CI soft limit: stopping home-page collection after 1020s to save what was found
+JSON saved to data_output/json/2026-12-08_16-20-29.json
 Saved 7 story rows
 wait_for_wda_teardown: WDA still listening on 127.0.0.1:8100 after 30s

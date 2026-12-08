@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <AppiumAUT>
-  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="News" label="News" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="" processId="21807" bundleId="com.apple.news">
+  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="News" label="News" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="" processId="19466" bundleId="com.apple.news">
     <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
       <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="440" height="956" index="0" traits=""/>
       <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="1" traits="">
@@ -110,26 +110,21 @@
                                   </XCUIElementTypeCell>
                                   <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="16" y="701" width="408" height="166" index="4" traits="">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="701" width="408" height="166" index="0" traits="">
-                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="Reuters, Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate, 29 minutes ago, Tim Reid" label="Reuters, Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate, 29 minutes ago, Tim Reid" enabled="true" visible="true" accessible="true" x="16" y="701" width="408" height="166" index="0" traits=""/>
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="The Associated Press, U.S. indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China, 14 minutes ago, Eric Tucker and Alanna Durkin Richer" label="The Associated Press, U.S. indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China, 14 minutes ago, Eric Tucker and Alanna Durkin Richer" enabled="true" visible="true" accessible="true" x="16" y="701" width="408" height="166" index="0" traits=""/>
                                     </XCUIElementTypeOther>
                                   </XCUIElementTypeCell>
-                                  <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="false" accessible="false" x="16" y="877" width="408" height="178" index="5" traits="">
-                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="16" y="877" width="408" height="178" index="0" traits="">
-                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="16" y="877" width="408" height="178" index="0" traits="">
-                                        <XCUIElementTypeOther type="XCUIElementTypeOther" name="The Associated Press, U.S. indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China" label="The Associated Press, U.S. indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China" enabled="true" visible="false" accessible="true" x="16" y="877" width="408" height="178" index="0" traits=""/>
-                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="30" y="1017" width="132" height="24" index="1" traits="">
-                                          <XCUIElementTypeButton type="XCUIElementTypeButton" name="More tech coverage" label="More tech coverage" enabled="true" visible="false" accessible="true" x="30" y="1017" width="132" height="24" index="0" traits="Button"/>
-                                        </XCUIElementTypeOther>
-                                      </XCUIElementTypeOther>
+                                  <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="false" accessible="false" x="16" y="877" width="408" height="166" index="5" traits="">
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="16" y="877" width="408" height="166" index="0" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="Reuters, Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate, 14 minutes ago, Tim Reid" label="Reuters, Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate, 14 minutes ago, Tim Reid" enabled="true" visible="false" accessible="true" x="16" y="877" width="408" height="166" index="0" traits=""/>
                                     </XCUIElementTypeOther>
                                   </XCUIElementTypeCell>
-                                  <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 5 pages" label="Vertical scroll bar, 5 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="6" traits="Adjustable">
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 11 pages" label="Vertical scroll bar, 11 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="6" traits="Adjustable">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="434" y="863" width="3" height="7" index="0" traits=""/>
                                   </XCUIElementTypeOther>
                                   <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="true" accessible="false" x="62" y="840" width="316" height="30" index="7" traits="Adjustable">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="368" y="867" width="7" height="3" index="0" traits=""/>
                                   </XCUIElementTypeOther>
-                                  <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 5 pages" label="Vertical scroll bar, 5 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="8" traits="Adjustable">
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 11 pages" label="Vertical scroll bar, 11 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="8" traits="Adjustable">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="434" y="863" width="3" height="7" index="0" traits=""/>
                                   </XCUIElementTypeOther>
                                   <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="true" accessible="false" x="62" y="840" width="316" height="30" index="9" traits="Adjustable">
