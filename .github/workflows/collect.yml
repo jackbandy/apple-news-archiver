@@ -84,6 +84,7 @@ jobs:
       - name: Get past Apple News first-launch screens
         continue-on-error: true
         run: |
+          rm -rf ci_debug
           xcrun simctl location "$SIM_UDID" set 41.8781,-87.6298 || true
           .venv/bin/python ci/warm_up.py
 
@@ -111,7 +112,7 @@ jobs:
           mkdir -p ci_debug
           cp logs/*.log ci_debug/ 2>/dev/null || true
           xcrun simctl io "$SIM_UDID" screenshot ci_debug/end.png 2>/dev/null || true
-          git add -f ci_debug
+          git add -A -f ci_debug
           git diff --cached --quiet && exit 0
           git commit -q -m "CI debug output from run ${{ github.run_id }}"
           git pull -q --rebase origin "${{ github.ref_name }}" && git push -q origin HEAD

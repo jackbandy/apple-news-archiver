@@ -86,7 +86,8 @@ def main():
         f.write('APP_PATH = {!r}\n'.format(app_path))
         f.write("output_folder = 'data_output'\n")
         f.write("output_file = 'data_output/stories.csv'\n")
-        f.write('HEADLESS_SIMULATOR = True\n')
+        # Visible window, as on the local Mac; headless touch input is less reliable.
+        f.write('HEADLESS_SIMULATOR = False\n')
 
     for var in ('GITHUB_OUTPUT', 'GITHUB_ENV'):
         path = os.environ.get(var)
