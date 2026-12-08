@@ -1,0 +1,88 @@
+{
+  "run_time": "2026-12-08 15:33:12",
+  "story_count": 7,
+  "stories": [
+    {
+      "link": "https://apple.news/A1SGbKj0TTgqHJHVA3qJw4g",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-08 15:33:12",
+      "pub_time": "",
+      "publication": "The Wall Street Journal",
+      "author": "",
+      "headline": "Senate struggles to pass megabill with just days until shutdown",
+      "article_headline": "Senate struggles to pass megabill with just days until shutdown"
+    },
+    {
+      "link": "https://apple.news/ALKlQv1o4R7W2JU9HSpQ_UQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-08 15:33:12",
+      "pub_time": "2026-12-08 15:04:57",
+      "publication": "Reuters",
+      "author": "Tim Reid",
+      "headline": "Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate",
+      "article_headline": "Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "popular",
+      "run_time": "2026-12-08 15:33:12",
+      "pub_time": "",
+      "publication": "Men’s Fitness UK",
+      "author": "",
+      "headline": "Can masturbation help you live longer? What every man over 50 should know, Suzanne Baum",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 15:33:12",
+      "pub_time": "2026-12-01 15:38:20",
+      "publication": "Entertainment Weekly",
+      "author": "Shelby Stivale",
+      "headline": "Married Fox Sports sideline reporter speaks out after going viral for a video of Tom Brady touching her leg on Thanksgiving",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 15:33:12",
+      "pub_time": "2026-12-04 15:38:20",
+      "publication": "Sports Illustrated",
+      "author": "Grey Whitebloom",
+      "headline": "‘Huge Embarrassment’—FIFA Take Decision on President Trump’s Peace Prize",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 15:33:12",
+      "pub_time": "2026-12-08 13:38:20",
+      "publication": "New York Magazine",
+      "author": "Margaret Hartmann",
+      "headline": "Trump Has Absurd New Excuse for Renaming the Kennedy Center",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 15:33:12",
+      "pub_time": "2026-12-08 06:38:20",
+      "publication": "Entertainment Weekly",
+      "author": "Marina Watts",
+      "headline": "Robert F. Kennedy and Ethel Kennedy's granddaughter Kyle died from complications of blunt force injuries",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
