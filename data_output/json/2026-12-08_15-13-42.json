@@ -1,0 +1,178 @@
+{
+  "run_time": "2026-12-08 15:13:42",
+  "story_count": 15,
+  "stories": [
+    {
+      "link": "https://apple.news/A1SGbKj0TTgqHJHVA3qJw4g",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "",
+      "publication": "The Wall Street Journal",
+      "author": "",
+      "headline": "Senate struggles to pass megabill with just days until shutdown",
+      "article_headline": "Senate struggles to pass megabill with just days until shutdown"
+    },
+    {
+      "link": "https://apple.news/ALKlQv1o4R7W2JU9HSpQ_UQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "2026-12-08 15:05:43",
+      "publication": "Reuters",
+      "author": "Tim Reid",
+      "headline": "Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate",
+      "article_headline": "Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate"
+    },
+    {
+      "link": "https://apple.news/Ao2VvB9tPQDilGXYOVNpzSw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "",
+      "publication": "Fox News",
+      "author": "",
+      "headline": "White House communications director Steven Cheung to step down in new year",
+      "article_headline": "White House communications director Steven Cheung to step down in new year"
+    },
+    {
+      "link": "https://apple.news/Az5oSgPbnQcCHHgZuxIuzeA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "Subway attacks are rare and falling, but Brooklyn killing has riders on edge",
+      "article_headline": "Subway attacks are rare and falling, but Brooklyn killing has riders on edge"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "2026-12-08 08:17:17",
+      "publication": "",
+      "author": "Veronika Bondarenko",
+      "headline": "American Airlines exits entire market",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/ALRiORiGIS3yRfUGRyvO-zg",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "2026-12-08 11:17:35",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "Over a dozen cereals recalled nationwide. See affected products",
+      "article_headline": "Over a dozen cereals recalled nationwide. See affected products"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "A Mother of 4 Vanished on a Mountain. 19 Years Later, They Found Her Camera Next to Her Remains. Its Last Photos Tell Why., Apple News Plus, Ted Katauskas",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/APOLqh6ebQu27RKJ8W3WT4Q",
+      "rank": 4,
+      "section": "trending",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "2026-12-07 17:18:15",
+      "publication": "BuzzFeed",
+      "author": "Claudia Santos",
+      "headline": "18 Food Trends Older People Grew Up With That Will Sound Totally Bizarre To Kids These Days",
+      "article_headline": "18 Food Trends Older People Grew Up With That Will Sound Totally Bizarre To Kids These Days"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Au_z5dyrHQIaD64PuNRRIHg?route=aHR0cHM6Ly9hcHBsZS5uZXdzL1ROc1RKT2t2eVJ0ZXBqMVk3Wk5ZamZnI25mZl9paWQ%3D",
+      "rank": 4,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "",
+      "publication": "Apple News Spotlight",
+      "author": "",
+      "headline": "14 tried-and-true presents that never go out of style",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "",
+      "publication": "Apple News Plus",
+      "author": "",
+      "headline": "BBC Science Focus Magazine, The hidden reason people regain weight after stopping GLP-1s, according to experts",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "2026-12-08 03:20:29",
+      "publication": "InStyle",
+      "author": "Essence Wiley",
+      "headline": "Not Cream, Not Black—This Cool Sweater Color Kate Middleton Wears on Repeat Will Be Everywhere in Two Months",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 15:13:42",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The common eating habit that could be adding years to your biological age",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
