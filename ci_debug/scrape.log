@@ -1,47 +1,41 @@
-Device: iPhone 17 Pro Max (8F28AB82-E741-43D2-8CA2-7E1A1C0FD514)
+Device: iPhone 17 Pro Max (53F06185-FD9D-4901-B900-E241B9D45EB6)
 Opening app...
 scrape step 1: tapped Continue
 scrape step 2: tapped Close
 scrape: feed visible and uncovered after 3 steps
 Collecting home page stories...
 Attempt 1: 2 cells, headers=[]
-  Long-pressing at 220, 528
+  Long-pressing at 220, 471
+  [top/1]
+    Publisher:        The Wall Street Journal
+    Display Headline: Senate struggles to pass megabill with just days until shutdown
+    Article Headline: Senate struggles to pass megabill with just days until shutdown
+    Link:             https://apple.news/A1SGbKj0TTgqHJHVA3qJw4g
+  Long-pressing at 220, 784
+  [top/2]
+    Publisher:        Reuters
+    Display Headline: Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate
+    Article Headline: Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate
+    Link:             https://apple.news/ALKlQv1o4R7W2JU9HSpQ_UQ
+Attempt 2: 7 cells, headers=[(393, 'trending'), (941, 'reader_favorites')]
+  Long-pressing at 220, 114
   No 'Copy Link' found, dismissing
-  Navigated away from home feed, swiping back...
-Attempt 2: 6 cells, headers=[(580, 'trending')]
-  Long-pressing at 220, 163
+  Long-pressing at 220, 180
   No 'Copy Link' found, dismissing
   Navigated away from home feed, swiping back...
 Attempt 3: 0 cells, headers=[]
-Attempt 4: 0 cells, headers=[]
-Attempt 5: 0 cells, headers=[]
-Attempt 6: 0 cells, headers=[(6058, 'popular')]
-Attempt 7: 0 cells, headers=[(5284, 'popular')]
-Attempt 8: 0 cells, headers=[(4507, 'popular')]
-Attempt 9: 0 cells, headers=[(3748, 'popular')]
-Attempt 10: 0 cells, headers=[(2794, 'popular')]
-Attempt 11: 0 cells, headers=[(1986, 'popular')]
-Attempt 12: 0 cells, headers=[(1170, 'popular')]
-Attempt 13: 3 cells, headers=[(348, 'popular')]
+Attempt 4: 0 cells, headers=[(3684, 'popular')]
+Attempt 5: 0 cells, headers=[(2864, 'popular')]
+Attempt 6: 0 cells, headers=[(2444, 'popular')]
+Attempt 7: 0 cells, headers=[(1665, 'popular')]
+Attempt 8: 1 cells, headers=[(736, 'popular')]
   Apple News+ story, skipping long-press
   [popular/1] (Apple News+)
-    Publisher:        Gathered
-    Display Headline: The deadliest cancer in the world: the symptom most people miss
+    Publisher:        Men’s Fitness UK
+    Display Headline: Can masturbation help you live longer? What every man over 50 should know, Suzanne Baum
     Article Headline: —
     Link:             —
-  Apple News+ story, skipping long-press
-  [popular/2] (Apple News+)
-    Publisher:        Grazia
-    Display Headline: Leonardo DiCaprio horrifically mocked for his appearance by popular star over new pictures – it’s vile
-    Article Headline: —
-    Link:             —
-  Apple News+ story, skipping long-press
-  [popular/3] (Apple News+)
-    Publisher:        BBC Science Focus Magazine
-    Display Headline: These are the best foods to lower your cholesterol, according to leading nutritionists
-    Article Headline: —
-    Link:             —
-Attempt 14: 4 cells, headers=[]
+Attempt 9: 4 cells, headers=[]
   Apple News+ story, skipping long-press
   [top/plus] (Apple News+)
     Publisher:        Entertainment Weekly
@@ -50,51 +44,32 @@ Attempt 14: 4 cells, headers=[]
     Link:             —
   Apple News+ story, skipping long-press
   [top/plus] (Apple News+)
-    Publisher:        Outside
-    Display Headline: A Mother of 4 Vanished on a Mountain. 19 Years Later, They Found Her Camera Next to Her Remains. Its Last Photos Tell Why., Ted Katauskas
+    Publisher:        Sports Illustrated
+    Display Headline: ‘Huge Embarrassment’—FIFA Take Decision on President Trump’s Peace Prize
     Article Headline: —
     Link:             —
-  Long-pressing at 220, 646
-  [top/3]
-    Publisher:        The Associated Press
-    Display Headline: Here’s what to know about New York Rep. Alexandria Ocasio-Cortez and her big announcement
-    Article Headline: Here’s what to know about New York Rep. Alexandria Ocasio-Cortez and her big announcement
-    Link:             https://apple.news/AQNHHzmyBScelcr0h8xGvhg
-  Long-pressing at 220, 822
-  [top/4]
-    Publisher:        The Associated Press
-    Display Headline: Jerry Jones insists that Brian Schottenheimer will finish the season for the fading Cowboys
-    Article Headline: Jerry Jones insists that Brian Schottenheimer will finish the season for the fading Cowboys
-    Link:             https://apple.news/A5mp3ek0GRPuYk0wzn4H3eQ
+  Apple News+ story, skipping long-press
+  [top/plus] (Apple News+)
+    Publisher:        New York Magazine
+    Display Headline: Trump Has Absurd New Excuse for Renaming the Kennedy Center
+    Article Headline: —
+    Link:             —
+  Apple News+ story, skipping long-press
+  [top/plus] (Apple News+)
+    Publisher:        Entertainment Weekly
+    Display Headline: Robert F. Kennedy and Ethel Kennedy's granddaughter Kyle died from complications of blunt force injuries
+    Article Headline: —
+    Link:             —
+Attempt 10: 5 cells, headers=[]
+Attempt 11: 4 cells, headers=[]
+Attempt 12: 4 cells, headers=[]
+Attempt 13: 4 cells, headers=[]
+Attempt 14: 4 cells, headers=[]
 Attempt 15: 4 cells, headers=[]
-  Long-pressing at 220, 172
-Run exceeded 900 seconds — terminating
-Device: iPhone 17 Pro Max (8F28AB82-E741-43D2-8CA2-7E1A1C0FD514)
-Opening app...
-wait_for_wda_teardown: WDA still listening on 127.0.0.1:8100 after 30s
-scrape: feed visible and uncovered after 1 steps
-Collecting home page stories...
-Attempt 1: 2 cells, headers=[]
-  Long-pressing at 220, 515
-  No 'Copy Link' found, dismissing
-  Long-pressing at 220, 823
-  No 'Copy Link' found, dismissing
-Attempt 2: 2 cells, headers=[]
-  Long-pressing at 220, 823
-  No 'Copy Link' found, dismissing
-Attempt 3: 2 cells, headers=[]
-Attempt 4: 2 cells, headers=[]
-  Long-pressing at 220, 823
-  No 'Copy Link' found, dismissing
-Attempt 5: 2 cells, headers=[]
-Attempt 6: 2 cells, headers=[]
-Attempt 7: 2 cells, headers=[]
-  Long-pressing at 220, 823
-  No 'Copy Link' found, dismissing
-Attempt 8: 2 cells, headers=[]
-Attempt 9: 2 cells, headers=[]
-Attempt 10: 2 cells, headers=[]
-  Long-pressing at 220, 823
-  No 'Copy Link' found, dismissing
-No stories found
+Attempt 16: 4 cells, headers=[]
+Attempt 17: 4 cells, headers=[]
+Attempt 18: 4 cells, headers=[]
+Attempt 19: 4 cells, headers=[]
+JSON saved to data_output/json/2026-12-08_15-33-12.json
+Saved 7 story rows
 wait_for_wda_teardown: WDA still listening on 127.0.0.1:8100 after 30s
