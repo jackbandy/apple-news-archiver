@@ -1,70 +1,112 @@
 Device: iPhone 17 Pro Max (53F06185-FD9D-4901-B900-E241B9D45EB6)
 Opening app...
 scrape step 1: tapped Continue
-scrape step 2: tapped Close
-scrape: feed visible and uncovered after 3 steps
+scrape: feed visible and uncovered after 2 steps
 Collecting home page stories...
 Attempt 1: 2 cells, headers=[]
-  Long-pressing at 220, 471
+  Long-pressing at 220, 481
   [top/1]
-    Publisher:        The Wall Street Journal
-    Display Headline: Senate struggles to pass megabill with just days until shutdown
-    Article Headline: Senate struggles to pass megabill with just days until shutdown
-    Link:             https://apple.news/A1SGbKj0TTgqHJHVA3qJw4g
-  Long-pressing at 220, 784
-Attempt 2: 7 cells, headers=[(383, 'trending'), (951, 'reader_favorites')]
-  Long-pressing at 220, 104
-  No 'Copy Link' found, dismissing
-  Long-pressing at 220, 170
+    Publisher:        The Associated Press
+    Display Headline: U.S. indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China
+    Article Headline: U.S. indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China
+    Link:             https://apple.news/A4-CQElCCSRau2aX2gltpvw
+  Long-pressing at 220, 810
   [top/2]
+    Publisher:        Reuters
+    Display Headline: Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate
+    Article Headline: Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate
+    Link:             https://apple.news/ALKlQv1o4R7W2JU9HSpQ_UQ
+Attempt 2: 6 cells, headers=[(397, 'trending')]
+  Long-pressing at 220, 118
+  [top/3]
+    Publisher:        Fox News
+    Display Headline: White House communications director Steven Cheung to step down in new year
+    Article Headline: White House communications director Steven Cheung to step down in new year
+    Link:             https://apple.news/Ao2VvB9tPQDilGXYOVNpzSw
+  Long-pressing at 220, 184
+  [top/4]
     Publisher:        USA TODAY
     Display Headline: Subway attacks are rare and falling, but Brooklyn killing has riders on edge
     Article Headline: Subway attacks are rare and falling, but Brooklyn killing has riders on edge
     Link:             https://apple.news/Az5oSgPbnQcCHHgZuxIuzeA
-  Long-pressing at 220, 235
+  Long-pressing at 220, 249
   No 'Copy Link' found, dismissing
-  Long-pressing at 220, 468
+  Long-pressing at 220, 502
   No 'Copy Link' found, dismissing
-  Navigated away from home feed, swiping back...
-Attempt 3: 0 cells, headers=[]
-Attempt 4: 0 cells, headers=[(5121, 'popular')]
-Attempt 5: 0 cells, headers=[(4248, 'popular')]
-Attempt 6: 0 cells, headers=[(3333, 'popular')]
-Attempt 7: 0 cells, headers=[(2384, 'popular')]
-Attempt 8: 0 cells, headers=[(1464, 'popular')]
-Attempt 9: 1 cells, headers=[(664, 'popular')]
-  Apple News+ story, skipping long-press
-  [popular/1] (Apple News+)
-    Publisher:        Men’s Fitness UK
-    Display Headline: Can masturbation help you live longer? What every man over 50 should know, Suzanne Baum
+  [trending/1] (no link)
+    Publisher:        —
+    Display Headline: I Agreed To See A Medical Fellow Instead Of My Doctor. I Wasn’t Prepared For What He Did During My Exam.
     Article Headline: —
     Link:             —
-Attempt 10: 4 cells, headers=[]
-  Long-pressing at 220, 169
-  [top/3]
-    Publisher:        The Salt Lake Tribune
-    Display Headline: Voices: Some family traditions put children at risk. I’m breaking the one I inherited.
-    Article Headline: Voices: Some family traditions put children at risk. I’m breaking the one I inherited.
-    Link:             https://apple.news/Afd46PkztT1Wd9SZm0ZldqQ
-  Long-pressing at 220, 345
-  [top/4]
-    Publisher:        The Salt Lake Tribune
-    Display Headline: Voices: I came to Utah legally. I could still be deported and imprisoned.
-    Article Headline: Voices: I came to Utah legally. I could still be deported and imprisoned.
-    Link:             https://apple.news/A4kEtxtIRSSiEXgMn-hGhOg
-  Long-pressing at 220, 521
-  [top/5]
-    Publisher:        The Washington Post
-    Display Headline: Opinion | How Amnesty International lost its conscience
-    Article Headline: Opinion | How Amnesty International lost its conscience
-    Link:             https://apple.news/A32Olx249SFOxZjp2sOlWhg
-  Long-pressing at 220, 697
-  [top/6]
-    Publisher:        The Salt Lake Tribune
-    Display Headline: CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use
-    Article Headline: CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use
-    Link:             https://apple.news/AjxmMx-qSQ7m5d-9Ew10oEg
-CI soft limit: stopping home-page collection after 1020s to save what was found
-JSON saved to data_output/json/2026-12-08_16-20-29.json
-Saved 7 story rows
+  Long-pressing at 220, 640
+  [trending/2]
+    Publisher:        BuzzFeed
+    Display Headline: I Legitimately Just Choked On My Diet Mountain Dew While Laughing At These 33 Pictures That Are Physically Impossible Not To Smile At
+    Article Headline: I Legitimately Just Choked On My Diet Mountain Dew While Laughing At These 33 Pictures That Are Physically Impossible Not To Smile At
+    Link:             https://apple.news/AW6vKBec2TYmPGLCBIyGSLQ
+  Apple News+ story, skipping long-press
+  [trending/3] (Apple News+)
+    Publisher:        —
+    Display Headline: Robert F. Kennedy and Ethel Kennedy's granddaughter Kyle died from complications of blunt force injuries
+    Article Headline: —
+    Link:             —
+Attempt 3: 4 cells, headers=[(91, 'reader_favorites')]
+  Apple News+ story, skipping long-press
+  [reader_favorites/1] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: Five ways to catch a liar, according to science
+    Article Headline: —
+    Link:             —
+  Apple News+ story, skipping long-press
+  [reader_favorites/2] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: The surprising real cause of prediabetes — and how to reverse it
+    Article Headline: —
+    Link:             —
+  Apple News+ story, skipping long-press
+  [reader_favorites/3] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: The three health habits that could give you 13 more years without dementia
+    Article Headline: —
+    Link:             —
+  Long-pressing at 220, 823
+  [reader_favorites/4]
+    Publisher:        Apple News Spotlight
+    Display Headline: 14 tried-and-true presents that never go out of style
+    Article Headline: —
+    Link:             https://apple.news/Au_z5dyrHQIaD64PuNRRIHg?route=aHR0cHM6Ly9hcHBsZS5uZXdzL1ROc1RKT2t2eVJ0ZXBqMVk3Wk5ZamZnI25mZl9paWQ%3D
+Attempt 4: 1 cells, headers=[(396, None)]
+Attempt 5: 7 cells, headers=[(165, None)]
+Attempt 6: 2 cells, headers=[]
+  Apple News+ story, skipping long-press
+  [top/plus] (Apple News+)
+    Publisher:        Apple News Plus
+    Display Headline: BBC Science Focus Magazine, The hidden reason people regain weight after stopping GLP-1s, according to experts
+    Article Headline: —
+    Link:             —
+  Apple News+ story, skipping long-press
+  [top/plus] (Apple News+)
+    Publisher:        The Atlantic
+    Display Headline: The Trump Show No More
+    Article Headline: —
+    Link:             —
+Attempt 7: 5 cells, headers=[]
+  Apple News+ story, skipping long-press
+  [top/plus] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: The common eating habit that could be adding years to your biological age
+    Article Headline: —
+    Link:             —
+Attempt 8: 4 cells, headers=[]
+Attempt 9: 7 cells, headers=[]
+Attempt 10: 5 cells, headers=[(246, None), (720, None)]
+Attempt 11: 4 cells, headers=[]
+Attempt 12: 3 cells, headers=[]
+Attempt 13: 2 cells, headers=[]
+Attempt 14: 3 cells, headers=[]
+Attempt 15: 3 cells, headers=[]
+Attempt 16: 3 cells, headers=[]
+Attempt 17: 3 cells, headers=[]
+JSON saved to data_output/json/2026-12-08_17-02-28.json
+Saved 14 story rows
 wait_for_wda_teardown: WDA still listening on 127.0.0.1:8100 after 30s
