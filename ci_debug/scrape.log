@@ -1,0 +1,21 @@
+Device: iPhone 17 Pro Max (53F06185-FD9D-4901-B900-E241B9D45EB6)
+Opening app...
+Collecting home page stories...
+Attempt 1: 3 cells, headers=[]
+  Long-pressing at 220, 484
+  No 'Copy Link' found, dismissing
+  Long-pressing at 115, 823
+  No 'Copy Link' found, dismissing
+  Long-pressing at 324, 823
+  No 'Copy Link' found, dismissing
+Attempt 2: 3 cells, headers=[]
+Attempt 3: 3 cells, headers=[]
+Attempt 4: 3 cells, headers=[]
+Attempt 5: 3 cells, headers=[]
+Attempt 6: 3 cells, headers=[]
+Attempt 7: 3 cells, headers=[]
+Attempt 8: 3 cells, headers=[]
+Attempt 9: 3 cells, headers=[]
+Attempt 10: 3 cells, headers=[]
+No stories found
+wait_for_wda_teardown: WDA still listening on 127.0.0.1:8100 after 30s
