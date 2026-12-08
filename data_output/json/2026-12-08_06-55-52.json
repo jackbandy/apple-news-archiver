@@ -1,0 +1,142 @@
+{
+  "run_time": "2026-12-08 06:55:52",
+  "story_count": 12,
+  "stories": [
+    {
+      "link": "https://apple.news/AakJfyDUgSKuNulrwBgVecQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "",
+      "publication": "NBC News",
+      "author": "",
+      "headline": "Trump threatens to pull troops and aid for Ukraine if Congress doesn’t avoid government shutdown",
+      "article_headline": "Trump threatens to pull troops and aid for Ukraine if Congress doesn’t avoid government shutdown"
+    },
+    {
+      "link": "https://apple.news/AjqOYlrF5Q6m838Yak6fU9A",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "2026-12-08 06:41:42",
+      "publication": "NPR",
+      "author": "Hansi Lo Wang",
+      "headline": "Can proof of citizenship be required to vote? Supreme Court to consider states’ authority.",
+      "article_headline": "Can proof of citizenship be required to vote? Supreme Court to consider states’ authority."
+    },
+    {
+      "link": "https://apple.news/AjQ4qk6u8R8aH3h5kkcIW2A",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "2026-12-08 06:42:32",
+      "publication": "The Washington Post",
+      "author": "Ian Duncan, Cat Zakrzewski, and Miriam Waldvogel",
+      "headline": "Nvidia’s top lawyer appeared to contradict Jensen Huang in congressional interview",
+      "article_headline": "Nvidia’s top lawyer appeared to contradict Jensen Huang in congressional interview"
+    },
+    {
+      "link": "https://apple.news/A2MPwI_aDTNqPQ5hmHszXNg",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "2026-12-08 06:40:18",
+      "publication": "The Associated Press",
+      "author": "",
+      "headline": "A far-right party will lead a German state for the first time since the Nazi era",
+      "article_headline": "A far-right party will lead a German state for the first time since the Nazi era"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The rising threat of “stealth hurricanes” that intensify with astonishing speed",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "2026-12-08 06:40:56",
+      "publication": "Business Insider",
+      "author": "Ben Shimkus",
+      "headline": "The real reasons why buying a new car costs so much",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A-_sg4LXdTte88Xf4iDDdmA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/A7tybxxYJT4Kfo87PHEk3KQ",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "2026-12-07 15:59:40",
+      "publication": "FORTUNE",
+      "author": "Sydney Lake",
+      "headline": "iPhone owners can claim a piece of Apple’s $250 million Siri settlement—and the fewer people who file by Dec. 21, the more everyone gets",
+      "article_headline": "iPhone owners can claim a piece of Apple’s $250 million Siri settlement—and the fewer people who file by Dec. 21, the more everyone gets"
+    },
+    {
+      "link": "https://apple.news/Ap2FYwteZQ56NFa-fj9v25g",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "2026-12-07 14:00:29",
+      "publication": "BuzzFeed",
+      "author": "Liz Richardson",
+      "headline": "\"I Can't. I Just Can't.\" People Are Calling Out The “Modern” Home Trends From This Year That Need To Disappear ASAP",
+      "article_headline": "\"I Can't. I Just Can't.\" People Are Calling Out The “Modern” Home Trends From This Year That Need To Disappear ASAP"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "2026-12-07 09:01:03",
+      "publication": "",
+      "author": "Rebecca Dancer and Kieaundria Bellamy",
+      "headline": "We Interviewed 4 Doctors on the Neck Creams That Actually Tighten and Tone—Reviewers Say They Have 'No More Turkey Neck'",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AmilHoPOcS1C_fzbPQo6iAQ",
+      "rank": 4,
+      "section": "trending",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "2026-12-07 11:01:03",
+      "publication": "Inc.",
+      "author": "ESTHER LIAN",
+      "headline": "A Joint Pain Supplement Was Linked to Faster Dementia Progression. The Risk Was 25 Percent Higher",
+      "article_headline": "A Joint Pain Supplement Was Linked to Faster Dementia Progression. The Risk Was 25 Percent Higher"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 06:55:52",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
