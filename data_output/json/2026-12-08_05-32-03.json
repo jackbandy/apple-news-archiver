@@ -1,0 +1,131 @@
+{
+  "run_time": "2026-12-08 05:32:03",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AjcFy6rwIQy2g53KNYsm44g",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "",
+      "publication": "The Associated Press",
+      "author": "",
+      "headline": "Schumer says Democratic majority will start with bills on stock trading, healthcare, and tariffs",
+      "article_headline": "Schumer says Democratic majority will start with bills on stock trading, healthcare, and tariffs"
+    },
+    {
+      "link": "https://apple.news/AjqOYlrF5Q6m838Yak6fU9A",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "2026-12-08 05:06:26",
+      "publication": "NPR",
+      "author": "Hansi Lo Wang",
+      "headline": "A Supreme Court case tests the limits of a state’s power over voter registration",
+      "article_headline": "A Supreme Court case tests the limits of a state’s power over voter registration"
+    },
+    {
+      "link": "https://apple.news/AjqOYlrF5Q6m838Yak6fU9A",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "2026-12-08 05:04:11",
+      "publication": "NPR",
+      "author": "Hansi Lo Wang",
+      "headline": "A Supreme Court case tests the limits of a state’s power over voter registration",
+      "article_headline": "A Supreme Court case tests the limits of a state’s power over voter registration"
+    },
+    {
+      "link": "https://apple.news/A6hiPOlLGRm2PtUko1GDYyA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "2026-12-08 05:05:50",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "District attorney to launch separate probe into ICE agent’s shooting of man in Texas",
+      "article_headline": "District attorney to launch separate probe into ICE agent’s shooting of man in Texas"
+    },
+    {
+      "link": "https://apple.news/AolQ1kY42Te6IiUXTHjjHXQ",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "",
+      "publication": "FOX Weather",
+      "author": "",
+      "headline": "Super El Niño could grow even stronger as signs point to another major weather shake-up",
+      "article_headline": "Super El Niño could grow even stronger as signs point to another major weather shake-up"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "2026-12-08 05:05:20",
+      "publication": "Business Insider",
+      "author": "Ben Shimkus",
+      "headline": "The real reasons why buying a new car costs so much",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A-_sg4LXdTte88Xf4iDDdmA",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "2026-12-07 12:37:55",
+      "publication": "",
+      "author": "Haein Jung",
+      "headline": "\"The Next Generation Isn’t Paying For That Sh*t\": 29 Things That Are Seriously At Risk Of Disappearing With The Baby Boomer Generation, And This Is Making Me Feel Really, Really, Really Blue",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 05:32:03",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
