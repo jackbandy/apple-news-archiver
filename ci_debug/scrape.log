@@ -1,0 +1,97 @@
+Device: iPhone 17 Pro Max (53F06185-FD9D-4901-B900-E241B9D45EB6)
+Opening app...
+scrape step 1: tapped Continue
+scrape step 2: tapped Close
+scrape: feed visible and uncovered after 3 steps
+Collecting home page stories...
+Attempt 1: 3 cells, headers=[]
+  Long-pressing at 220, 484
+  [top/1]
+    Publisher:        The Associated Press
+    Display Headline: Schumer says Democratic majority will start with bills on stock trading, healthcare, and tariffs
+    Article Headline: Schumer says Democratic majority will start with bills on stock trading, healthcare, and tariffs
+    Link:             https://apple.news/AjcFy6rwIQy2g53KNYsm44g
+  Long-pressing at 115, 823
+  [top/2]
+    Publisher:        Reuters
+    Display Headline: District attorney to launch separate probe into ICE agent’s shooting of man in Texas
+    Article Headline: District attorney to launch separate probe into ICE agent’s shooting of man in Texas
+    Link:             https://apple.news/A6hiPOlLGRm2PtUko1GDYyA
+  Long-pressing at 324, 823
+  [top/3]
+    Publisher:        FOX Weather
+    Display Headline: Super El Niño could grow even stronger as signs point to another major weather shake-up
+    Article Headline: —
+    Link:             https://apple.news/A6hiPOlLGRm2PtUko1GDYyA
+Attempt 2: 4 cells, headers=[(602, 'trending')]
+  Long-pressing at 220, 216
+  [top/4]
+    Publisher:        BBC News
+    Display Headline: New stained-glass windows unveiled in Notre-Dame Cathedral
+    Article Headline: New stained-glass windows unveiled in Notre-Dame Cathedral
+    Link:             https://apple.news/AR8rw9XI7SziqUJj3HHOWlw
+  Apple News+ story, skipping long-press
+  [top/plus] (Apple News+)
+    Publisher:        Los Angeles Times
+    Display Headline: Should Lake Powell be drained? A shrinking reservoir reveals a stunning natural wonder., Audio, 1 min
+    Article Headline: —
+    Link:             —
+  Long-pressing at 220, 707
+  [trending/1]
+    Publisher:        BuzzFeed
+    Display Headline: 24 False "Facts" Older Adults Were Taught In School That Scientists Have Since Proven To Be Completely Wrong
+    Article Headline: 24 False "Facts" Older Adults Were Taught In School That Scientists Have Since Proven To Be Completely Wrong
+    Link:             https://apple.news/A5J3AG4DPSFOq59d0R5sV1w
+  Long-pressing at 220, 823
+  [trending/2]
+    Publisher:        FORTUNE
+    Display Headline: iPhone owners can claim a piece of Apple’s $250 million Siri settlement—and the fewer people who file by Dec. 21, the more everyone gets
+    Article Headline: iPhone owners can claim a piece of Apple’s $250 million Siri settlement—and the fewer people who file by Dec. 21, the more everyone gets
+    Link:             https://apple.news/A7tybxxYJT4Kfo87PHEk3KQ
+Attempt 3: 4 cells, headers=[(290, 'reader_favorites')]
+  Long-pressing at 220, 181
+  [top/5]
+    Publisher:        A Joint Pain Supplement Was Linked to Faster Dementia Progression. The Risk Was 25 Percent Higher
+    Display Headline: 17 hours ago, ESTHER LIAN
+    Article Headline: A Joint Pain Supplement Was Linked to Faster Dementia Progression. The Risk Was 25 Percent Higher
+    Link:             https://apple.news/AmilHoPOcS1C_fzbPQo6iAQ
+  Apple News+ story, skipping long-press
+  [reader_favorites/1] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: Five ways to catch a liar, according to science
+    Article Headline: —
+    Link:             —
+  Apple News+ story, skipping long-press
+  [reader_favorites/2] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: The surprising real cause of prediabetes — and how to reverse it
+    Article Headline: —
+    Link:             —
+  Apple News+ story, skipping long-press
+  [reader_favorites/3] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: The three health habits that could give you 13 more years without dementia
+    Article Headline: —
+    Link:             —
+Attempt 4: 1 cells, headers=[(479, None)]
+Attempt 5: 3 cells, headers=[(272, None)]
+Attempt 6: 1 cells, headers=[]
+  Apple News+ story, skipping long-press
+  [top/plus] (Apple News+)
+    Publisher:        Apple News Plus
+    Display Headline: The Wall Street Journal, How Jensen Huang and His Top Lawyer Differed in Their Testimony
+    Article Headline: —
+    Link:             —
+Attempt 7: 5 cells, headers=[]
+Attempt 8: 5 cells, headers=[]
+Attempt 9: 9 cells, headers=[]
+Attempt 10: 5 cells, headers=[(342, None), (816, None)]
+Attempt 11: 3 cells, headers=[]
+Attempt 12: 2 cells, headers=[]
+Attempt 13: 3 cells, headers=[]
+Attempt 14: 3 cells, headers=[]
+Attempt 15: 2 cells, headers=[]
+Attempt 16: 3 cells, headers=[]
+JSON saved to data_output/json/2026-12-08_03-48-26.json
+Saved 12 story rows
+wait_for_wda_teardown: WDA still listening on 127.0.0.1:8100 after 30s
