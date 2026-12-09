@@ -1,0 +1,143 @@
+{
+  "run_time": "2026-12-09 08:00:06",
+  "story_count": 12,
+  "stories": [
+    {
+      "link": "https://apple.news/AQTA84c__Qa6jSTvzUnFPZg",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "2026-12-09 07:30:41",
+      "publication": "The Wall Street Journal",
+      "author": "James Romoser and Louise Radnofsky",
+      "headline": "Supreme Court confronts one of Trump’s sharpest deportation tools",
+      "article_headline": "Supreme Court confronts one of Trump’s sharpest deportation tools"
+    },
+    {
+      "link": "https://apple.news/ALijWX7DZSy6aj6F5HWwyPQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Trump berates Fed governors ahead of likely interest-rate hike",
+      "article_headline": "Trump berates Fed governors ahead of likely interest-rate hike"
+    },
+    {
+      "link": "https://apple.news/AG6b3rOJYQxqMT9Am-S9HvQ",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "2026-12-09 07:30:46",
+      "publication": "Fox News",
+      "author": "Sophia Compton and Jennifer Griffin",
+      "headline": "House alleges U.S. intelligence agencies manipulated “Havana syndrome” evidence",
+      "article_headline": "House alleges U.S. intelligence agencies manipulated “Havana syndrome” evidence"
+    },
+    {
+      "link": "https://apple.news/AeTIomf4BSd-naBMSC0w9Qw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "2026-12-09 07:31:28",
+      "publication": "CBS News",
+      "author": "Kerry Breen",
+      "headline": "Record-size shark tracked off the North Carolina coast",
+      "article_headline": "Record-size shark tracked off the North Carolina coast"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "2026-12-09 07:32:01",
+      "publication": "The San Francisco Standard",
+      "author": "Dan Schwartz",
+      "headline": "Someone is poisoning Lake Tahoe’s trees. Locals agree on who to blame.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AUXNwXG7TSfKeBZ9ClLUnJQ",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AzO2vujUVSXCOyC8Pid66-g",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "2026-12-09 04:07:37",
+      "publication": "BuzzFeed",
+      "author": "Jake Farrington",
+      "headline": "People Are Revealing Their Jaw-Dropping \"I've Tried It Once, But I'll Never Do It Again\" Experiences",
+      "article_headline": "People Are Revealing Their Jaw-Dropping \"I've Tried It Once, But I'll Never Do It Again\" Experiences"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "A Mother of 4 Vanished on a Mountain. 19 Years Later, They Found Her Camera Next to Her Remains. Its Last Photos Tell Why., Apple News Plus, Ted Katauskas",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A2NgmxqjkQUWJ3WVHbS6TEQ",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "2026-12-08 19:08:31",
+      "publication": "CBS News",
+      "author": "",
+      "headline": "Missouri man dies after eating cheesesteak",
+      "article_headline": "Missouri man dies after eating cheesesteak"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-09 08:00:06",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Bon Appétit, RECIPE,  3.6 (83)",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
