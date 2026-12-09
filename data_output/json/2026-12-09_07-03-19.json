@@ -1,0 +1,110 @@
+{
+  "run_time": "2026-12-09 07:03:19",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AG6b3rOJYQxqMT9Am-S9HvQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-09 07:03:19",
+      "pub_time": "2026-12-09 06:52:07",
+      "publication": "Fox News",
+      "author": "Sophia Compton and Jennifer Griffin",
+      "headline": "House alleges U.S. intelligence agencies manipulated “Havana syndrome” evidence",
+      "article_headline": "House alleges U.S. intelligence agencies manipulated “Havana syndrome” evidence"
+    },
+    {
+      "link": "https://apple.news/AeTIomf4BSd-naBMSC0w9Qw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-09 07:03:19",
+      "pub_time": "2026-12-09 06:52:57",
+      "publication": "CBS News",
+      "author": "Kerry Breen",
+      "headline": "Record-size shark tracked off the North Carolina coast",
+      "article_headline": "Record-size shark tracked off the North Carolina coast"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-09 07:03:19",
+      "pub_time": "2026-12-09 06:53:35",
+      "publication": "The San Francisco Standard",
+      "author": "Dan Schwartz",
+      "headline": "Someone is poisoning Lake Tahoe’s trees. Locals agree on who to blame.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AUXNwXG7TSfKeBZ9ClLUnJQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-09 07:03:19",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-09 07:03:19",
+      "pub_time": "2026-12-08 07:06:37",
+      "publication": "Does Weed Make You More Paranoid Instead of Relax Your Brain? Scientists Finally Figured Out Why.",
+      "author": "",
+      "headline": "1 day ago, Darren Orf",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ACsu4LiJjRsCMg4UODxvyUA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-09 07:03:19",
+      "pub_time": "2026-12-08 16:06:37",
+      "publication": "Is bitcoin dead",
+      "author": "",
+      "headline": "for real this time?",
+      "article_headline": "Is bitcoin dead, for real this time?"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-09 07:03:19",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-09 07:03:19",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-09 07:03:19",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
