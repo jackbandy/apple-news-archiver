@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <AppiumAUT>
-  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="News" label="News" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="" processId="12332" bundleId="com.apple.news">
+  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="News" label="News" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="" processId="16364" bundleId="com.apple.news">
     <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
       <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
         <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="956" index="0" traits="">
@@ -19,7 +19,7 @@
                             <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="440" height="192" index="0" traits="">
                               <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="57" width="408" height="76" index="0" traits="">
                                 <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="62" width="408" height="62" index="0" traits="">
-                                  <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="News&#10;December 8" name="News&#10;December 8" label="News&#10;December 8" enabled="true" visible="false" accessible="true" x="16" y="57" width="408" height="76" index="0" traits="Header, StaticText"/>
+                                  <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="News&#10;December 9" name="News&#10;December 9" label="News&#10;December 9" enabled="true" visible="false" accessible="true" x="16" y="57" width="408" height="76" index="0" traits="Header, StaticText"/>
                                   <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="304" y="94" width="120" height="2" index="1" traits="">
                                     <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="304" y="94" width="120" height="2" index="0" traits="">
                                       <XCUIElementTypeOther type="XCUIElementTypeOther" name="SponsorshipAdView" enabled="true" visible="false" accessible="false" x="304" y="94" width="120" height="0" index="0" traits="">
@@ -97,24 +97,24 @@
                                       </XCUIElementTypeOther>
                                     </XCUIElementTypeLink>
                                   </XCUIElementTypeOther>
-                                  <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="16" y="251" width="408" height="460" index="3" traits="">
-                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="251" width="408" height="460" index="0" traits="">
-                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="The Associated Press, U.S. indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China, 3 minutes ago, Eric Tucker and Alanna Durkin Richer" label="The Associated Press, U.S. indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China, 3 minutes ago, Eric Tucker and Alanna Durkin Richer" enabled="true" visible="true" accessible="true" x="16" y="251" width="408" height="460" index="0" traits=""/>
+                                  <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="16" y="251" width="408" height="434" index="3" traits="">
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="251" width="408" height="434" index="0" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="Reuters, Houthi missile attack on landmark Kingdom Tower in Riyadh injures 13, 2 hours ago, Timour Azhari" label="Reuters, Houthi missile attack on landmark Kingdom Tower in Riyadh injures 13, 2 hours ago, Timour Azhari" enabled="true" visible="true" accessible="true" x="16" y="251" width="408" height="434" index="0" traits=""/>
                                     </XCUIElementTypeOther>
                                   </XCUIElementTypeCell>
-                                  <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="16" y="721" width="408" height="178" index="4" traits="">
-                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="721" width="408" height="178" index="0" traits="">
-                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="721" width="408" height="178" index="0" traits="">
-                                        <XCUIElementTypeOther type="XCUIElementTypeOther" name="Reuters, Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate" label="Reuters, Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate" enabled="true" visible="true" accessible="true" x="16" y="721" width="408" height="178" index="0" traits=""/>
-                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="30" y="861" width="148" height="24" index="1" traits="">
-                                          <XCUIElementTypeButton type="XCUIElementTypeButton" name="More politics coverage" label="More politics coverage" enabled="true" visible="false" accessible="true" x="30" y="861" width="148" height="24" index="0" traits="Button"/>
+                                  <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="false" x="16" y="695" width="408" height="178" index="4" traits="">
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="695" width="408" height="178" index="0" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="16" y="695" width="408" height="178" index="0" traits="">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" name="USA TODAY, House, Senate Republicans on a collision course with shutdown looming" label="USA TODAY, House, Senate Republicans on a collision course with shutdown looming" enabled="true" visible="true" accessible="true" x="16" y="695" width="408" height="178" index="0" traits=""/>
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="30" y="835" width="148" height="24" index="1" traits="">
+                                          <XCUIElementTypeButton type="XCUIElementTypeButton" name="More politics coverage" label="More politics coverage" enabled="true" visible="false" accessible="true" x="30" y="835" width="148" height="24" index="0" traits="Button"/>
                                         </XCUIElementTypeOther>
                                       </XCUIElementTypeOther>
                                     </XCUIElementTypeOther>
                                   </XCUIElementTypeCell>
-                                  <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="false" accessible="false" x="16" y="909" width="408" height="166" index="5" traits="">
-                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="16" y="909" width="408" height="166" index="0" traits="">
-                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="The Washington Post, Democrats say they’re close to deal with White House to stop funding Iran war, 3 minutes ago, Jarrell Dillard" label="The Washington Post, Democrats say they’re close to deal with White House to stop funding Iran war, 3 minutes ago, Jarrell Dillard" enabled="true" visible="false" accessible="true" x="16" y="909" width="408" height="166" index="0" traits=""/>
+                                  <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="false" accessible="false" x="16" y="883" width="408" height="166" index="5" traits="">
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="16" y="883" width="408" height="166" index="0" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="Fox News, U.S. intelligence agencies manipulated “Havana Syndrome” medical evidence, House report alleges, 2 hours ago, Sophia Compton and Jennifer Griffin" label="Fox News, U.S. intelligence agencies manipulated “Havana Syndrome” medical evidence, House report alleges, 2 hours ago, Sophia Compton and Jennifer Griffin" enabled="true" visible="false" accessible="true" x="16" y="883" width="408" height="166" index="0" traits=""/>
                                     </XCUIElementTypeOther>
                                   </XCUIElementTypeCell>
                                   <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 11 pages" label="Vertical scroll bar, 11 pages" enabled="true" visible="true" accessible="false" x="407" y="192" width="30" height="681" index="6" traits="Adjustable">
