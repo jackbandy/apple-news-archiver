@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-09 06:00:37",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AQTA84c__Qa6jSTvzUnFPZg",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-09 06:00:37",
+      "pub_time": "2026-12-09 05:46:41",
+      "publication": "The Wall Street Journal",
+      "author": "James Romoser and Louise Radnofsky",
+      "headline": "Supreme Court confronts one of Trump’s sharpest deportation tools",
+      "article_headline": "Supreme Court confronts one of Trump’s sharpest deportation tools"
+    },
+    {
+      "link": "https://apple.news/ALKlQv1o4R7W2JU9HSpQ_UQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-09 06:00:37",
+      "pub_time": "2026-12-09 05:47:30",
+      "publication": "Reuters",
+      "author": "Tim Reid",
+      "headline": "Without Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate",
+      "article_headline": "Without Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate"
+    },
+    {
+      "link": "https://apple.news/ALnI9g9TxQHmaWFJp_G2TPg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-09 06:00:37",
+      "pub_time": "2026-12-09 05:48:09",
+      "publication": "The Guardian",
+      "author": "George Chidi",
+      "headline": "14 sailors died by suicide during Iran war, Pentagon confirms",
+      "article_headline": "14 sailors died by suicide during Iran war, Pentagon confirms"
+    },
+    {
+      "link": "https://apple.news/AG6b3rOJYQxqMT9Am-S9HvQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-09 06:00:37",
+      "pub_time": "2026-12-09 05:46:05",
+      "publication": "Fox News",
+      "author": "Sophia Compton and Jennifer Griffin",
+      "headline": "House alleges U.S. intelligence agencies manipulated “Havana Syndrome” evidence",
+      "article_headline": "House alleges U.S. intelligence agencies manipulated “Havana Syndrome” evidence"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-09 06:00:37",
+      "pub_time": "2026-12-09 05:46:43",
+      "publication": "Business Insider",
+      "author": "Kelsey Vlamis",
+      "headline": "Anthropic’s latest discovery is out of this world",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-09 06:00:37",
+      "pub_time": "2026-12-09 05:46:43",
+      "publication": "The San Francisco Standard",
+      "author": "Dan Schwartz",
+      "headline": "Someone is poisoning Lake Tahoe’s trees. Locals agree on who to blame.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AUXNwXG7TSfKeBZ9ClLUnJQ",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-09 06:00:37",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-09 06:00:37",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-09 06:00:37",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
