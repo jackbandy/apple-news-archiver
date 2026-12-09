@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-09 02:06:13",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AO37Cb2ozTF2T0UDZW5HrPw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-09 02:06:13",
+      "pub_time": "2026-12-09 00:06:20",
+      "publication": "Reuters",
+      "author": "Timour Azhari",
+      "headline": "Houthi missile attack on landmark Kingdom Tower in Riyadh injures 13",
+      "article_headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark"
+    },
+    {
+      "link": "https://apple.news/AFrccdCTiQkm1EtXDh-J-6A",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-09 02:06:13",
+      "pub_time": "",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "House, Senate Republicans on a collision course with shutdown looming",
+      "article_headline": "House, Senate Republicans on a collision course with shutdown looming"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-09 02:06:13",
+      "pub_time": "2026-12-09 00:09:28",
+      "publication": "Business Insider",
+      "author": "Kelsey Vlamis",
+      "headline": "Anthropic’s latest discovery is out of this world",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-09 02:06:13",
+      "pub_time": "",
+      "publication": "The New Yorker",
+      "author": "",
+      "headline": "A Medicaid fraud scandal is roiling Columbus, Ohio. One community is facing attacks in the fallout., Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AVRHAS0QLT5qy_NGLLW7B5g",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-09 02:06:13",
+      "pub_time": "2026-12-09 01:09:28",
+      "publication": "BuzzFeed",
+      "author": "Julia Corrigan",
+      "headline": "Adults Are Sharing The \"Oh Crap\" Moments Where They Realized They've Been Doing Something The Wrong Way For Years, And It's Too Relatable",
+      "article_headline": "Adults Are Sharing The \"Oh Crap\" Moments Where They Realized They've Been Doing Something The Wrong Way For Years, And It's Too Relatable"
+    },
+    {
+      "link": "https://apple.news/A_pShSLJsQ5GTPwdnU94yAw",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-09 02:06:13",
+      "pub_time": "2026-12-08 14:10:05",
+      "publication": "TMZ",
+      "author": "TMZ Staff",
+      "headline": "Little Girl Walks Past Mountain Lion in Terrifying Video",
+      "article_headline": "Little Girl Walks Past Mountain Lion in Terrifying Video"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "popular",
+      "run_time": "2026-12-09 02:06:13",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Experts gave 28 people a single dose of psychedelics. A month later their personalities had drastically changed",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "popular",
+      "run_time": "2026-12-09 02:06:13",
+      "pub_time": "2026-12-05 02:14:03",
+      "publication": "Entertainment Weekly",
+      "author": "Emma Madden",
+      "headline": "She appeared in 'Predator 2' and 'Murder, She Wrote.' Now she’s headed to federal prison",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "popular",
+      "run_time": "2026-12-09 02:06:13",
+      "pub_time": "2026-12-08 08:14:03",
+      "publication": "Entertainment Weekly",
+      "author": "Leigh Blickley",
+      "headline": "Beloved singer-songwriter loses Massachusetts home in massive fire",
+      "article_headline": "Adults Are Sharing The \"Oh Crap\" Moments Where They Realized They've Been Doing Something The Wrong Way For Years, And It's Too Relatable"
+    }
+  ]
+}
