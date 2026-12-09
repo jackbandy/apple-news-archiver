@@ -16,6 +16,11 @@ adjustments, leaving get_stories.py itself unchanged:
    hosted runner takes 9-15 minutes, so a slow runner lost the whole run.
    That hard limit is raised to SCRAPE_HARD_SECONDS (default 1320) so the
    soft stop gets there first.
+5. Keep the stories already found when collection stops early. An error
+   inside collect_home_page (for example a story cell that disappears
+   while it is being read) made main() skip saving; the wrapper returns
+   the stories collected up to that point instead. If the hard limit
+   fires, it saves them before exiting.
 '''
 import os
 import sys
@@ -84,6 +89,38 @@ def _range(*args):
     return attempts()
 
 
+_collect_home_page = get_stories.collect_home_page
+
+
+def _stories_so_far(tb):
+    # The traceback keeps collect_home_page's frame alive; read its list.
+    while tb is not None:
+        if tb.tb_frame.f_code is _collect_home_page.__code__:
+            return list(tb.tb_frame.f_locals.get('stories') or [])
+        tb = tb.tb_next
+    return []
+
+
+def collect_home_page(driver, run_time):
+    try:
+        return _collect_home_page(driver, run_time)
+    except Exception as e:
+        stories = _stories_so_far(e.__traceback__)
+        print('CI: collection stopped by {}; keeping the {} stories found so far'
+              .format(type(e).__name__, len(stories)))
+        return stories
+    except SystemExit as e:
+        # get_stories.py's hard time limit. main() won't save, so save here.
+        stories = _stories_so_far(e.__traceback__)
+        if stories:
+            get_stories.save_stories(stories)
+            get_stories.save_json(stories, run_time)
+            print('CI: hard limit hit; saved the {} stories found so far'
+                  .format(len(stories)))
+        raise
+
+
+get_stories.collect_home_page = collect_home_page
 get_stories.start_driver = start_driver
 get_stories.swipe = swipe
 get_stories.range = _range
