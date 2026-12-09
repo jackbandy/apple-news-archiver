@@ -1,0 +1,145 @@
+{
+  "run_time": "2026-12-08 19:01:59",
+  "story_count": 12,
+  "stories": [
+    {
+      "link": "https://apple.news/A4-CQElCCSRau2aX2gltpvw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "",
+      "publication": "The Associated Press",
+      "author": "",
+      "headline": "U.S. indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+      "article_headline": "U.S. indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China"
+    },
+    {
+      "link": "https://apple.news/ALKlQv1o4R7W2JU9HSpQ_UQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate",
+      "article_headline": "Without Alexandria Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "2026-12-08 18:08:06",
+      "publication": "The Wall Street Journal",
+      "author": "Bertrand Benoit",
+      "headline": "A German state has a far-right government for the first time since World War II",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "",
+      "publication": "The New Yorker",
+      "author": "",
+      "headline": "A Medicaid fraud scandal is roiling Columbus, Ohio. One community is facing attacks in the fallout., Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AaSd_Qz61QNak7-Wp9Q2DFw",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "2026-12-08 09:04:06",
+      "publication": "HuffPost",
+      "author": "Sandra Hager Eliason",
+      "headline": "I Agreed To See A Medical Fellow Instead Of My Doctor. I Wasn’t Prepared For What He Did During My Exam.",
+      "article_headline": "I Agreed To See A Medical Fellow Instead Of My Doctor. I Wasn’t Prepared For What He Did During My Exam."
+    },
+    {
+      "link": "https://apple.news/AUbxgbJCvQsWy5s1erR8QmQ",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "2026-12-08 08:04:55",
+      "publication": "BuzzFeed",
+      "author": "Kristen Harris",
+      "headline": "People Are Sharing The \"Forgotten\" Christmas Traditions That They Wish We Could Bring Back",
+      "article_headline": "People Are Sharing The \"Forgotten\" Christmas Traditions That They Wish We Could Bring Back"
+    },
+    {
+      "link": "https://apple.news/ACsu4LiJjRsCMg4UODxvyUA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "2026-12-08 16:05:50",
+      "publication": "Is bitcoin dead",
+      "author": "",
+      "headline": "for real this time?",
+      "article_headline": "Is bitcoin dead, for real this time?"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "2026-12-08 03:06:53",
+      "publication": "Apple News Plus",
+      "author": "Essence Wiley",
+      "headline": "InStyle, Not Cream, Not Black—This Cool Sweater Color Kate Middleton Wears on Repeat Will Be Everywhere in Two Months",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-08 19:01:59",
+      "pub_time": "2026-12-08 17:07:03",
+      "publication": "The Atlantic",
+      "author": "Janay Kingsberry",
+      "headline": "The Trump Show No More",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
