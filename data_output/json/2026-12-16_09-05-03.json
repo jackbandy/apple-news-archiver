@@ -1,0 +1,143 @@
+{
+  "run_time": "2026-12-16 09:05:03",
+  "story_count": 12,
+  "stories": [
+    {
+      "link": "https://apple.news/AHnmF7oUySBiYBO3F3jwvcw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "Supreme Court to hear Trump’s appeal of $83 million E. Jean Carroll verdict",
+      "article_headline": "Supreme Court to hear Trump’s appeal of $83 million E. Jean Carroll verdict"
+    },
+    {
+      "link": "https://apple.news/AgkbArWYsRhem03TZ_1YQGA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "",
+      "publication": "NPR",
+      "author": "",
+      "headline": "States sue OpenAI, Meta, Anthropic, and Chinese AI giants over “catastrophic” risks",
+      "article_headline": "States sue OpenAI, Meta, Anthropic, and Chinese AI giants over “catastrophic” risks"
+    },
+    {
+      "link": "https://apple.news/ALbvm8MsLRRaFJSLBRjFpEA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "2026-12-16 09:02:42",
+      "publication": "NBC News",
+      "author": "Andrew Jones",
+      "headline": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
+      "article_headline": "Stolen Nvidia chips worth $200 million recovered from trailers in California"
+    },
+    {
+      "link": "https://apple.news/AZlY-fz2hSmuruVNnh4MPCA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "2026-12-16 09:03:32",
+      "publication": "The Wall Street Journal",
+      "author": "Andrew Tangel",
+      "headline": "LaGuardia air-traffic controllers fired after leaving work early before deadly March collision",
+      "article_headline": "LaGuardia air-traffic controllers fired after leaving work early before deadly March collision"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "2026-12-16 09:04:28",
+      "publication": "The Atlantic",
+      "author": "Yvonne Wingett Sanchez",
+      "headline": "The 19-year-old who ran for office on a whim — and won",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "2026-12-15 14:09:22",
+      "publication": "HuffPost",
+      "author": "Carly Ledbetter",
+      "headline": "Jake Reiner Says His Mom’s Last Text Tells A Very Different Story About His Parents’ Final Night",
+      "article_headline": "Jake Reiner Says His Mom’s Last Text Tells A Very Different Story About His Parents’ Final Night"
+    },
+    {
+      "link": "https://apple.news/AvQcbgJI1R9icDJEz7AF3cQ",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "2026-12-16 04:10:43",
+      "publication": "Fast Company",
+      "author": "",
+      "headline": "Apple just gave everyone a way to block rogue AI agents. Here’s how to use it",
+      "article_headline": "Apple just gave everyone a way to block rogue AI agents. Here’s how to use it"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "2026-12-15 15:11:27",
+      "publication": "",
+      "author": "Lauren Thomann",
+      "headline": "People Are Sharing the “Adult Cheat Codes” That Make Life So Much Easier—Here Are 9 Worth Trying",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Akib261F7SGaH0f_Dx-SdOA",
+      "rank": 4,
+      "section": "trending",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "2026-12-15 18:11:27",
+      "publication": "BuzzFeed",
+      "author": "Jake Farrington",
+      "headline": "\"I Make More Money, And ALL I DO IS PUSH TWO BUTTONS\": People Are Sharing The Jobs That You Might Not Expect Make Big Bucks",
+      "article_headline": "\"I Make More Money, And ALL I DO IS PUSH TWO BUTTONS\": People Are Sharing The Jobs That You Might Not Expect Make Big Bucks"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 09:05:03",
+      "pub_time": "",
+      "publication": "Real Simple",
+      "author": "",
+      "headline": "The 2 Anti-Inflammatory Foods Nutritionists Say Make the Biggest Difference, Lisa Milbrand",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
