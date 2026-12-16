@@ -1,0 +1,122 @@
+{
+  "run_time": "2026-12-16 17:03:37",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/AKu37fOVDRHKozneh3iBFAw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-16 17:03:37",
+      "pub_time": "",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Law requiring release of Epstein files takes effect at midnight without Trump action",
+      "article_headline": "Law requiring release of Epstein files takes effect at midnight without Trump action"
+    },
+    {
+      "link": "https://apple.news/A81ob4by5RSKFhzTp2xupTg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-16 17:03:37",
+      "pub_time": "",
+      "publication": "POLITICO",
+      "author": "",
+      "headline": "House Democrats release principles for regulating AI",
+      "article_headline": "House Democrats release principles for regulating AI"
+    },
+    {
+      "link": "https://apple.news/AM0dmKnM_TGGUEhB8CQrUZg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-16 17:03:37",
+      "pub_time": "2026-12-16 16:21:18",
+      "publication": "The Washington Post",
+      "author": "Amy B Wang",
+      "headline": "National parks to allow guns in visitor centers, other public facilities",
+      "article_headline": "National parks to allow guns in visitor centers, other public facilities"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 17:03:37",
+      "pub_time": "2026-12-16 16:22:06",
+      "publication": "Scientific American",
+      "author": "Adam Kovac",
+      "headline": "Astronomers find a ghostly galaxy filled with giant stars",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 17:03:37",
+      "pub_time": "2026-12-16 16:22:06",
+      "publication": "Los Angeles Times",
+      "author": "Lauren Barack",
+      "headline": "Is this Frank Lloyd Wright house falling apart? A spat erupts over an L.A. landmark.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 17:03:37",
+      "pub_time": "2026-12-16 09:06:18",
+      "publication": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+      "author": "",
+      "headline": "8 hours ago, Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A3X3xdoJpQB2fNXPAs-fSlg",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-16 17:03:37",
+      "pub_time": "2026-12-16 10:06:18",
+      "publication": "Volvo CEO makes troubling admission in leaked email to employees",
+      "author": "",
+      "headline": "7 hours ago, Mwangi Enos and Dana Sullivan Kilroy",
+      "article_headline": "Volvo CEO makes troubling admission in leaked email to employees"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 17:03:37",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 17:03:37",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 17:03:37",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
