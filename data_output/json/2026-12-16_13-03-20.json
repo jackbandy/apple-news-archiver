@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-16 13:03:20",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AwYDpFjcGRYeoECIsd-L6TA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-16 13:03:20",
+      "pub_time": "",
+      "publication": "The Guardian",
+      "author": "",
+      "headline": "Supreme Court to review $83 million verdict that Trump defamed E. Jean Carroll",
+      "article_headline": "Supreme Court to review $83 million verdict that Trump defamed E. Jean Carroll"
+    },
+    {
+      "link": "https://apple.news/AFVljUahGQCqMwVD_Fj6CTQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-16 13:03:20",
+      "pub_time": "2026-12-16 12:04:59",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "Nationwide warrant out for immigration agent charged with murder in Alex Pretti’s death",
+      "article_headline": "Nationwide warrant out for immigration agent charged with murder in Alex Pretti’s death"
+    },
+    {
+      "link": "https://apple.news/Am866BZn9REu4BPeu7Jh55g",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-16 13:03:20",
+      "pub_time": "2026-12-16 12:05:55",
+      "publication": "The Washington Post",
+      "author": "Lior Soroka",
+      "headline": "At least 2 dead after Israel says it accidentally struck U.N. facility in Syria",
+      "article_headline": "At least 2 dead after Israel says it accidentally struck U.N. facility in Syria"
+    },
+    {
+      "link": "https://apple.news/Ak0HNMtVeSmOCjV8MGEn32A",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-16 13:03:20",
+      "pub_time": "2026-12-16 12:06:34",
+      "publication": "Reuters",
+      "author": "Jody Godoy",
+      "headline": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "article_headline": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 13:03:20",
+      "pub_time": "2026-12-16 12:07:19",
+      "publication": "The Wall Street Journal",
+      "author": "Jeanne Whalen and Oyin Adedoyin",
+      "headline": "Americans headed into retirement are loaded with stocks — and rethinking the risks",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AvQcbgJI1R9icDJEz7AF3cQ",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-16 13:03:20",
+      "pub_time": "2026-12-16 04:08:22",
+      "publication": "Apple just gave everyone a way to block rogue AI agents. Here’s how to use it",
+      "author": "",
+      "headline": "9 hours ago",
+      "article_headline": "Apple just gave everyone a way to block rogue AI agents. Here’s how to use it"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 13:03:20",
+      "pub_time": "2026-12-16 09:09:16",
+      "publication": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+      "author": "",
+      "headline": "4 hours ago, Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 13:03:20",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 13:03:20",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
