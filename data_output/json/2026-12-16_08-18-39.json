@@ -1,0 +1,108 @@
+{
+  "run_time": "2026-12-16 08:18:39",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AgkbArWYsRhem03TZ_1YQGA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-16 08:18:39",
+      "pub_time": "",
+      "publication": "NPR",
+      "author": "",
+      "headline": "States sue OpenAI, Meta, Anthropic, and Chinese AI giants over “catastrophic” risks",
+      "article_headline": "States sue OpenAI, Meta, Anthropic, and Chinese AI giants over “catastrophic” risks"
+    },
+    {
+      "link": "https://apple.news/ARkqHOABhQAioFt8c-AJ0Yw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-16 08:18:39",
+      "pub_time": "",
+      "publication": "The Hill",
+      "author": "",
+      "headline": "Trump faces down veto deadline on Epstein files bill",
+      "article_headline": "Trump faces down veto deadline on Epstein files bill"
+    },
+    {
+      "link": "https://apple.news/AZlY-fz2hSmuruVNnh4MPCA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-16 08:18:39",
+      "pub_time": "2026-12-16 08:04:39",
+      "publication": "The Wall Street Journal",
+      "author": "Andrew Tangel",
+      "headline": "LaGuardia air-traffic controllers fired after leaving work early before deadly March collision",
+      "article_headline": "LaGuardia air-traffic controllers fired after leaving work early before deadly March collision"
+    },
+    {
+      "link": "https://apple.news/AnM0zLRC0RTKMH-L1ZrBQLw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-16 08:18:39",
+      "pub_time": "",
+      "publication": "CBS News",
+      "author": "",
+      "headline": "House passes sweeping overhaul to regulate the flood of cash in college sports",
+      "article_headline": "House passes sweeping overhaul to regulate the flood of cash in college sports"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 08:18:39",
+      "pub_time": "2026-12-16 08:06:24",
+      "publication": "The Atlantic",
+      "author": "Yvonne Wingett Sanchez",
+      "headline": "The 19-year-old who ran for office on a whim — and won",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AiNb5s_jSTT-JY_SAoIBwFg",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-16 08:18:39",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AvQcbgJI1R9icDJEz7AF3cQ",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-16 08:18:39",
+      "pub_time": "2026-12-16 04:25:49",
+      "publication": "Apple just gave everyone a way to block rogue AI agents. Here’s how to use it",
+      "author": "",
+      "headline": "4 hours ago",
+      "article_headline": "Apple just gave everyone a way to block rogue AI agents. Here’s how to use it"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 08:18:39",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 08:18:39",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
