@@ -45,11 +45,13 @@ jobs:
         if: steps.due.outputs.due == 'true'
         run: |
           python3 ci/weekly_digest.py digest.md 7
-          for n in $(gh issue list --label weekly-digest --state open --json number --jq '.[].number'); do
-            gh issue close "$n" --reason completed
-          done
+          old=$(gh issue list --label weekly-digest --state open --json number --jq '.[].number')
+          # Open the new digest first, so a failure here leaves last week's open.
           gh issue create \
             --title "Weekly collection digest, week of $(date -d '6 days ago' '+%b %-d')" \
             --label weekly-digest \
             --assignee "${{ github.repository_owner }}" \
             --body-file digest.md
+          for n in $old; do
+            gh issue close "$n" --reason completed
+          done

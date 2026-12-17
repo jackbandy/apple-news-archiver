@@ -63,7 +63,10 @@ def stories(since_local, until_local):
             continue
         scrapes += 1
         total += int(data.get('story_count') or 0)
-        links.update(s.get('link') for s in data.get('stories', []) if s.get('link'))
+        # Apple News+ stories are saved without a link, so fall back to
+        # publication and headline to tell them apart.
+        links.update(s.get('link') or (s.get('publication'), s.get('headline'))
+                     for s in data.get('stories', []))
     return scrapes, total, len(links)
 
 
@@ -79,7 +82,9 @@ def main():
         attempt = run.get('run_attempt') or 1
         if run.get('conclusion') == 'success':
             worked.append(run)
-            if attempt > 1:
+            # The retry workflow re-runs as github-actions[bot]; a re-run by
+            # hand is credited to the person who pressed it.
+            if attempt > 1 and (run.get('triggering_actor') or {}).get('login') == 'github-actions[bot]':
                 saved_by_retry += 1
         elif never_got_runner(run['id'], attempt):
             no_mac.append(run)
