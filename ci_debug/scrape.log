@@ -1,103 +1,88 @@
-Device: iPhone 17 Pro Max (53F06185-FD9D-4901-B900-E241B9D45EB6)
+Device: iPhone 17 Pro Max (F3A058CD-8CF0-4931-8843-878665A783D7)
 Opening app...
 scrape step 1: tapped Continue
-scrape: feed visible and uncovered after 2 steps
+scrape step 2: tapped Close
+scrape: feed visible and uncovered after 3 steps
 Collecting home page stories...
 Attempt 1: 2 cells, headers=[]
-  Long-pressing at 220, 468
+  Long-pressing at 220, 481
   [top/1]
-    Publisher:        Reuters
-    Display Headline: Houthi missile attack on landmark Kingdom Tower in Riyadh injures 13
-    Article Headline: Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark
-    Link:             https://apple.news/AO37Cb2ozTF2T0UDZW5HrPw
-  Long-pressing at 220, 784
+    Publisher:        The Associated Press
+    Display Headline: Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death
+    Article Headline: Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death
+    Link:             https://apple.news/ATpfTpjW7Rmm5kYVeFL0E9Q
+  Long-pressing at 220, 810
   [top/2]
-    Publisher:        USA TODAY
-    Display Headline: House, Senate Republicans on a collision course with shutdown looming
-    Article Headline: House, Senate Republicans on a collision course with shutdown looming
-    Link:             https://apple.news/AFrccdCTiQkm1EtXDh-J-6A
-Attempt 2: 4 cells, headers=[(567, 'trending')]
+    Publisher:        The Christian Science Monitor
+    Display Headline: China got Nvidia chips. From Lutnick, senators want to know how it happened.
+    Article Headline: China got Nvidia chips. From Lutnick, senators want to know how it happened.
+    Link:             https://apple.news/AX-J_q7eJR56xhFTxYYhRCg
+Attempt 2: 4 cells, headers=[(762, 'trending')]
+  Long-pressing at 220, 200
+  [top/3]
+    Publisher:        Reuters
+    Display Headline: Senate confirms two more Trump judges as Republican control nears end
+    Article Headline: Senate confirms two more Trump judges as Republican control nears end
+    Link:             https://apple.news/AHojPnLv1ShiYbSB2HBFZbQ
   Apple News+ story, skipping long-press
   [top/plus] (Apple News+)
-    Publisher:        Business Insider
-    Display Headline: Anthropic’s latest discovery is out of this world
+    Publisher:        The Washington Post
+    Display Headline: Why there have been numerous reports of severe turbulence in the East
     Article Headline: —
     Link:             —
   Apple News+ story, skipping long-press
   [top/plus] (Apple News+)
-    Publisher:        The New Yorker
-    Display Headline: A Medicaid fraud scandal is roiling Columbus, Ohio. One community is facing attacks in the fallout., Audio, 1 min
+    Publisher:        Bloomberg Businessweek
+    Display Headline: Bill Gates wants us to focus on the real enemy: a killer parasite, Audio, 1 min
     Article Headline: —
-    Link:             —
-  Long-pressing at 220, 682
-  [trending/1]
-    Publisher:        BuzzFeed
-    Display Headline: Adults Are Sharing The "Oh Crap" Moments Where They Realized They've Been Doing Something The Wrong Way For Years, And It's Too Relatable
-    Article Headline: Adults Are Sharing The "Oh Crap" Moments Where They Realized They've Been Doing Something The Wrong Way For Years, And It's Too Relatable
-    Link:             https://apple.news/AVRHAS0QLT5qy_NGLLW7B5g
-  Long-pressing at 220, 820
-  [trending/2]
-    Publisher:        TMZ
-    Display Headline: Little Girl Walks Past Mountain Lion in Terrifying Video
-    Article Headline: Little Girl Walks Past Mountain Lion in Terrifying Video
-    Link:             https://apple.news/A_pShSLJsQ5GTPwdnU94yAw
-Attempt 3: 0 cells, headers=[]
-Attempt 4: 0 cells, headers=[(19901, 'popular')]
-Attempt 5: 0 cells, headers=[(19030, 'popular')]
-Attempt 6: 0 cells, headers=[(18138, 'popular')]
-Attempt 7: 0 cells, headers=[(17345, 'popular')]
-Attempt 8: 0 cells, headers=[(16593, 'popular')]
-Attempt 9: 0 cells, headers=[(15805, 'popular')]
-Attempt 10: 0 cells, headers=[(14926, 'popular')]
-Attempt 11: 0 cells, headers=[(14023, 'popular')]
-Attempt 12: 0 cells, headers=[(13145, 'popular')]
-Attempt 13: 0 cells, headers=[(12213, 'popular')]
-Attempt 14: 0 cells, headers=[(11350, 'popular')]
-Attempt 15: 0 cells, headers=[(10477, 'popular')]
-Attempt 16: 0 cells, headers=[(9592, 'popular')]
-Attempt 17: 0 cells, headers=[(8656, 'popular')]
-Attempt 18: 0 cells, headers=[(7839, 'popular')]
-Attempt 19: 0 cells, headers=[(6999, 'popular')]
-Attempt 20: 0 cells, headers=[(6152, 'popular')]
-Attempt 21: 0 cells, headers=[(5217, 'popular')]
-Attempt 22: 0 cells, headers=[(4483, 'popular')]
-Attempt 23: 0 cells, headers=[(3725, 'popular')]
-Attempt 24: 0 cells, headers=[(2795, 'popular')]
-Attempt 25: 0 cells, headers=[(2051, 'popular')]
-Attempt 26: 0 cells, headers=[(1213, 'popular')]
-Attempt 27: 4 cells, headers=[(246, 'popular')]
-  Apple News+ story, skipping long-press
-  [popular/1] (Apple News+)
-    Publisher:        BBC Science Focus Magazine
-    Display Headline: Experts gave 28 people a single dose of psychedelics. A month later their personalities had drastically changed
-    Article Headline: —
-    Link:             —
-  Apple News+ story, skipping long-press
-  [popular/2] (Apple News+)
-    Publisher:        Entertainment Weekly
-    Display Headline: She appeared in 'Predator 2' and 'Murder, She Wrote.' Now she’s headed to federal prison
-    Article Headline: —
-    Link:             —
-  Long-pressing at 220, 713
-  No 'Copy Link' found, dismissing
-  [popular/3] (no link)
-    Publisher:        Entertainment Weekly
-    Display Headline: Beloved singer-songwriter loses Massachusetts home in massive fire
-    Article Headline: Adults Are Sharing The "Oh Crap" Moments Where They Realized They've Been Doing Something The Wrong Way For Years, And It's Too Relatable
     Link:             —
   Long-pressing at 220, 823
-  No 'Copy Link' found, dismissing
-  Navigated away from home feed, swiping back...
-Attempt 28: 0 cells, headers=[]
-Attempt 29: 0 cells, headers=[]
-Attempt 30: 0 cells, headers=[]
-Attempt 31: 0 cells, headers=[]
-Attempt 32: 0 cells, headers=[]
-Attempt 33: 0 cells, headers=[]
-Attempt 34: 0 cells, headers=[]
-Attempt 35: 0 cells, headers=[]
-Attempt 36: 0 cells, headers=[]
-Attempt 37: 0 cells, headers=[]
-JSON saved to data_output/json/2026-12-09_02-06-13.json
-Saved 9 story rows
+  [trending/1]
+    Publisher:        HuffPost
+    Display Headline: Dentists Say That Chewing This 1 Food Is One Of The Worst Things You Can Do
+    Article Headline: Dentists Say That Chewing This 1 Food Is One Of The Worst Things You Can Do
+    Link:             https://apple.news/AzVaBJfkhSCyjWRDCEud0Kw
+Attempt 3: 5 cells, headers=[(386, 'reader_favorites')]
+  Apple News+ story, skipping long-press
+  [top/plus] (Apple News+)
+    Publisher:        I Let My Sister and Her Boyfriend Move In. An Amazon Delivery Revealed What They Were Keeping From Me.
+    Display Headline: 1 day ago, Kristin Wong
+    Article Headline: —
+    Link:             —
+  Long-pressing at 220, 286
+  [top/4]
+    Publisher:        To defuse a tense conversation
+    Display Headline: use this 5-word phrase: It makes people ‘less defensive’
+    Article Headline: To defuse a tense conversation, use this 5-word phrase: It makes people ‘less defensive’
+    Link:             https://apple.news/AwH2USx9aTFy0C2WLmWobQg
+  Apple News+ story, skipping long-press
+  [reader_favorites/1] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: Five ways to catch a liar, according to science
+    Article Headline: —
+    Link:             —
+  Apple News+ story, skipping long-press
+  [reader_favorites/2] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: 28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. 
+    Article Headline: —
+    Link:             —
+  Apple News+ story, skipping long-press
+  [reader_favorites/3] (Apple News+)
+    Publisher:        BBC Science Focus Magazine
+    Display Headline: The surprising real cause of prediabetes — and how to reverse it
+    Article Headline: —
+    Link:             —
+Attempt 4: 2 cells, headers=[(119, None)]
+Attempt 5: 5 cells, headers=[]
+Attempt 6: 4 cells, headers=[]
+Attempt 7: 4 cells, headers=[]
+Attempt 8: 9 cells, headers=[]
+Attempt 9: 3 cells, headers=[(636, None)]
+Attempt 10: 2 cells, headers=[(137, None)]
+Attempt 11: 4 cells, headers=[]
+Attempt 12: 2 cells, headers=[]
+Attempt 13: 2 cells, headers=[]
+JSON saved to data_output/json/2026-12-16_22-06-09.json
+Saved 11 story rows
 wait_for_wda_teardown: WDA still listening on 127.0.0.1:8100 after 30s
