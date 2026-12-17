@@ -1,0 +1,55 @@
+name: Weekly collection digest
+
+# Opens one GitHub issue a week summing up the hourly collection, assigned to
+# the repo owner so GitHub emails it. It runs every morning but only writes a
+# digest when none was opened in the last 6 days, so a day GitHub skips its
+# schedule doesn't lose the week's email.
+
+on:
+  schedule:
+    - cron: '0 14 * * *'   # 8 AM Chicago (9 AM in summer)
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  checks: read
+  contents: read
+  issues: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      TZ: America/Chicago
+    steps:
+      - name: Skip if this week's digest is already out
+        id: due
+        run: |
+          gh label create weekly-digest --color 0e8a16 \
+            --description "Weekly Apple News collection summary" 2>/dev/null || true
+          since=$(date -u -d '6 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          recent=$(gh issue list --label weekly-digest --state all --search "created:>=$since" --json number --jq length)
+          if [ "$recent" -gt 0 ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then
+            echo "A digest went out in the last 6 days."
+            echo "due=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.due.outputs.due == 'true'
+
+      - name: Write and open the digest
+        if: steps.due.outputs.due == 'true'
+        run: |
+          python3 ci/weekly_digest.py digest.md 7
+          for n in $(gh issue list --label weekly-digest --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --reason completed
+          done
+          gh issue create \
+            --title "Weekly collection digest, week of $(date -d '6 days ago' '+%b %-d')" \
+            --label weekly-digest \
+            --assignee "${{ github.repository_owner }}" \
+            --body-file digest.md
