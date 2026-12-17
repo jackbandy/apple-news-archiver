@@ -1,0 +1,62 @@
+{
+  "run_time": "2026-12-16 18:15:34",
+  "story_count": 5,
+  "stories": [
+    {
+      "link": "https://apple.news/ATpfTpjW7Rmm5kYVeFL0E9Q",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-16 18:15:34",
+      "pub_time": "2026-12-16 18:05:47",
+      "publication": "The Associated Press",
+      "author": "Russ Bynum, Ellen Schmidt, and Mark Vancleave",
+      "headline": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death",
+      "article_headline": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death"
+    },
+    {
+      "link": "https://apple.news/AyT1rXlsfTcaMfGNFlfnB1A",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-16 18:15:34",
+      "pub_time": "2026-12-16 18:05:30",
+      "publication": "AccuWeather",
+      "author": "",
+      "headline": "Cross-country storm threatens widespread travel delays during Christmas week",
+      "article_headline": "Cross-country storm threatens widespread travel delays during Christmas week"
+    },
+    {
+      "link": "https://apple.news/AM0dmKnM_TGGUEhB8CQrUZg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-16 18:15:34",
+      "pub_time": "2026-12-16 18:05:47",
+      "publication": "The Washington Post",
+      "author": "Amy B Wang",
+      "headline": "National parks to allow guns in visitor centers, other public facilities",
+      "article_headline": "National parks to allow guns in visitor centers, other public facilities"
+    },
+    {
+      "link": "https://apple.news/AEF2omHGrTxKjJ8xLliel6A",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-16 18:15:34",
+      "pub_time": "",
+      "publication": "ESPN",
+      "author": "",
+      "headline": "What to know about the NBA’s expansion plans for Vegas and Seattle",
+      "article_headline": "What to know about the NBA’s expansion plans for Vegas and Seattle"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 18:15:34",
+      "pub_time": "",
+      "publication": "Bloomberg Businessweek",
+      "author": "",
+      "headline": "Bill Gates wants us to focus on the real enemy: a killer parasite, Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
