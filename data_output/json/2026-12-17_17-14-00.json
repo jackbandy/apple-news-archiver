@@ -1,0 +1,133 @@
+{
+  "run_time": "2026-12-17 17:14:00",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AmAcRofHUTfifvS1LX0qo3w",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "",
+      "publication": "The Wall Street Journal",
+      "author": "",
+      "headline": "GOP-led House and Senate override Trump’s veto of Epstein files bill",
+      "article_headline": "GOP-Led House and Senate Override Trump’s Veto of Epstein Files Bill"
+    },
+    {
+      "link": "https://apple.news/AJ_wPfa_WRyqoCCUkelm5tg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "2026-12-17 17:06:07",
+      "publication": "Reuters",
+      "author": "Alexandra Alper, Courtney Rozen, and Joseph Ax",
+      "headline": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+      "article_headline": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal"
+    },
+    {
+      "link": "https://apple.news/Aev08JK9_TVqfLByjjEIWJg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "2026-12-17 17:06:58",
+      "publication": "NBC News",
+      "author": "Ryan J. Reilly, Gary Grumbach, Dan De Luce, and Colleen Long",
+      "headline": "5 charged in massive scheme to sell access to U.S. national-security clearances",
+      "article_headline": "5 charged in massive scheme to sell access to U.S. national-security clearances"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "2026-12-17 17:03:43",
+      "publication": "The Detroit News",
+      "author": "",
+      "headline": "Nearly 150-year-old shipwreck found remarkably intact in Lake Superior",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "2026-12-17 17:03:43",
+      "publication": "Business Insider",
+      "author": "James Rodriguez",
+      "headline": "How to buy a home without a real-estate agent — and save big money",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/APWFW3RilTUigU2xDsUaRgQ",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "2026-12-17 14:16:43",
+      "publication": "TheStreet",
+      "author": "Tobi Opeyemi Amure and Celine Provini",
+      "headline": "Warren Buffett's will left his wife $100M, with one condition",
+      "article_headline": "Warren Buffett's will left his wife $100M, with one condition"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "2026-12-17 14:17:31",
+      "publication": "David Letterman’s New Sincerity",
+      "author": "",
+      "headline": "3 hours ago, Jesse David Fox",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A6h0_YH1OR7e8ImcVV3mQYA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "2026-12-17 17:07:31",
+      "publication": "I Truly Haven’t Stopped Laughing At These 50 EXTREMELY Petty People Who Got Revenge In Literally The Best Way Humanly Possible In 2026",
+      "author": "",
+      "headline": "10 minutes ago, Dave Stopera",
+      "article_headline": "I Truly Haven’t Stopped Laughing At These 50 EXTREMELY Petty People Who Got Revenge In Literally The Best Way Humanly Possible In 2026"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 17:14:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
