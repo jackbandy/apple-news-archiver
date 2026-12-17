@@ -2,8 +2,9 @@ name: Retry collect when no Mac runner was free
 
 # GitHub sometimes can't find a free macOS runner for the collect job and
 # cancels it after about 15 minutes ("The job was not acquired by Runner of
-# type hosted"). This re-runs that job once, on a free Linux runner, so the
-# hour isn't lost. Runs that started and then failed are left alone.
+# type hosted"). This re-runs that job once, from a free Linux runner, so the
+# hour isn't lost. Runs that started and then failed, and runs cancelled by
+# hand, are left alone.
 
 on:
   workflow_run:
@@ -12,6 +13,7 @@ on:
 
 permissions:
   actions: write
+  checks: read
 
 jobs:
   retry:
@@ -26,12 +28,21 @@ jobs:
       GH_REPO: ${{ github.repository }}
       RUN_ID: ${{ github.event.workflow_run.id }}
     steps:
-      - name: Re-run only if the job never got a runner
+      - name: Re-run only if GitHub found no runner for the job
         run: |
-          never_started=$(gh api "repos/$GH_REPO/actions/runs/$RUN_ID/jobs" \
-            --jq '[.jobs[] | select(.conclusion == "cancelled" and (.runner_name // "") == "")] | length')
-          if [ "$never_started" -eq 0 ]; then
-            echo "The job got a runner, so this is a real failure; not retrying."
+          # A job cancelled by hand while it waited also has no runner, so
+          # look for GitHub's own note that it couldn't get one.
+          jobs=$(gh api "repos/$GH_REPO/actions/runs/$RUN_ID/jobs" \
+            --jq '.jobs[] | select(.conclusion == "cancelled" and (.runner_name // "") == "") | .id')
+          no_runner=0
+          for job in $jobs; do
+            if gh api "repos/$GH_REPO/check-runs/$job/annotations" --jq '.[].message' \
+                | grep -q 'was not acquired by Runner'; then
+              no_runner=1
+            fi
+          done
+          if [ "$no_runner" -eq 0 ]; then
+            echo "No sign that GitHub ran out of runners; not retrying."
             exit 0
           fi
           echo "No Mac runner was free; waiting 2 minutes, then re-running once."
