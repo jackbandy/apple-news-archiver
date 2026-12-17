@@ -21,10 +21,19 @@ adjustments, leaving get_stories.py itself unchanged:
    while it is being read) made main() skip saving; the wrapper returns
    the stories collected up to that point instead. If the hard limit
    fires, it saves them before exiting.
+6. Make sure News is on the Today feed, not inside an article. If a
+   long-press opens a story and the edge swipe doesn't go back, or News
+   reopens on the last article it showed, the scraper is left on a page
+   it can't scroll or collect from. The wrapper taps the article's Back
+   button when one is showing, at the start and after each swipe back.
+7. When a run finds fewer than CI_FEW_STORIES (default 5) stories, print
+   a short summary of what is on screen to the job log. Screenshots are
+   only in the run's artifact, which isn't always reachable.
 '''
 import os
 import sys
 import time
+import xml.etree.ElementTree as ET
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, REPO)
@@ -36,11 +45,65 @@ from selenium.webdriver.common.actions.action_builder import ActionBuilder  # no
 from selenium.webdriver.common.actions.pointer_input import PointerInput  # noqa: E402
 from selenium.webdriver.common.actions import interaction  # noqa: E402
 
+from appium.webdriver.common.appiumby import AppiumBy  # noqa: E402
+
 import get_stories  # noqa: E402
 import warm_up  # noqa: E402
 
 _start_driver = get_stories.start_driver
 _driver = {}
+FEW_STORIES = int(os.environ.get('CI_FEW_STORIES', '5'))
+
+
+def screen_summary(driver, tag, limit=60):
+    '''Print the named, on-screen elements: enough to tell which page News is on.'''
+    try:
+        root = ET.fromstring(driver.page_source)
+    except Exception as e:
+        print('CI screen [{}]: no page source ({})'.format(tag, type(e).__name__))
+        return
+    lines = []
+    for el in root.iter():
+        kind = (el.get('type') or el.tag).replace('XCUIElementType', '')
+        name = el.get('name') or el.get('label') or ''
+        if kind in ('CollectionView', 'ScrollView', 'NavigationBar', 'Sheet', 'Alert'):
+            pass  # always useful, even when XCUITest marks them not visible
+        elif el.get('visible') != 'true' or len(name) < 3:
+            continue
+        elif kind not in ('Button', 'Cell', 'Other', 'StaticText', 'Link', 'Image', 'Window'):
+            continue
+        lines.append('{} "{}" at {},{} size {}x{}'.format(
+            kind, name[:80], el.get('x'), el.get('y'), el.get('width'), el.get('height')))
+    print('CI screen [{}]: {} named elements{}'.format(
+        tag, len(lines), '' if len(lines) <= limit else ', first {}'.format(limit)))
+    for line in lines[:limit]:
+        print('  ' + line)
+
+
+def _shown(driver, by, value):
+    out = []
+    for el in driver.find_elements(by, value):
+        try:
+            if el.is_displayed():
+                out.append(el)
+        except Exception:
+            pass
+    return out
+
+
+def leave_article(driver, why):
+    '''Tap Back until no article's Back button is showing (at most 3 times).'''
+    for _ in range(3):
+        backs = _shown(driver, AppiumBy.ACCESSIBILITY_ID, 'BackButton')
+        if not backs:
+            return
+        print('CI: {}: an article is open; tapping Back'.format(why))
+        try:
+            backs[0].click()
+        except Exception as e:
+            print('CI: Back tap failed ({})'.format(type(e).__name__))
+        time.sleep(2)
+    screen_summary(driver, why + ', still not on the feed')
 
 
 def start_driver(**kwargs):
@@ -48,8 +111,19 @@ def start_driver(**kwargs):
     _driver['d'] = driver
     time.sleep(8)
     warm_up.clear_screens(driver, 'scrape', max_steps=8)
+    leave_article(driver, 'start')
     warm_up.dump(driver, 'scrape_start')
     return driver
+
+
+_back_swipe = get_stories.back_swipe
+
+
+def back_swipe(driver, window_height):
+    # collect_home_page calls this after a long-press opened a story.
+    _back_swipe(driver, window_height)
+    time.sleep(1.5)
+    leave_article(driver, 'after swiping back')
 
 
 def swipe(driver, from_x, from_y, to_x, to_y, duration=1.0):
@@ -102,6 +176,13 @@ def _stories_so_far(tb):
 
 
 def collect_home_page(driver, run_time):
+    stories = _collect_or_recover(driver, run_time)
+    if len(stories) < FEW_STORIES:
+        screen_summary(driver, 'only {} stories'.format(len(stories)))
+    return stories
+
+
+def _collect_or_recover(driver, run_time):
     try:
         return _collect_home_page(driver, run_time)
     except Exception as e:
@@ -122,6 +203,7 @@ def collect_home_page(driver, run_time):
 
 get_stories.collect_home_page = collect_home_page
 get_stories.start_driver = start_driver
+get_stories.back_swipe = back_swipe
 get_stories.swipe = swipe
 get_stories.range = _range
 get_stories.MAX_RUN_SECONDS = HARD_SECONDS
