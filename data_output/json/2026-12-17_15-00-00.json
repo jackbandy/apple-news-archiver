@@ -1,0 +1,157 @@
+{
+  "run_time": "2026-12-17 15:00:00",
+  "story_count": 13,
+  "stories": [
+    {
+      "link": "https://apple.news/Aev08JK9_TVqfLByjjEIWJg",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "2026-12-17 14:56:25",
+      "publication": "NBC News",
+      "author": "Ryan J. Reilly, Gary Grumbach, Dan De Luce, and Colleen Long",
+      "headline": "5 charged in massive scheme to sell access to U.S. national-security clearances",
+      "article_headline": "5 charged in massive scheme to sell access to U.S. national-security clearances"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "2026-12-17 14:56:31",
+      "publication": "Business Insider",
+      "author": "James Rodriguez",
+      "headline": "How to buy a home without a real-estate agent — and save big money",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/APWFW3RilTUigU2xDsUaRgQ",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "2026-12-17 14:02:31",
+      "publication": "TheStreet",
+      "author": "Tobi Opeyemi Amure and Celine Provini",
+      "headline": "Warren Buffett's will left his wife $100M, with one condition",
+      "article_headline": "Warren Buffett's will left his wife $100M, with one condition"
+    },
+    {
+      "link": "https://apple.news/AHwfSoUMeQMummXEmJ8xOXw",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "2026-12-17 11:03:13",
+      "publication": "HuffPost",
+      "author": "Natasha Hinde",
+      "headline": "The iPhone Setting That Will Help You Finally Banish Those Spam Calls",
+      "article_headline": "The iPhone Setting That Will Help You Finally Banish Those Spam Calls"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "2026-12-16 15:03:51",
+      "publication": "",
+      "author": "Jenée Desmond-Harris",
+      "headline": "My Widowed Son Is Seeing Someone New. At First, I Was Thrilled. Then I Saw Her Photo.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ARUn74b5URgK1ZMUcyHB9Yg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "",
+      "publication": "Real Simple",
+      "author": "",
+      "headline": "We Asked 3 Chefs to Name the Best Chocolate Bar—and They All Said the Same Brand, Kirsten Nunez",
+      "article_headline": "We Asked 3 Chefs to Name the Best Chocolate Bar—and They All Said the Same Brand"
+    },
+    {
+      "link": "https://apple.news/Ar2Y_xVFUS9GTmG46z6MNyw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "",
+      "publication": "Real Simple",
+      "author": "",
+      "headline": "Forget Wine or Flowers, This Is the Host Gift I Bring to Every Holiday Gathering—and It Always Gets Rave Reviews, Samantha Leffler",
+      "article_headline": "Forget Wine or Flowers, This Is the Host Gift I Bring to Every Holiday Gathering—and It Always Gets Rave Reviews"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Delish, RECIPE, 30 minutes,  4.4 (26)",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "The Kitchn, RECIPE, 3 hours, 15 minutes,  4.0 (101)",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 15:00:00",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Simply Recipes, RECIPE, 20 minutes,  4.9 (7)",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
