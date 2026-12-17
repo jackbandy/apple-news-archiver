@@ -1,0 +1,122 @@
+{
+  "run_time": "2026-12-16 23:05:10",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/AWOAgHwqgTLW0wFY1WAeUHg",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-16 23:05:10",
+      "pub_time": "2026-12-16 23:02:12",
+      "publication": "The Wall Street Journal",
+      "author": "Benoit Faucon and Georgi Kantchev",
+      "headline": "Iran widens strikes to hit vessels carrying everything from gas to goats",
+      "article_headline": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats"
+    },
+    {
+      "link": "https://apple.news/AId_qqaNXQ1ulNq0N9PS2sQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-16 23:05:10",
+      "pub_time": "2026-12-16 23:03:22",
+      "publication": "The Washington Sun",
+      "author": "Adora Brown and Avani Kalra",
+      "headline": "House lawmakers vote to reauthorize controversial surveillance program",
+      "article_headline": "House lawmakers vote to reauthorize controversial surveillance program"
+    },
+    {
+      "link": "https://apple.news/AKJIvVmvcSWKEvwkpGEeTGw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-16 23:05:10",
+      "pub_time": "2026-12-16 23:01:33",
+      "publication": "Houston Public Media",
+      "author": "",
+      "headline": "Trump administration sues Houston over limits on police coordination with ICE",
+      "article_headline": "Trump administration sues Houston over limits on police coordination with ICE"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 23:05:10",
+      "pub_time": "2026-12-16 23:02:29",
+      "publication": "The Washington Post",
+      "author": "Matthew Cappucci",
+      "headline": "Why there have been numerous reports of severe turbulence in the East",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 23:05:10",
+      "pub_time": "",
+      "publication": "Bloomberg Businessweek",
+      "author": "",
+      "headline": "Bill Gates wants us to focus on the real enemy: a killer parasite, Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 23:05:10",
+      "pub_time": "2026-12-15 23:10:17",
+      "publication": "I Let My Sister and Her Boyfriend Move In. An Amazon Delivery Revealed What They Were Keeping From Me.",
+      "author": "",
+      "headline": "1 day ago, Kristin Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AvQcbgJI1R9icDJEz7AF3cQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-16 23:05:10",
+      "pub_time": "2026-12-16 04:10:17",
+      "publication": "Apple just gave everyone a way to block rogue AI agents. Here’s how to use it",
+      "author": "",
+      "headline": "19 hours ago",
+      "article_headline": "Apple just gave everyone a way to block rogue AI agents. Here’s how to use it"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 23:05:10",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 23:05:10",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-16 23:05:10",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
