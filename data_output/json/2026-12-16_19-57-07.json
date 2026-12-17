@@ -1,0 +1,134 @@
+{
+  "run_time": "2026-12-16 19:57:07",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/ATpfTpjW7Rmm5kYVeFL0E9Q",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "2026-12-16 18:57:11",
+      "publication": "The Associated Press",
+      "author": "Russ Bynum, Ellen Schmidt, and Mark Vancleave",
+      "headline": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death",
+      "article_headline": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death"
+    },
+    {
+      "link": "https://apple.news/AyT1rXlsfTcaMfGNFlfnB1A",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "2026-12-16 18:58:00",
+      "publication": "AccuWeather",
+      "author": "",
+      "headline": "Cross-country storm threatens widespread travel delays during Christmas week",
+      "article_headline": "Cross-country storm threatens widespread travel delays during Christmas week"
+    },
+    {
+      "link": "https://apple.news/AM0dmKnM_TGGUEhB8CQrUZg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "2026-12-16 18:59:33",
+      "publication": "The Washington Post",
+      "author": "Amy B Wang",
+      "headline": "National parks to allow guns in visitor centers, other public facilities",
+      "article_headline": "National parks to allow guns in visitor centers, other public facilities"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "popular",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "2026-12-09 20:02:14",
+      "publication": "Entertainment Weekly",
+      "author": "Marina Watts",
+      "headline": "Robert F. Kennedy and Ethel Kennedy's granddaughter Kyle died from complications of blunt force injuries",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "popular",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "",
+      "publication": "Outside",
+      "author": "",
+      "headline": "A Mom Vanished on a Mountain. 19 Years Later, Her Camera Told Why., Ted Katauskas",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "popular",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "",
+      "publication": "Men’s Fitness UK",
+      "author": "",
+      "headline": "What happens to your body when you sleep naked? Three doctors reveal the truth, Suzanne Baum",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 4,
+      "section": "popular",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "2026-12-11 20:02:14",
+      "publication": "New York Magazine",
+      "author": "Margaret Hartmann",
+      "headline": "Watch Trump’s Airing of Grievances About ‘Difficult’ Melania",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 5,
+      "section": "popular",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "2026-12-16 18:02:14",
+      "publication": "Bloomberg Businessweek",
+      "author": "Susan Berfield and Meribah Knight",
+      "headline": "A Group of Far-Right Christians Assumed They’d Be Welcome in This Town. They Assumed Wrong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "",
+      "publication": "Men’s Fitness UK",
+      "author": "",
+      "headline": "Can masturbation help you live longer? What every man over 50 should know, Suzanne Baum",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Ain8dR0xQQ_CjtpRQBTNZjg",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "2026-12-09 20:02:30",
+      "publication": "The Christian Science Monitor",
+      "author": "Linda Feldmann",
+      "headline": "For Trump and his circle, apparent conflicts of interest escalate",
+      "article_headline": "For Trump and his circle, apparent conflicts of interest escalate"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-16 19:57:07",
+      "pub_time": "2026-12-12 20:03:07",
+      "publication": "The Christian Science Monitor",
+      "author": "Perdita Buchan",
+      "headline": "The $10 bill",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
