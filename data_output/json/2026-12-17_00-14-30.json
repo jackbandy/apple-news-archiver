@@ -1,0 +1,111 @@
+{
+  "run_time": "2026-12-17 00:14:30",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AKJIvVmvcSWKEvwkpGEeTGw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-17 00:14:30",
+      "pub_time": "2026-12-17 00:12:25",
+      "publication": "Houston Public Media",
+      "author": "",
+      "headline": "Trump administration sues Houston over limits on police coordination with ICE",
+      "article_headline": "Trump administration sues Houston over limits on police coordination with ICE"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 00:14:30",
+      "pub_time": "2026-12-17 00:13:23",
+      "publication": "The Washington Post",
+      "author": "Matthew Cappucci",
+      "headline": "Why there have been numerous reports of severe turbulence in the East",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 00:14:30",
+      "pub_time": "",
+      "publication": "Bloomberg Businessweek",
+      "author": "",
+      "headline": "Bill Gates wants us to focus on the real enemy: a killer parasite, Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AzVaBJfkhSCyjWRDCEud0Kw",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-17 00:14:30",
+      "pub_time": "2026-12-16 09:16:23",
+      "publication": "HuffPost",
+      "author": "Jill Waldbieser",
+      "headline": "Dentists Say That Chewing This 1 Food Is One Of The Worst Things You Can Do",
+      "article_headline": "Dentists Say That Chewing This 1 Food Is One Of The Worst Things You Can Do"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 00:14:30",
+      "pub_time": "2026-12-16 00:18:12",
+      "publication": "",
+      "author": "Hannah Malach",
+      "headline": "Jessica Alba’s Daughter Haven, 15, Towers Over Her in Festive Family Portrait",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AwH2USx9aTFy0C2WLmWobQg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-17 00:14:30",
+      "pub_time": "2026-12-16 16:18:12",
+      "publication": "To defuse a tense conversation",
+      "author": "Melody Wilding, Contributor",
+      "headline": "use this 5-word phrase: It makes people ‘less defensive’",
+      "article_headline": "To defuse a tense conversation, use this 5-word phrase: It makes people ‘less defensive’"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 00:14:30",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 00:14:30",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 00:14:30",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
