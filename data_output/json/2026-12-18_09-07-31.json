@@ -1,0 +1,108 @@
+{
+  "run_time": "2026-12-18 09:07:31",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AV-NExrJZRj619dEjRr34aA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-18 09:07:31",
+      "pub_time": "",
+      "publication": "POLITICO",
+      "author": "",
+      "headline": "New Epstein law immediately tests Justice Department",
+      "article_headline": "New Epstein law immediately tests Justice Department"
+    },
+    {
+      "link": "https://apple.news/AwJ3nazkZS1arOP_CszUd9Q",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-18 09:07:31",
+      "pub_time": "2026-12-18 08:27:19",
+      "publication": "The Washington Post",
+      "author": "Cat Zakrzewski, Riley Beggin, and Isaac Arnsdorf",
+      "headline": "Tensions deepen as more of Trump’s Cabinet are pulled into widening Nvidia scandal",
+      "article_headline": "Tensions deepen as more of Trump’s Cabinet are pulled into widening Nvidia scandal"
+    },
+    {
+      "link": "https://apple.news/AEaHTyCJSS1e7e5QNSgxw2w",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-18 09:07:31",
+      "pub_time": "2026-12-18 08:28:00",
+      "publication": "Fox News",
+      "author": "Michael Sinkewicz",
+      "headline": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
+      "article_headline": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files"
+    },
+    {
+      "link": "https://apple.news/ASPbMPzjDRMKETYhBfQn-IQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-18 09:07:31",
+      "pub_time": "2026-12-18 08:25:44",
+      "publication": "The Guardian",
+      "author": "",
+      "headline": "California passes historic ban on some artificial-stone products amid lung-disease crisis",
+      "article_headline": "California passes historic ban on some artificial-stone products amid lung-disease crisis"
+    },
+    {
+      "link": "https://apple.news/AAT6Y9gjeTqiFJt-yDmtcXg",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-18 09:07:31",
+      "pub_time": "",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "Justin Timberlake says he was abused as a toddler, and more revelations from his new documentary",
+      "article_headline": "Justin Timberlake says he was abused as a toddler, and more revelations from his new documentary"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-18 09:07:31",
+      "pub_time": "2026-12-18 08:26:53",
+      "publication": "The Wall Street Journal",
+      "author": "Ben Cohen",
+      "headline": "The world’s hardest math class has a brutal new problem — and AI can’t solve it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ANzxv-6vqS8abSxqYZ-Bggg",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-18 09:07:31",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-18 09:07:31",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-18 09:07:31",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
