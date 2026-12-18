@@ -29,6 +29,11 @@ adjustments, leaving get_stories.py itself unchanged:
 7. When a run finds fewer than CI_FEW_STORIES (default 5) stories, print
    a short summary of what is on screen to the job log. Screenshots are
    only in the run's artifact, which isn't always reachable.
+8. Close Apple's promotional sheet (AMSUIEngagementView, which shows
+   "Cannot Connect" on the runner) when it covers the feed. It appears a
+   few seconds after News opens for the second time on the same
+   simulator, after the start-up check has passed, so it is checked again
+   at the start of each scroll attempt.
 '''
 import os
 import sys
@@ -106,12 +111,34 @@ def leave_article(driver, why):
     screen_summary(driver, why + ', still not on the feed')
 
 
+ENGAGEMENT_SHEETS = ('AMSUIEngagementView', 'AMSUIEngagementWrapperView')
+CLOSE_BUTTON = "type == 'XCUIElementTypeButton' AND (name == 'Close' OR label == 'Close')"
+
+
+def close_engagement_sheet(driver, why):
+    '''Tap Close on Apple's promotional sheet if it is covering the feed.'''
+    try:
+        if not any(driver.find_elements(AppiumBy.ACCESSIBILITY_ID, name)
+                   for name in ENGAGEMENT_SHEETS):
+            return False
+        for el in _shown(driver, AppiumBy.IOS_PREDICATE, CLOSE_BUTTON):
+            print('CI: {}: promotional sheet is covering the feed; tapping Close'.format(why))
+            el.click()
+            time.sleep(2)
+            return True
+    except Exception as e:
+        print('CI: closing the promotional sheet failed ({})'.format(type(e).__name__))
+    return False
+
+
 def start_driver(**kwargs):
     driver = _start_driver(**kwargs)
     _driver['d'] = driver
     time.sleep(8)
     warm_up.clear_screens(driver, 'scrape', max_steps=8)
     leave_article(driver, 'start')
+    time.sleep(5)
+    close_engagement_sheet(driver, 'start')
     warm_up.dump(driver, 'scrape_start')
     return driver
 
@@ -159,6 +186,8 @@ def _range(*args):
                 print('CI soft limit: stopping home-page collection after '
                       '{:.0f}s to save what was found'.format(elapsed))
                 return
+            if 'd' in _driver:
+                close_engagement_sheet(_driver['d'], 'attempt {}'.format(i + 1))
             yield i
     return attempts()
 
