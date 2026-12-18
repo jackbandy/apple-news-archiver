@@ -1,8 +1,9 @@
 name: Collect Apple News stories
 
 # Runs the iPhone scraper (get_stories.py) on a GitHub-hosted macOS runner.
-# One scheduled job per hour, one scrape per job. Data is committed and
-# pushed after the scrape.
+# One job per hour, two scrapes per job 25 minutes apart, so stories are
+# collected twice an hour while GitHub only has to find one Mac per hour.
+# Data is committed and pushed after each scrape.
 
 on:
   schedule:
@@ -11,10 +12,10 @@ on:
     inputs:
       scrapes:
         description: 'Number of scrapes in this job'
-        default: '1'
+        default: '2'
       interval_minutes:
         description: 'Minutes between scrapes'
-        default: '20'
+        default: '25'
   push:
     branches: [claude/apple-news-data-collection-9jiq8b]
     paths: ['.github/workflows/collect.yml', 'ci/**']
@@ -29,11 +30,11 @@ permissions:
 jobs:
   collect:
     runs-on: macos-26
-    timeout-minutes: 60
+    timeout-minutes: 80
     env:
       TZ: America/Chicago
-      SCRAPES: ${{ inputs.scrapes || '1' }}
-      INTERVAL: ${{ inputs.interval_minutes || '20' }}
+      SCRAPES: ${{ inputs.scrapes || '2' }}
+      INTERVAL: ${{ inputs.interval_minutes || '25' }}
     steps:
       - uses: actions/checkout@v4
 
