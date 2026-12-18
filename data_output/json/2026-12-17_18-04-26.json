@@ -1,0 +1,133 @@
+{
+  "run_time": "2026-12-17 18:04:26",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AmAcRofHUTfifvS1LX0qo3w",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "",
+      "publication": "The Wall Street Journal",
+      "author": "",
+      "headline": "GOP-led House and Senate override Trump’s veto of Epstein files bill",
+      "article_headline": "GOP-Led House and Senate Override Trump’s Veto of Epstein Files Bill"
+    },
+    {
+      "link": "https://apple.news/AJ_wPfa_WRyqoCCUkelm5tg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "2026-12-17 17:59:15",
+      "publication": "Reuters",
+      "author": "Alexandra Alper, Courtney Rozen, and Joseph Ax",
+      "headline": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+      "article_headline": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal"
+    },
+    {
+      "link": "https://apple.news/Aev08JK9_TVqfLByjjEIWJg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "2026-12-17 18:00:03",
+      "publication": "NBC News",
+      "author": "Ryan J. Reilly, Gary Grumbach, Dan De Luce, and Colleen Long",
+      "headline": "5 charged in massive scheme to sell access to U.S. national-security clearances",
+      "article_headline": "5 charged in massive scheme to sell access to U.S. national-security clearances"
+    },
+    {
+      "link": "https://apple.news/AKk40Kf4FQiO-SHVy7nIMaw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "2026-12-17 17:57:52",
+      "publication": "San Francisco Chronicle",
+      "author": "",
+      "headline": "How the shooting of Olivia Kim Quinn engulfed S.F. in a political firestorm",
+      "article_headline": "How the shooting of Olivia Kim Quinn engulfed S.F. in a political firestorm"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "2026-12-17 17:58:29",
+      "publication": "The Detroit News",
+      "author": "",
+      "headline": "Nearly 150-year-old shipwreck found remarkably intact in Lake Superior",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "",
+      "publication": "The New Yorker",
+      "author": "",
+      "headline": "The compulsive daydreamers who can’t escape their fantasies, Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/APWFW3RilTUigU2xDsUaRgQ",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "2026-12-17 14:07:29",
+      "publication": "TheStreet",
+      "author": "Tobi Opeyemi Amure and Celine Provini",
+      "headline": "Warren Buffett's will left his wife $100M, with one condition",
+      "article_headline": "Warren Buffett's will left his wife $100M, with one condition"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "2026-12-17 14:08:14",
+      "publication": "David Letterman’s New Sincerity",
+      "author": "",
+      "headline": "4 hours ago, Jesse David Fox",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-17 18:04:26",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
