@@ -1,0 +1,120 @@
+{
+  "run_time": "2026-12-18 10:03:58",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/AC5ZRd65pTDekM1ITXuJLMQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-18 10:03:58",
+      "pub_time": "",
+      "publication": "NPR",
+      "author": "",
+      "headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "article_headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts"
+    },
+    {
+      "link": "https://apple.news/AwJ3nazkZS1arOP_CszUd9Q",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-18 10:03:58",
+      "pub_time": "2026-12-18 09:58:53",
+      "publication": "The Washington Post",
+      "author": "Cat Zakrzewski, Riley Beggin, and Isaac Arnsdorf",
+      "headline": "Tensions deepen as more of Trump’s Cabinet are pulled into widening Nvidia scandal",
+      "article_headline": "Tensions deepen as more of Trump’s Cabinet are pulled into widening Nvidia scandal"
+    },
+    {
+      "link": "https://apple.news/Aie4OzfRaQJG8NxSjRfjq_Q",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-18 10:03:58",
+      "pub_time": "2026-12-18 09:59:41",
+      "publication": "The Weather Channel",
+      "author": "",
+      "headline": "Christmas week storm could snarl holiday travel for millions",
+      "article_headline": "Christmas week storm could snarl holiday travel for millions"
+    },
+    {
+      "link": "https://apple.news/Apqk5Ia_8STakHvCfLMfz7Q",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-18 10:03:58",
+      "pub_time": "2026-12-18 09:57:30",
+      "publication": "Military Times",
+      "author": "Hope Hodge Seck",
+      "headline": "Officers administering military oaths must say “so help me, God,” Hegseth orders",
+      "article_headline": "Officers administering military oaths must say “so help me, God,” Hegseth orders"
+    },
+    {
+      "link": "https://apple.news/ASPbMPzjDRMKETYhBfQn-IQ",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-18 10:03:58",
+      "pub_time": "2026-12-18 09:58:12",
+      "publication": "The Guardian",
+      "author": "",
+      "headline": "California passes historic ban on some artificial-stone products amid lung-disease crisis",
+      "article_headline": "California passes historic ban on some artificial-stone products amid lung-disease crisis"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-18 10:03:58",
+      "pub_time": "2026-12-18 09:58:51",
+      "publication": "The Wall Street Journal",
+      "author": "Ben Cohen",
+      "headline": "The world’s hardest math class has a brutal new problem — and AI can’t solve it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ANzxv-6vqS8abSxqYZ-Bggg",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-18 10:03:58",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-18 10:03:58",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-18 10:03:58",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-18 10:03:58",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
