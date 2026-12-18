@@ -1,0 +1,133 @@
+{
+  "run_time": "2026-12-18 13:01:20",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AC5ZRd65pTDekM1ITXuJLMQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "",
+      "publication": "NPR",
+      "author": "",
+      "headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "article_headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts"
+    },
+    {
+      "link": "https://apple.news/AACOwwDzjRpiyVcDPaBnQcA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "2026-12-18 12:43:35",
+      "publication": "The Washington Post",
+      "author": "Cate Cadell",
+      "headline": "With Trump’s veto overridden, Epstein accusers sue Attorney General Todd Blanche over mishandling of files",
+      "article_headline": "With Trump’s veto overridden, Epstein accusers sue Attorney General Todd Blanche over mishandling of files"
+    },
+    {
+      "link": "https://apple.news/Aie4OzfRaQJG8NxSjRfjq_Q",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "2026-12-18 12:44:22",
+      "publication": "The Weather Channel",
+      "author": "",
+      "headline": "Christmas week storm could snarl holiday travel for millions",
+      "article_headline": "Christmas week storm could snarl holiday travel for millions"
+    },
+    {
+      "link": "https://apple.news/AaZCBZco9SV6tI_Ha9NJAUQ",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "2026-12-17 22:06:40",
+      "publication": "Los Angeles Times",
+      "author": "Grace Toohey",
+      "headline": "Guess who made the first confirmed trek across L.A.’s new wildlife crossing",
+      "article_headline": "Guess who made the first confirmed trek across L.A.’s new wildlife crossing"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "2026-12-17 13:07:25",
+      "publication": "",
+      "author": "Vivian Chung",
+      "headline": "People With High Emotional Intelligence Tend to Do These 7 Surprising Things",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A0rO4UWgURImVhrGucufC9A",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "2026-12-17 18:07:25",
+      "publication": "People",
+      "author": "Charlotte Phillipp",
+      "headline": "After Finding Man Missing Since Thanksgiving in Remote Backcountry, Deputy Shares Emotional Moment That Broke His Heart",
+      "article_headline": "After Finding Man Missing Since Thanksgiving in Remote Backcountry, Deputy Shares Emotional Moment That Broke His Heart"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Simply Recipes, RECIPE",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "FOOD & WINE, RECIPE, 9 hours",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-18 13:01:20",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Los Angeles Times, RECIPE, 1 hour, 15 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
