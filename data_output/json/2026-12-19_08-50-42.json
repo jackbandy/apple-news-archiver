@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-19 08:50:42",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AchcOJJ28SP6dJvc58-DYRA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-19 08:50:42",
+      "pub_time": "2026-12-19 08:11:51",
+      "publication": "NBC News",
+      "author": "Julie Tsirkin, Brennan Leach, and Kyla Guilfoil",
+      "headline": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+      "article_headline": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang"
+    },
+    {
+      "link": "https://apple.news/ANPWxySFdRYqobBCdjVpZEw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-19 08:50:42",
+      "pub_time": "",
+      "publication": "Major League Soccer",
+      "author": "",
+      "headline": "Vancouver Whitecaps crown historic season with first MLS Cup title",
+      "article_headline": "CHAMPIONS: Vancouver Whitecaps bring home MLS Cup 2026 title"
+    },
+    {
+      "link": "https://apple.news/AcQKNWBk7RMiIpJHkYpZDqQ?route=aHR0cHM6Ly9hcHBsZS5uZXdzL1RVOXh4R1dSV1NQU011R0xGMTR0VF9BI25mZl9paWQ%3D",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-19 08:50:42",
+      "pub_time": "",
+      "publication": "Apple News Spotlight",
+      "author": "",
+      "headline": "Climate, The city facing an “airpocalypse.” Plus, how smelly seaweed helps the planet.",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-19 08:50:42",
+      "pub_time": "2026-12-19 08:12:07",
+      "publication": "National Geographic",
+      "author": "Kelly Faircloth",
+      "headline": "The treasures hidden under London’s Palace of Westminster",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AWeCaU7S5TziSl1H9OSIdvw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-19 08:50:42",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AYtrcH1QgSoua69w9U9zUFQ",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-19 08:50:42",
+      "pub_time": "2026-12-18 18:55:23",
+      "publication": "VICE",
+      "author": "Luis Prada",
+      "headline": "Neanderthals Did Something Pretty Disturbing to Their Dead, and Scientists Aren't Sure Why",
+      "article_headline": "Neanderthals Did Something Pretty Disturbing to Their Dead, and Scientists Aren't Sure Why"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-19 08:50:42",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-19 08:50:42",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-19 08:50:42",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
