@@ -4,14 +4,18 @@ Usage: python ci/weekly_digest.py OUT.md [DAYS]
 
 Counts the last DAYS days (default 7) of "Collect Apple News stories" runs
 on master, sorts them into worked / never got a Mac / other failures, and
-adds up the stories saved in data_output/json over the same days. Needs the
-gh CLI with GH_TOKEN and GH_REPO set (the workflow does this).
+adds up the stories saved in data_output/json over the same days. It then
+adds two tables for the week: the top sources in Top Stories and in Trending
+side by side, and the hour (Chicago time) when new stories first showed up.
+Needs the gh CLI with GH_TOKEN and GH_REPO set (the workflow does this).
 """
 import glob
 import json
 import os
+import re
 import subprocess
 import sys
+from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 
 REPO = os.environ['GH_REPO']
@@ -45,29 +49,140 @@ def never_got_runner(run_id, attempt):
     return False
 
 
-def stories(since_local, until_local):
-    scrapes = total = 0
-    links = set()
+# Some Apple News+ cards are saved with the headline in `publication` and
+# "4 hours ago, Author" (or just the author) in `headline`.
+RELATIVE_TIME = re.compile(r'^(\d+\s+(minute|hour|day|week)s?\s+ago|yesterday|just now)\b', re.I)
+
+
+def source_of(story):
+    """The story's publication, or '' when the scraper didn't capture one."""
+    pub = (story.get('publication') or '').strip()
+    headline = story.get('headline') or ''
+    if len(pub.split()) > 6 or (not story.get('link') and RELATIVE_TIME.match(headline)):
+        return ''
+    return pub
+
+
+def story_key(story):
+    # Apple News+ stories are saved without a link, so fall back to
+    # publication and headline to tell them apart. For the mis-saved cards
+    # above, the real headline is in `publication`, and `headline` changes
+    # every hour ("4 hours ago", "5 hours ago"), so key on the headline alone.
+    if story.get('link'):
+        return story['link']
+    if not source_of(story) and (story.get('publication') or '').strip():
+        return ('', story['publication'].strip())
+    return (story.get('publication'), story.get('headline'))
+
+
+def scrape_files():
+    """Yield (time, data) for every saved scrape, oldest first."""
+    found = []
     for path in glob.glob('data_output/json/*.json'):
         name = os.path.basename(path)[:-5]
         try:
-            when = datetime.strptime(name, '%Y-%m-%d_%H-%M-%S')
+            found.append((datetime.strptime(name, '%Y-%m-%d_%H-%M-%S'), path))
         except ValueError:
             continue
-        if not (since_local <= when < until_local):
-            continue
+    for when, path in sorted(found):
         try:
             with open(path) as f:
-                data = json.load(f)
+                yield when, json.load(f)
         except (OSError, ValueError):
             continue
-        scrapes += 1
-        total += int(data.get('story_count') or 0)
-        # Apple News+ stories are saved without a link, so fall back to
-        # publication and headline to tell them apart.
-        links.update(s.get('link') or (s.get('publication'), s.get('headline'))
-                     for s in data.get('stories', []))
-    return scrapes, total, len(links)
+
+
+def stories(since_local, until_local):
+    """Totals for the week, plus what the weekly tables need.
+
+    Reads every scrape, older ones too, so a story only counts as new in
+    the hour table if it was never collected before this week.
+    """
+    scrapes = total = 0
+    links = set()
+    first_seen = set()
+    sources = {'top': defaultdict(set), 'trending': defaultdict(set)}
+    no_source = {'top': set(), 'trending': set()}
+    new_by_hour = {'top': Counter(), 'trending': Counter()}
+    scrapes_by_hour = Counter()
+    for when, data in scrape_files():
+        if when >= until_local:
+            break
+        in_week = when >= since_local
+        if in_week:
+            scrapes += 1
+            scrapes_by_hour[when.hour] += 1
+            total += int(data.get('story_count') or 0)
+        for s in data.get('stories', []):
+            key = story_key(s)
+            section = s.get('section')
+            if key not in first_seen:
+                first_seen.add(key)
+                if in_week and section in new_by_hour:
+                    new_by_hour[section][when.hour] += 1
+            if not in_week:
+                continue
+            links.add(key)
+            if section in sources:
+                pub = source_of(s)
+                if pub:
+                    sources[section][pub].add(key)
+                else:
+                    no_source[section].add(key)
+    tables = {
+        'sources': {sec: Counter({p: len(k) for p, k in by_pub.items()}) for sec, by_pub in sources.items()},
+        'no_source': {sec: len(k) for sec, k in no_source.items()},
+        'new_by_hour': new_by_hour,
+        'scrapes_by_hour': scrapes_by_hour,
+    }
+    return scrapes, total, len(links), tables
+
+
+def cell(text):
+    return str(text).replace('|', '\\|')
+
+
+def ranked(counter, n):
+    return sorted(counter.items(), key=lambda kv: (-kv[1], kv[0].lower()))[:n]
+
+
+def source_table(tables, n=10):
+    top = ranked(tables['sources']['top'], n)
+    trend = ranked(tables['sources']['trending'], n)
+    if not top and not trend:
+        return ['', 'No Top Stories or Trending stories were collected this week.']
+    lines = [
+        '', '**Top sources this week** (different stories from each source)', '',
+        '| # | Top Stories | Stories | Trending | Stories |',
+        '|---|---|---|---|---|',
+    ]
+    for i in range(max(len(top), len(trend))):
+        a = top[i] if i < len(top) else ('', '')
+        b = trend[i] if i < len(trend) else ('', '')
+        lines.append('| {} | {} | {} | {} | {} |'.format(i + 1, cell(a[0]), a[1], cell(b[0]), b[1]))
+    missing = tables['no_source']
+    if missing['top'] or missing['trending']:
+        lines += ['', 'Stories saved without a source, left out above: {} in Top Stories, {} in Trending.'.format(
+            missing['top'], missing['trending'])]
+    return lines
+
+
+def hour_label(h):
+    return '{} {}'.format(h % 12 or 12, 'AM' if h < 12 else 'PM')
+
+
+def hour_table(tables):
+    new, runs = tables['new_by_hour'], tables['scrapes_by_hour']
+    lines = [
+        '', '**When new stories first showed up** (Chicago time; a story counts in the hour of the first scrape that saw it)', '',
+        '| Hour | Scrapes | New in Top Stories | New in Trending |',
+        '|---|---|---|---|',
+    ]
+    for h in range(24):
+        lines.append('| {} | {} | {} | {} |'.format(hour_label(h), runs[h], new['top'][h], new['trending'][h]))
+    lines.append('| **Total** | {} | {} | {} |'.format(
+        sum(runs.values()), sum(new['top'].values()), sum(new['trending'].values())))
+    return lines
 
 
 def main():
@@ -94,7 +209,7 @@ def main():
 
     # Story files are named in the scraper's local time (America/Chicago).
     tz_now = datetime.now()
-    scrapes, story_total, unique = stories(tz_now - timedelta(days=days), tz_now)
+    scrapes, story_total, unique, tables = stories(tz_now - timedelta(days=days), tz_now)
 
     lines = [
         'Apple News collection for the {} days ending {}.'.format(days, now.strftime('%b %d, %Y')),
@@ -113,6 +228,8 @@ def main():
     if other:
         lines += ['', 'Other failures, worth a look:']
         lines += ['- [{}]({})'.format(r['created_at'][:16].replace('T', ' ') + ' UTC', r['html_url']) for r in other]
+    lines += source_table(tables)
+    lines += hour_table(tables)
     with open(out, 'w') as f:
         f.write('\n'.join(lines) + '\n')
     print('\n'.join(lines))
