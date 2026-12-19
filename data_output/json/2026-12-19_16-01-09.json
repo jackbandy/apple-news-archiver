@@ -1,0 +1,76 @@
+{
+  "run_time": "2026-12-19 16:01:09",
+  "story_count": 6,
+  "stories": [
+    {
+      "link": "https://apple.news/A7t7UBPitRVWbPthFfOaH7g",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-19 16:01:09",
+      "pub_time": "2026-12-19 15:01:23",
+      "publication": "The Associated Press",
+      "author": "Constant Same Bagalwa",
+      "headline": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+      "article_headline": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response"
+    },
+    {
+      "link": "https://apple.news/AF_0sxwi3QeaMopSCdNeVQQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-19 16:01:09",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Trump’s political sway wanes as GOP defies him, foreign leaders look past him",
+      "article_headline": "Trump’s political sway wanes as GOP defies him, foreign leaders look past him"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-19 16:01:09",
+      "pub_time": "",
+      "publication": "The Athletic",
+      "author": "",
+      "headline": "Iowa pulls off a College Football Playoff stunner at Tennessee on Hank Brown’s chaotic touchdown run",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-19 16:01:09",
+      "pub_time": "2026-12-19 15:03:49",
+      "publication": "San Francisco Chronicle",
+      "author": "",
+      "headline": "She spent years trying to save her daughter on S.F.’s streets. Then came the call: “Mom, I had a baby.”",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-19 16:01:09",
+      "pub_time": "",
+      "publication": "Apple News Plus",
+      "author": "",
+      "headline": "Variety, ‘Avengers: Doomsday’ sets an opening-day record with $180 million on Friday, Payton Turkeltaub",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-19 16:01:09",
+      "pub_time": "",
+      "publication": "People",
+      "author": "",
+      "headline": "Cause of death determined for actor Chi McBride, Yamillah Hurtado and Sean Mandell",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
