@@ -49,30 +49,54 @@ def never_got_runner(run_id, attempt):
     return False
 
 
-# Some Apple News+ cards are saved with the headline in `publication` and
-# "4 hours ago, Author" (or just the author) in `headline`.
-RELATIVE_TIME = re.compile(r'^(\d+\s+(minute|hour|day|week)s?\s+ago|yesterday|just now)\b', re.I)
+# Labels the feed shows in place of the publisher; the real publisher is
+# then the first part of the headline ("CBS News, Senate defeats ...").
+LABELS = {'video', 'developing', 'breaking', 'live', 'apple news plus'}
+# A "headline" that is only a time and maybe a byline ("8 hours ago",
+# "4 hours ago, Jesse David Fox"). On those cards the real headline was
+# saved in `publication`.
+TIME_ONLY = re.compile(
+    r'^(?:\d+\s+(?:minute|hour|day|week)s?\s+ago|yesterday|just now)(?:,\s*[^,]{1,60})?$', re.I)
+# Suffixes the feed adds after a headline: ", 3 hours ago", ", Apple News Plus, Byline".
+TRAILING = re.compile(
+    r',\s*(?:\d+\s+(?:minute|hour|day|week)s?\s+ago|apple news plus)\b.*$', re.I)
+
+
+def normalize(story):
+    """Return (publication, headline) with the scraper's known mix-ups undone.
+
+    publication is '' when the scraper didn't capture one.
+    """
+    pub = (story.get('publication') or '').strip()
+    headline = (story.get('headline') or '').strip()
+    if pub.lower() in LABELS:
+        pub, _, rest = headline.partition(', ')
+        if not rest:
+            pub, rest = '', headline
+        headline = rest
+    elif TIME_ONLY.match(headline) or len(pub.split()) > 6:
+        # Headline saved as the publication; what's in `headline` is a time
+        # or a byline (e.g. "Ryleigh Nucilli").
+        pub, headline = '', pub
+    for label in ('DEVELOPING', 'BREAKING', 'LIVE', 'Video'):
+        if headline.startswith(label + ', '):
+            headline = headline[len(label) + 2:]
+    return pub, TRAILING.sub('', headline).strip()
 
 
 def source_of(story):
     """The story's publication, or '' when the scraper didn't capture one."""
-    pub = (story.get('publication') or '').strip()
-    headline = story.get('headline') or ''
-    if len(pub.split()) > 6 or (not story.get('link') and RELATIVE_TIME.match(headline)):
-        return ''
-    return pub
+    return normalize(story)[0]
 
 
 def story_key(story):
-    # Apple News+ stories are saved without a link, so fall back to
-    # publication and headline to tell them apart. For the mis-saved cards
-    # above, the real headline is in `publication`, and `headline` changes
-    # every hour ("4 hours ago", "5 hours ago"), so key on the headline alone.
+    # Apple News+ stories are saved without a link. The same card can be
+    # saved with or without its publisher and with a changing "N hours ago"
+    # suffix, so key on the cleaned-up headline alone.
     if story.get('link'):
         return story['link']
-    if not source_of(story) and (story.get('publication') or '').strip():
-        return ('', story['publication'].strip())
-    return (story.get('publication'), story.get('headline'))
+    pub, headline = normalize(story)
+    return ('', headline.casefold() or pub.casefold())
 
 
 def scrape_files():
@@ -149,7 +173,8 @@ def ranked(counter, n):
 def source_table(tables, n=10):
     top = ranked(tables['sources']['top'], n)
     trend = ranked(tables['sources']['trending'], n)
-    if not top and not trend:
+    missing = tables['no_source']
+    if not top and not trend and not missing['top'] and not missing['trending']:
         return ['', 'No Top Stories or Trending stories were collected this week.']
     lines = [
         '', '**Top sources this week** (different stories from each source)', '',
@@ -160,7 +185,6 @@ def source_table(tables, n=10):
         a = top[i] if i < len(top) else ('', '')
         b = trend[i] if i < len(trend) else ('', '')
         lines.append('| {} | {} | {} | {} | {} |'.format(i + 1, cell(a[0]), a[1], cell(b[0]), b[1]))
-    missing = tables['no_source']
     if missing['top'] or missing['trending']:
         lines += ['', 'Stories saved without a source, left out above: {} in Top Stories, {} in Trending.'.format(
             missing['top'], missing['trending'])]
