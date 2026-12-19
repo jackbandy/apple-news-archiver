@@ -1,0 +1,98 @@
+{
+  "run_time": "2026-12-18 18:02:38",
+  "story_count": 8,
+  "stories": [
+    {
+      "link": "https://apple.news/AoFlTNy0ISh2W1TaL7O8TgA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-18 18:02:38",
+      "pub_time": "2026-12-18 17:52:43",
+      "publication": "The Associated Press",
+      "author": "Michael R. Sisak and Larry Neumeister",
+      "headline": "Luigi Mangione sentenced to more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+      "article_headline": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson"
+    },
+    {
+      "link": "https://apple.news/AsErwVj38RxqQ8Y-PPTELew",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-18 18:02:38",
+      "pub_time": "2026-12-18 17:53:56",
+      "publication": "The Wall Street Journal",
+      "author": "Patrick Thomas",
+      "headline": "The farm bill just passed. Here’s what’s in it.",
+      "article_headline": "The farm bill just passed. Here’s what’s in it."
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-18 18:02:38",
+      "pub_time": "2026-12-16 18:05:53",
+      "publication": "Common sleep drug linked to \"massive increase\" in dangerous heart side effect",
+      "author": "",
+      "headline": "2 days ago, Claire Dodds",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A-_n8ty3BRjismmJI9uhZ3w",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-18 18:02:38",
+      "pub_time": "2026-12-18 13:05:53",
+      "publication": "The Surprising Vegetable You Should Always Eat With Your Eggs",
+      "author": "",
+      "headline": "5 hours ago, Julie Stewart",
+      "article_headline": "The Surprising Vegetable You Should Always Eat With Your Eggs"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-18 18:02:38",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-18 18:02:38",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A7-K-cACzRiKuARES0rUaFg?route=aHR0cHM6Ly9hcHBsZS5uZXdzL1RZOWtyS0FsdFNGbXViQVY1aFdPWHl3I25mZl9paWQ%3D",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-18 18:02:38",
+      "pub_time": "",
+      "publication": "Apple News Spotlight",
+      "author": "",
+      "headline": "How ‘Oppenheimer’ prepared Robert Downey Jr. for ‘Avengers: Doomsday’",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-18 18:02:38",
+      "pub_time": "",
+      "publication": "Real Simple",
+      "author": "",
+      "headline": "The One Protein for Maintaining Muscle as You Age, According to Dietitians, Lauren Thomann",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
