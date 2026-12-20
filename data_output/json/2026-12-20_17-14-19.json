@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-20 17:14:19",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/Am2FW5wXXQBKBgLh-KsPL-g",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-20 17:14:19",
+      "pub_time": "",
+      "publication": "POLITICO",
+      "author": "",
+      "headline": "Senate wraps up votes for the year, leaving defense bill behind",
+      "article_headline": "Senate wraps up votes for the year, leaving defense bill behind"
+    },
+    {
+      "link": "https://apple.news/ALmi4rQReQTOPZwr-bPZ9fg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-20 17:14:19",
+      "pub_time": "2026-12-20 16:14:57",
+      "publication": "Fox News",
+      "author": "Stephen Sorace",
+      "headline": "Nicole Saphier confirmed as U.S. surgeon general",
+      "article_headline": "Nicole Saphier confirmed as U.S. surgeon general"
+    },
+    {
+      "link": "https://apple.news/ALaZ6lb0HS6OeMCHt38yK9w",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-20 17:14:19",
+      "pub_time": "2026-12-20 16:15:28",
+      "publication": "The Associated Press",
+      "author": "Kareem Chehayeb",
+      "headline": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+      "article_headline": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-20 17:14:19",
+      "pub_time": "2026-12-20 16:16:05",
+      "publication": "The Atlantic",
+      "author": "Michael Weiss",
+      "headline": "A deadly attack in Serbia fits a pattern",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A6QOR-QdVSUyryLeFTzmsJw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-20 17:14:19",
+      "pub_time": "2026-12-20 16:16:05",
+      "publication": "CNBC",
+      "author": "Lora Kolodny and Kif Leswing",
+      "headline": "SpaceX aborts Starship test flight due to fuel leak",
+      "article_headline": "SpaceX aborts Starship test flight due to fuel leak"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-20 17:14:19",
+      "pub_time": "2026-12-20 16:16:35",
+      "publication": "National Geographic",
+      "author": "Hannah Singleton",
+      "headline": "Losing weight after 40 years old may come with a hidden cost",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AWeCaU7S5TziSl1H9OSIdvw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-20 17:14:19",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-20 17:14:19",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-20 17:14:19",
+      "pub_time": "",
+      "publication": "TIME",
+      "author": "",
+      "headline": "12 symptoms ENT doctors say never to ignore, Angela Haupt",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
