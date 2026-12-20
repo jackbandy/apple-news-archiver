@@ -1,0 +1,99 @@
+{
+  "run_time": "2026-12-20 16:01:24",
+  "story_count": 8,
+  "stories": [
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-20 16:01:24",
+      "pub_time": "2026-12-20 15:43:32",
+      "publication": "The Atlantic",
+      "author": "Michael Weiss",
+      "headline": "A deadly attack in Serbia fits a pattern",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A6QOR-QdVSUyryLeFTzmsJw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-20 16:01:24",
+      "pub_time": "2026-12-20 15:43:32",
+      "publication": "CNBC",
+      "author": "Lora Kolodny and Kif Leswing",
+      "headline": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+      "article_headline": "SpaceX aborts test flight of Starship, largest rocket ever flown"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-20 16:01:24",
+      "pub_time": "2026-12-20 15:45:01",
+      "publication": "National Geographic",
+      "author": "Hannah Singleton",
+      "headline": "Losing weight after 40 years old may come with a hidden cost",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AjxpTl-90RKWyFZ1wDloLXw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-20 16:01:24",
+      "pub_time": "2026-12-16 16:04:32",
+      "publication": "Ars Technica",
+      "author": "Cyrus Farivar",
+      "headline": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "article_headline": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him."
+    },
+    {
+      "link": "https://apple.news/AYtrcH1QgSoua69w9U9zUFQ",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-20 16:01:24",
+      "pub_time": "2026-12-19 16:05:17",
+      "publication": "VICE",
+      "author": "Luis Prada",
+      "headline": "Neanderthals Did Something Pretty Disturbing to Their Dead, and Scientists Aren't Sure Why",
+      "article_headline": "Neanderthals Did Something Pretty Disturbing to Their Dead, and Scientists Aren't Sure Why"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-20 16:01:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-20 16:01:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-20 16:01:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
