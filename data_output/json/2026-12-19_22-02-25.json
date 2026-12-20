@@ -1,0 +1,121 @@
+{
+  "run_time": "2026-12-19 22:02:25",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/ALqPb1cssS7KZNlPHec6DXg",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-19 22:02:25",
+      "pub_time": "2026-12-19 21:02:38",
+      "publication": "The Washington Post",
+      "author": "Rachel Chason and Suzan Haidamous",
+      "headline": "With little progress breaking U.S. blockade, Iran escalates attacks",
+      "article_headline": "With little progress breaking U.S. blockade, Iran escalates attacks"
+    },
+    {
+      "link": "https://apple.news/AioH-Zv9sRW6LgmaD3MxPSw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-19 22:02:25",
+      "pub_time": "2026-12-19 21:04:06",
+      "publication": "AFP News",
+      "author": "",
+      "headline": "29 police officers injured as protests against new Israeli government turn violent",
+      "article_headline": "29 police officers injured as protests against new Israeli government turn violent"
+    },
+    {
+      "link": "https://apple.news/A6d9IxqsXSdeh_s1MV1hzdA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-19 22:02:25",
+      "pub_time": "2026-12-19 20:05:11",
+      "publication": "The Wall Street Journal",
+      "author": "Shelby Holliday and Vera Bergengruen",
+      "headline": "3 people rescued after U.S. strike on suspected drug boat",
+      "article_headline": "Three People Rescued After U.S. Strike on Suspected Drug Boat"
+    },
+    {
+      "link": "https://apple.news/Ab8P4js3kTRCWzkS6vN-4_w",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-19 22:02:25",
+      "pub_time": "",
+      "publication": "The Athletic",
+      "author": "",
+      "headline": "Texas advances to Rose Bowl after blowing out Boise State in College Football Playoff",
+      "article_headline": "Texas cruises past Boise State in Playoff opener, sets up Rose Bowl showdown vs. Wake Forest"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-19 22:02:25",
+      "pub_time": "",
+      "publication": "New York Magazine",
+      "author": "",
+      "headline": "A beloved chef couple opened a hit restaurant. Behind the scenes, they were breaking up., Madeline Leung Coleman",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AWeCaU7S5TziSl1H9OSIdvw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-19 22:02:25",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-19 22:02:25",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Experts think they’ve discovered a new form of depression – and it could explain 1 in 4 cases",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-19 22:02:25",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-19 22:02:25",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-19 22:02:25",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
