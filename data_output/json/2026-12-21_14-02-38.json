@@ -1,0 +1,108 @@
+{
+  "run_time": "2026-12-21 14:02:38",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AarmVXZidQe6u_WX6_LlgiQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-21 14:02:38",
+      "pub_time": "2026-12-21 13:02:42",
+      "publication": "AccuWeather",
+      "author": "",
+      "headline": "Christmas storm to unleash snow, severe weather, or rain in nearly 40 states",
+      "article_headline": "Christmas storm to unleash snow, severe weather, or rain in nearly 40 states"
+    },
+    {
+      "link": "https://apple.news/ArfTuzWY7QB68pIATFkdxQw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-21 14:02:38",
+      "pub_time": "",
+      "publication": "The Associated Press",
+      "author": "",
+      "headline": "Trump administration wants to pay some parents to stay at home with their children",
+      "article_headline": "Trump administration wants to pay some parents to stay at home with their children"
+    },
+    {
+      "link": "https://apple.news/AzeRIXHzsTcaZmqCQy8n80Q",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-21 14:02:38",
+      "pub_time": "",
+      "publication": "TechCrunch",
+      "author": "",
+      "headline": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "article_headline": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence"
+    },
+    {
+      "link": "https://apple.news/AtP-c7HyDTsSx_PHfKSsMDg",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-21 14:02:38",
+      "pub_time": "",
+      "publication": "NBC News",
+      "author": "",
+      "headline": "The NFL team that wins every one-score game",
+      "article_headline": "The NFL team that wins every one-score game"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 14:02:38",
+      "pub_time": "2026-12-21 13:05:12",
+      "publication": "The Wall Street Journal",
+      "author": "Scott Calvert",
+      "headline": "America’s suburbs are locked in an epic battle over leaf blowers",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AMh0rf_YQRLi9_jXcCpS8Rw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-21 14:02:38",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/Au-J5BqW4RrW1cc6sD0yICg",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-21 14:02:38",
+      "pub_time": "2026-12-21 09:06:21",
+      "publication": "Stephen Colbert Just Landed A New Gig For 2027 — And No",
+      "author": "Ben Blanchet",
+      "headline": "It’s Not Another Talk Show",
+      "article_headline": "Stephen Colbert Just Landed A New Gig For 2027 — And No, It’s Not Another Talk Show"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 14:02:38",
+      "pub_time": "",
+      "publication": "MarketWatch",
+      "author": "",
+      "headline": "Are you wealthy for your age? The net worth that puts you in the top 10%. , Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 14:02:38",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
