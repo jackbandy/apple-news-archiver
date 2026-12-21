@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-21 06:33:03",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AvLve2yG-R567kxDrE2uaOQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-21 06:33:03",
+      "pub_time": "2026-12-21 06:10:07",
+      "publication": "Reuters",
+      "author": "Kristina Cooke and Julia Harte",
+      "headline": "ICE is spending hundreds of millions on new intelligence tools — and it’s reshaping immigration enforcement",
+      "article_headline": "ICE is spending hundreds of millions on new intelligence tools — and it’s reshaping immigration enforcement"
+    },
+    {
+      "link": "https://apple.news/AorHzJkzETe-1EIK22_nq1g",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-21 06:33:03",
+      "pub_time": "2026-12-21 06:10:41",
+      "publication": "AccuWeather",
+      "author": "",
+      "headline": "Colder air to stretch across U.S. from Christmas Eve to Christmas Day",
+      "article_headline": "Colder air to stretch across U.S. from Christmas Eve to Christmas Day"
+    },
+    {
+      "link": "https://apple.news/AlSbBWWYmR7-2afz7GWr_rw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-21 06:33:03",
+      "pub_time": "2026-12-21 06:11:16",
+      "publication": "The Guardian",
+      "author": "Deepa Parent",
+      "headline": "Iran orders one-day government shutdown to conserve energy",
+      "article_headline": "Iran orders one-day government shutdown to conserve energy"
+    },
+    {
+      "link": "https://apple.news/ARPX32NGhRk-CsQ1N3IpbuQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-21 06:33:03",
+      "pub_time": "",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "‘Avengers: Doomsday’ makes box-office history in “Dunesday” showdown",
+      "article_headline": "‘Avengers: Doomsday’ makes box-office history in “Dunesday” showdown"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 06:33:03",
+      "pub_time": "2026-12-21 06:09:40",
+      "publication": "National Geographic",
+      "author": "Stefanie Waldek",
+      "headline": "The biggest supermoon of 2026 is coming just before Christmas",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AMh0rf_YQRLi9_jXcCpS8Rw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-21 06:33:03",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 06:33:03",
+      "pub_time": "2026-12-20 16:36:38",
+      "publication": "",
+      "author": "Emma Frederickson",
+      "headline": "‘Rebooting’ Your Eye Could Cure Vision Loss, Breakthrough Study Suggests. And It Only Takes Two Days.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 06:33:03",
+      "pub_time": "",
+      "publication": "MarketWatch",
+      "author": "",
+      "headline": "Are you wealthy for your age? The net worth that puts you in the top 10%. , Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 06:33:03",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
