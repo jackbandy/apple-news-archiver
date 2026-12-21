@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-21 15:31:08",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AggBHJZyFTIe4r-W8VinqGA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "2026-12-21 15:13:37",
+      "publication": "The Associated Press",
+      "author": "Lindsey Wasson and Jeffrey Collins",
+      "headline": "Heavy Pacific Northwest snow snarls Christmas travel, knocks out power for hundreds of thousands",
+      "article_headline": "Heavy Pacific Northwest snow snarls Christmas travel, knocks out power for hundreds of thousands"
+    },
+    {
+      "link": "https://apple.news/A9JFIvujqRz2OeBKA7N5Ghw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "2026-12-21 15:14:10",
+      "publication": "The Wall Street Journal",
+      "author": "Marianne LeVine and Miriam Gottfried",
+      "headline": "SpaceX shares donated by Elon Musk land in Trump Accounts",
+      "article_headline": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts"
+    },
+    {
+      "link": "https://apple.news/AM-fToqC4T6yzVmld2wfXvA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "2026-12-21 15:14:06",
+      "publication": "NPR",
+      "author": "Joe Hernandez",
+      "headline": "How struggling Americans are turning to “buy now, pay later” loans for groceries",
+      "article_headline": "How struggling Americans are turning to “buy now, pay later” loans for groceries"
+    },
+    {
+      "link": "https://apple.news/AzeRIXHzsTcaZmqCQy8n80Q",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "",
+      "publication": "TechCrunch",
+      "author": "",
+      "headline": "OpenAI’s agents were told to optimize chips. They tried to preserve their own existence.",
+      "article_headline": "OpenAI’s agents were told to optimize chips. They tried to preserve their own existence."
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "",
+      "publication": "Bloomberg Businessweek",
+      "author": "",
+      "headline": "This country banned social media. It didn’t stop teens from scrolling., Angus Whitley",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Az9C-qVZVRmeMtjPyNwmHFA",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "2026-12-21 01:34:14",
+      "publication": "Fast Company",
+      "author": "",
+      "headline": "Turn off these 4 iPhone defaults that share your data and drain your battery",
+      "article_headline": "Turn off these 4 iPhone defaults that share your data and drain your battery"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "2026-12-20 16:35:09",
+      "publication": "",
+      "author": "Emma Frederickson",
+      "headline": "‘Rebooting’ Your Eye Could Cure Vision Loss, Breakthrough Study Suggests. And It Only Takes Two Days.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A24y5LpUoQS2RxSQW5TNqSA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "2026-12-21 13:35:09",
+      "publication": "10-year-old boy bursts into tears after learning foster parents will adopt him",
+      "author": "",
+      "headline": "2 hours ago, Yi-Jin Yu",
+      "article_headline": "10-year-old boy bursts into tears after learning foster parents will adopt him"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "",
+      "publication": "MarketWatch",
+      "author": "",
+      "headline": "Are you wealthy for your age? The net worth that puts you in the top 10%. , Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 15:31:08",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
