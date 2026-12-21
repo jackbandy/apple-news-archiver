@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-21 06:07:29",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AvLve2yG-R567kxDrE2uaOQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-21 06:07:29",
+      "pub_time": "2026-12-21 05:58:35",
+      "publication": "Reuters",
+      "author": "Kristina Cooke and Julia Harte",
+      "headline": "ICE is spending hundreds of millions on new intelligence tools. It’s reshaping immigration enforcement.",
+      "article_headline": "ICE is spending hundreds of millions on new intelligence tools. It’s reshaping immigration enforcement."
+    },
+    {
+      "link": "https://apple.news/AorHzJkzETe-1EIK22_nq1g",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-21 06:07:29",
+      "pub_time": "2026-12-21 05:59:15",
+      "publication": "AccuWeather",
+      "author": "",
+      "headline": "Colder air to stretch across U.S. from Christmas Eve to Christmas Day",
+      "article_headline": "Colder air to stretch across U.S. from Christmas Eve to Christmas Day"
+    },
+    {
+      "link": "https://apple.news/AlSbBWWYmR7-2afz7GWr_rw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-21 06:07:29",
+      "pub_time": "2026-12-21 05:59:52",
+      "publication": "The Guardian",
+      "author": "Deepa Parent",
+      "headline": "Iran orders one-day government shutdown to conserve energy",
+      "article_headline": "Iran orders one-day government shutdown to conserve energy"
+    },
+    {
+      "link": "https://apple.news/ARPX32NGhRk-CsQ1N3IpbuQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-21 06:07:29",
+      "pub_time": "",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "‘Avengers: Doomsday’ makes box-office history in “Dunesday” showdown",
+      "article_headline": "‘Avengers: Doomsday’ makes box-office history in “Dunesday” showdown"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 06:07:29",
+      "pub_time": "2026-12-21 05:58:21",
+      "publication": "National Geographic",
+      "author": "Stefanie Waldek",
+      "headline": "The biggest supermoon of 2026 is coming just before Christmas",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AMh0rf_YQRLi9_jXcCpS8Rw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-21 06:07:29",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 06:07:29",
+      "pub_time": "2026-12-20 17:11:28",
+      "publication": "",
+      "author": "Emma Frederickson",
+      "headline": "‘Rebooting’ Your Eye Could Cure Vision Loss, Breakthrough Study Suggests. And It Only Takes Two Days.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 06:07:29",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 06:07:29",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
