@@ -56,10 +56,24 @@ LABELS = {'video', 'developing', 'breaking', 'live', 'apple news plus'}
 # "4 hours ago, Jesse David Fox"). On those cards the real headline was
 # saved in `publication`.
 TIME_ONLY = re.compile(
-    r'^(?:\d+\s+(?:minute|hour|day|week)s?\s+ago|yesterday|just now)(?:,\s*[^,]{1,60})?$', re.I)
+    r'^(?:\d+\s+(?:minute|hour|day|week)s?\s+ago|yesterday|just now)(?:,\s*(.{1,60}))?$', re.I)
+BYLINE = re.compile(r"[^\W\d_][\w.'’\-]*(?:\s+[^\W\d_][\w.'’\-]*){0,7}")
 # Suffixes the feed adds after a headline: ", 3 hours ago", ", Apple News Plus, Byline".
 TRAILING = re.compile(
     r',\s*(?:\d+\s+(?:minute|hour|day|week)s?\s+ago|apple news plus)\b.*$', re.I)
+
+
+def timestamp_only(headline):
+    match = TIME_ONLY.fullmatch(headline)
+    if not match:
+        return False
+    byline = match.group(1)
+    if not byline:
+        return True
+    words = byline.split()
+    return bool(BYLINE.fullmatch(byline) and all(
+        word[0].isupper() or (word == 'and' and 0 < i < len(words) - 1)
+        for i, word in enumerate(words)))
 
 
 def normalize(story):
@@ -74,7 +88,7 @@ def normalize(story):
         if not rest:
             pub, rest = '', headline
         headline = rest
-    elif TIME_ONLY.match(headline) or len(pub.split()) > 6:
+    elif timestamp_only(headline) or len(pub.split()) > 6:
         # Headline saved as the publication; what's in `headline` is a time
         # or a byline (e.g. "Ryleigh Nucilli").
         pub, headline = '', pub
