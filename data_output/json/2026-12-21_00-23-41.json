@@ -1,0 +1,111 @@
+{
+  "run_time": "2026-12-21 00:23:41",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AmWygMPIeTKOimaB1QPcMTA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-21 00:23:41",
+      "pub_time": "2026-12-20 23:23:44",
+      "publication": "NBC News",
+      "author": "Amina Kilpatrick, Kayla Hayempour, and Mark Hodge",
+      "headline": "Here’s the biggest news you missed this weekend",
+      "article_headline": "Here’s the biggest news you missed this weekend"
+    },
+    {
+      "link": "https://apple.news/A_HtL7650R5K9b7naFFU2qA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-21 00:23:41",
+      "pub_time": "2026-12-20 23:24:14",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "Winter storms could hit much of the U.S. ahead of Christmas",
+      "article_headline": "Winter storms could hit much of the U.S. ahead of Christmas"
+    },
+    {
+      "link": "https://apple.news/AOMaeqHR-QIqwH59Js2kUaQ",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-21 00:23:41",
+      "pub_time": "2026-12-20 22:24:58",
+      "publication": "The Hollywood Reporter",
+      "author": "Mike Barnes",
+      "headline": "Frankie Valli, lead singer of the Four Seasons, has died at 92",
+      "article_headline": "Frankie Valli, Four Seasons Frontman With That Famed Falsetto, Dies at 92"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 00:23:41",
+      "pub_time": "",
+      "publication": "Bloomberg Businessweek",
+      "author": "",
+      "headline": "The junk-food giant behind Lay’s and Doritos is struggling to figure out the future of snacks, Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 00:23:41",
+      "pub_time": "",
+      "publication": "MarketWatch",
+      "author": "",
+      "headline": "Are you wealthy for your age? The net worth that puts you in the top 10%. , Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 00:23:41",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 00:23:41",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 00:23:41",
+      "pub_time": "2026-12-20 11:25:55",
+      "publication": "Apple News Plus",
+      "author": "Joshua Partlow",
+      "headline": "The Atlantic, A 26-Year-Old Thinks He’s Solved the West’s Water Crisis",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 00:23:41",
+      "pub_time": "2026-12-20 21:25:55",
+      "publication": "Entertainment Weekly",
+      "author": "Leigh Blickley",
+      "headline": "Justin Timberlake says he ‘lost my mind for 5 years’ after having his first child: ‘This was a mistake’",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
