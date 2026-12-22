@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-22 08:34:24",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/Ah7dlJS9tQW2OWOXSL8-rVw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "2026-12-22 08:03:32",
+      "publication": "NBC News",
+      "author": "Mithil Aggarwal and Rebecca Cohen",
+      "headline": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
+      "article_headline": "Tens of thousands without power as winter storms threaten year’s busiest travel day"
+    },
+    {
+      "link": "https://apple.news/ABe6GdjW2ToSXMeGP8MUoTA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "2026-12-22 08:04:08",
+      "publication": "CBS News",
+      "author": "Frank Andrews",
+      "headline": "Iran warns of “painful revenge” after attacks in Iraq and Tehran",
+      "article_headline": "Iran warns of “painful revenge” after attacks in Iraq and Tehran"
+    },
+    {
+      "link": "https://apple.news/AEAYTeq1cTRi47M7qCYL8Fw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "2026-12-22 08:02:53",
+      "publication": "Reuters",
+      "author": "Jennifer Rigby and Luiza Ilie",
+      "headline": "As measles roars back in richer nations, this European hot spot points to a grim future",
+      "article_headline": "As measles roars back in richer nations, this European hot spot points to a grim future"
+    },
+    {
+      "link": "https://apple.news/ASYjWd5QiQ1GlvJh2iz4C7g",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "2026-12-22 08:03:29",
+      "publication": "USA TODAY",
+      "author": "N'dea Yancey-Bragg and Michael Loria",
+      "headline": "A cop tased a 70-year-old. Now a small town faces the national spotlight.",
+      "article_headline": "A cop tased a 70-year-old. Now a small town faces the national spotlight."
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "",
+      "publication": "The Wall Street Journal",
+      "author": "",
+      "headline": "The NFL’s hottest quarterback is playing for a $250 million payday",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ASG61uC9sTmKprjN8nd8Yzg",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "2026-12-21 20:37:05",
+      "publication": "BuzzFeed",
+      "author": "Kelley Greene",
+      "headline": "\"Both Secretaries Were Fired That Night\": People Are Revealing The MOST Chaotic Office Christmas Party Moments They've Ever Seen, And Their HR Teams Definitely Had A Verrrrrrrry Long Week",
+      "article_headline": "\"Both Secretaries Were Fired That Night\": People Are Revealing The MOST Chaotic Office Christmas Party Moments They've Ever Seen, And Their HR Teams Definitely Had A Verrrrrrrry Long Week"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "2026-12-21 15:37:57",
+      "publication": "Your Bank Could Go Dark. Here’s Your Playbook.",
+      "author": "",
+      "headline": "17 hours ago, Andrew Welsch",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Al80FzVvkTM-X9wEJSjyFpA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "2026-12-21 15:37:57",
+      "publication": "Cocky giant river otters taunt a jaguar lurking on the shore daring it to jump into the water",
+      "author": "",
+      "headline": "17 hours ago, Sean Joseph",
+      "article_headline": "Cocky giant river otters taunt a jaguar lurking on the shore daring it to jump into the water"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 08:34:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
