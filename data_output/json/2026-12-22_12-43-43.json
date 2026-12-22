@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-22 12:43:43",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/Ah7dlJS9tQW2OWOXSL8-rVw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "2026-12-22 12:33:00",
+      "publication": "NBC News",
+      "author": "Mithil Aggarwal and Rebecca Cohen",
+      "headline": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
+      "article_headline": "Tens of thousands without power as winter storms threaten year’s busiest travel day"
+    },
+    {
+      "link": "https://apple.news/APX5_A0T9R5iCAuLWQQH4gQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "",
+      "publication": "The Associated Press",
+      "author": "",
+      "headline": "Trump confirms his library foundation is buying Red Cross headquarters for White House expansion project",
+      "article_headline": "Trump confirms his library foundation is buying Red Cross headquarters for White House expansion project"
+    },
+    {
+      "link": "https://apple.news/A5z73qZlZSryfiCfnY78bVw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "",
+      "publication": "BBC News",
+      "author": "",
+      "headline": "Soccer legend Diego Maradona’s medical team found guilty of contributing to his death",
+      "article_headline": "Six members of Maradona's medical team guilty of contributing to his death"
+    },
+    {
+      "link": "https://apple.news/ABy6GA0F5QXamK8SxbxN7Kg",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "2026-12-22 12:33:48",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Ancient “paradise garden” mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "article_headline": "Ancient “paradise garden” mosaic unearthed at school where Aristotle taught Alexander the Great"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "2026-12-22 12:34:52",
+      "publication": "The Wall Street Journal",
+      "author": "Scott Calvert",
+      "headline": "Cybercriminals took a New Jersey town for $3.3 million. Taxpayers are on the hook.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "2026-12-22 10:47:53",
+      "publication": "BuzzFeed",
+      "author": "Liz Richardson",
+      "headline": "\"It's Terrifying\": Doctors And Nurses Exposed “Disturbing” Secrets About The Medical Field That The Public Has No Clue About",
+      "article_headline": "\"It's Terrifying\": Doctors And Nurses Exposed “Disturbing” Secrets About The Medical Field That The Public Has No Clue About"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "2026-12-21 15:49:18",
+      "publication": "Your Bank Could Go Dark. Here’s Your Playbook.",
+      "author": "",
+      "headline": "21 hours ago, Andrew Welsch",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Al80FzVvkTM-X9wEJSjyFpA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "2026-12-21 15:49:18",
+      "publication": "Cocky giant river otters taunt a jaguar lurking on the shore daring it to jump into the water",
+      "author": "",
+      "headline": "21 hours ago, Sean Joseph",
+      "article_headline": "Cocky giant river otters taunt a jaguar lurking on the shore daring it to jump into the water"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 12:43:43",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
