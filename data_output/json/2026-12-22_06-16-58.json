@@ -1,0 +1,121 @@
+{
+  "run_time": "2026-12-22 06:16:58",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/ApqGZ-aEMSsm6iccRGc-PwA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-22 06:16:58",
+      "pub_time": "2026-12-22 05:58:01",
+      "publication": "The Associated Press",
+      "author": "Huizhong Wu and Chan Ho-Him",
+      "headline": "China warns of countermeasures if U.S. proceeds with AI-chip export controls",
+      "article_headline": "China warns of countermeasures if U.S. proceeds with AI-chip export controls"
+    },
+    {
+      "link": "https://apple.news/A0rhYOAi6TZy7kLYu9RFQhw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-22 06:16:58",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Trump administration launches overhaul of Park Service and other public lands agencies",
+      "article_headline": "Interior Dept. launches overhaul of Park Service and other public lands agencies"
+    },
+    {
+      "link": "https://apple.news/A-Bxp03jZSUyyw6xBTUeQfQ",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-22 06:16:58",
+      "pub_time": "",
+      "publication": "The Athletic",
+      "author": "",
+      "headline": "Nike terminates lifetime contract with NBA star Kevin Durant",
+      "article_headline": "Kevin Durant ‘shocked’ by Nike terminating lifetime contract over rival U18 league"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 06:16:58",
+      "pub_time": "2026-12-22 05:57:59",
+      "publication": "Outside",
+      "author": "Stephanie Vermillion",
+      "headline": "A rare alignment of 5 planets will be visible this Christmas week",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 06:16:58",
+      "pub_time": "2026-12-22 05:57:59",
+      "publication": "The Wall Street Journal",
+      "author": "Andrew Beaton",
+      "headline": "The NFL’s hottest quarterback is playing for a $250 million payday",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-22 06:16:58",
+      "pub_time": "2026-12-21 16:18:59",
+      "publication": "",
+      "author": "",
+      "headline": "A Cyberattack Could Lock Americans Out of Their Financial Accounts. How to Prepare.",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 06:16:58",
+      "pub_time": "2026-12-21 12:19:22",
+      "publication": "",
+      "author": "Natalia Senanayake",
+      "headline": "A Passenger Hid in the Bathroom Before Takeoff. When the Plane Turned Back, the Crew Got an Even Bigger Surprise ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Au-J5BqW4RrW1cc6sD0yICg",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-22 06:16:58",
+      "pub_time": "2026-12-21 09:19:22",
+      "publication": "Stephen Colbert Just Landed A New Gig For 2027 — And No",
+      "author": "Ben Blanchet",
+      "headline": "It’s Not Another Talk Show",
+      "article_headline": "Stephen Colbert Just Landed A New Gig For 2027 — And No, It’s Not Another Talk Show"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 06:16:58",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 06:16:58",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
