@@ -1,0 +1,133 @@
+{
+  "run_time": "2026-12-22 01:11:09",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/Am5nbFrvkRTKcoa2asYjrRQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "",
+      "publication": "The Associated Press",
+      "author": "",
+      "headline": "Trump shakes up agencies overseeing parks, wildlife, and energy after deep staff cuts",
+      "article_headline": "Trump shakes up agencies overseeing parks, wildlife, and energy after deep staff cuts"
+    },
+    {
+      "link": "https://apple.news/AfhddCDpWSQegm-oWMB_bdg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "2026-12-22 00:12:01",
+      "publication": "BBC News",
+      "author": "",
+      "headline": "Israeli strikes in Gaza kill 7, health officials say, after Eisenkot meets Board of Peace",
+      "article_headline": "Israeli strikes in Gaza kill 7, health officials say, after Eisenkot meets Board of Peace"
+    },
+    {
+      "link": "https://apple.news/AOCRh_9DgR2ijmFwtz_VhJA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "2026-12-22 00:13:08",
+      "publication": "The Wall Street Journal",
+      "author": "Benoit Faucon, Georgi Kantchev, and Rory Jones",
+      "headline": "The U.S. hit adversaries with 20,000 sanctions — but they’re not working anymore",
+      "article_headline": "The U.S. hit adversaries with 20,000 sanctions — but they’re not working anymore"
+    },
+    {
+      "link": "https://apple.news/A-Bxp03jZSUyyw6xBTUeQfQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "",
+      "publication": "The Athletic",
+      "author": "",
+      "headline": "Nike terminates lifetime contract with NBA star Kevin Durant",
+      "article_headline": "Kevin Durant ‘shocked’ by Nike terminating lifetime contract over rival U18 league"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "2026-12-22 00:15:12",
+      "publication": "Outside",
+      "author": "Stephanie Vermillion",
+      "headline": "A rare alignment of 5 planets will be visible this Christmas week",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "2026-12-22 00:15:12",
+      "publication": "Los Angeles Times",
+      "author": "Matthew Ormseth",
+      "headline": "How a Mexican Mafia member used smuggled cellphones to grow his empire from death row",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A0ZMh6HVSTJ2kSHSfNmhntQ",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "2026-12-21 10:15:12",
+      "publication": "BuzzFeed",
+      "author": "Haein Jung",
+      "headline": "\"It Was Like The Pickleball Of The '70s To The '90s\": 27 Hobbies That Are Quietly Dying Out, And It Makes Me Really Sad That We Can't Afford Half These Things Anymore",
+      "article_headline": "\"It Was Like The Pickleball Of The '70s To The '90s\": 27 Hobbies That Are Quietly Dying Out, And It Makes Me Really Sad That We Can't Afford Half These Things Anymore"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "2026-12-21 12:16:06",
+      "publication": "",
+      "author": "Natalia Senanayake",
+      "headline": "A Passenger Hid in the Bathroom Before Takeoff. When the Plane Turned Back, the Crew Got an Even Bigger Surprise ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 01:11:09",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
