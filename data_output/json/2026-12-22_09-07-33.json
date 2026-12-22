@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-22 09:07:33",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/Ah7dlJS9tQW2OWOXSL8-rVw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "2026-12-22 08:07:38",
+      "publication": "NBC News",
+      "author": "Mithil Aggarwal and Rebecca Cohen",
+      "headline": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
+      "article_headline": "Tens of thousands without power as winter storms threaten year’s busiest travel day"
+    },
+    {
+      "link": "https://apple.news/ABe6GdjW2ToSXMeGP8MUoTA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "2026-12-22 08:08:34",
+      "publication": "CBS News",
+      "author": "Frank Andrews",
+      "headline": "Iran warns of “painful revenge” after attacks in Iraq and Tehran",
+      "article_headline": "Iran warns of “painful revenge” after attacks in Iraq and Tehran"
+    },
+    {
+      "link": "https://apple.news/AEAYTeq1cTRi47M7qCYL8Fw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "2026-12-22 08:10:07",
+      "publication": "Reuters",
+      "author": "Jennifer Rigby and Luiza Ilie",
+      "headline": "As measles roars back in richer nations, this European hot spot points to a grim future",
+      "article_headline": "As measles roars back in richer nations, this European hot spot points to a grim future"
+    },
+    {
+      "link": "https://apple.news/ASYjWd5QiQ1GlvJh2iz4C7g",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "2026-12-22 08:10:47",
+      "publication": "USA TODAY",
+      "author": "N'dea Yancey-Bragg and Michael Loria",
+      "headline": "A cop tased a 70-year-old. Now a small town faces the national spotlight.",
+      "article_headline": "A cop tased a 70-year-old. Now a small town faces the national spotlight."
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "",
+      "publication": "The Wall Street Journal",
+      "author": "",
+      "headline": "The NFL’s hottest quarterback is playing for a $250 million payday",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Ar3delb4YSICo4NYlDzKjAA",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "2026-12-21 22:11:34",
+      "publication": "BuzzFeed",
+      "author": "Liz Richardson",
+      "headline": "\"It's Terrifying\": Doctors And Nurses Exposed “Disturbing” Secrets About The Medical Field That The Public Has No Clue About",
+      "article_headline": "\"It's Terrifying\": Doctors And Nurses Exposed “Disturbing” Secrets About The Medical Field That The Public Has No Clue About"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "2026-12-21 15:12:34",
+      "publication": "The Actress Who Scored 100 With Women",
+      "author": "",
+      "headline": "18 hours ago, Seija Rankin",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A3rvIWNdcSLK1K60D_hxClg",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "2026-12-21 16:12:34",
+      "publication": "Missing plane found in Canada",
+      "author": "Luke Barr and Mason Leib",
+      "headline": "pilot reported to be in Russia",
+      "article_headline": "Missing plane found in Canada, pilot reported to be in Russia"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-22 09:07:33",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
