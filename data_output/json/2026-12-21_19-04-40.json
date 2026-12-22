@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-21 19:04:40",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AAxzk7lscTfCzZYCjjvSIWg",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Congress moves to curb Trump’s power on China chip exports",
+      "article_headline": "Congress moves to curb Trump’s power on China chip exports"
+    },
+    {
+      "link": "https://apple.news/A1pdHG5W4TFu_0kXG2F14fA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "2026-12-21 18:05:37",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "“Tripledemic” of 3 surging viruses may complicate the holidays",
+      "article_headline": "“Tripledemic” of 3 surging viruses may complicate the holidays"
+    },
+    {
+      "link": "https://apple.news/Aoryu9kcmQcKDXLev90AriQ",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "2026-12-21 18:06:30",
+      "publication": "The Hill",
+      "author": "Sophie Brams",
+      "headline": "Olympian seeks more than $3 million from Trump administration after failed Reflecting Pool case",
+      "article_headline": "Olympian seeks more than $3 million from Trump administration after failed Reflecting Pool case"
+    },
+    {
+      "link": "https://apple.news/AbsfpGPGUSc2W__OrN5BGaw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "2026-12-21 18:07:13",
+      "publication": "Reuters",
+      "author": "Steve Gorman and Joey Roulette",
+      "headline": "SpaceX launches Starship in bid for first full spacecraft recovery",
+      "article_headline": "SpaceX launches Starship in bid for first full spacecraft recovery"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "2026-12-21 18:07:49",
+      "publication": "Los Angeles Times",
+      "author": "Matthew Ormseth",
+      "headline": "How a Mexican Mafia member used smuggled cellphones to grow his empire from death row",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ADUiXGfPPR6SRyd-jZfChUg",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "2026-12-21 17:07:49",
+      "publication": "Bleacher Report",
+      "author": "Timothy Rapp",
+      "headline": "Kevin Durant's Lifetime Nike Contract Terminated 'Effective Immediately,' NBA Rumors Reveal Details",
+      "article_headline": "Kevin Durant's Lifetime Nike Contract Terminated 'Effective Immediately,' NBA Rumors Reveal Details"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "2026-12-20 19:08:48",
+      "publication": "Mike McCarthy Gave the Steelers Yet Another Reason to Fire Him",
+      "author": "",
+      "headline": "1 day ago, Conor Orr",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A24y5LpUoQS2RxSQW5TNqSA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "2026-12-21 14:08:48",
+      "publication": "10-year-old boy bursts into tears after learning foster parents will adopt him",
+      "author": "",
+      "headline": "5 hours ago, Yi-Jin Yu",
+      "article_headline": "10-year-old boy bursts into tears after learning foster parents will adopt him"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-21 19:04:40",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
