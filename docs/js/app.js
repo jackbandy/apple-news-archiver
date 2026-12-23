@@ -121,12 +121,32 @@ document.addEventListener('click', e => {
 // ── Data load ────────────────────────────────────────────────
 let trendingSources = {};
 
+// docs/data/stories.csv is the archive from before the hourly collector
+// (Mar 20 to May 5, with backfilled links). Everything collected since is
+// appended to data_output/stories.csv on master, which sits outside docs/,
+// so it's read from GitHub's raw file host (open to cross-site requests,
+// cached about 5 minutes). If that fetch fails the site still shows the archive.
+const ARCHIVE_CSV = 'data/stories.csv';
+const LIVE_CSV = 'https://raw.githubusercontent.com/jackbandy/apple-news-archiver/master/data_output/stories.csv';
+let liveDataMissing = false;
+
+function fetchText(url) {
+  return fetch(url).then(r => { if (!r.ok) throw new Error(r.statusText); return r.text(); });
+}
+
+function mergeLive(archiveRows, liveRows) {
+  // Keep only live rows newer than the archive's last run, so nothing is counted twice.
+  const lastArchived = archiveRows.reduce((m, r) => r.run_time > m ? r.run_time : m, '');
+  return archiveRows.concat(liveRows.filter(r => r.run_time > lastArchived));
+}
+
 Promise.all([
-  fetch('data/stories.csv').then(r => { if (!r.ok) throw new Error(r.statusText); return r.text(); }),
+  fetchText(ARCHIVE_CSV),
+  fetchText(LIVE_CSV).catch(() => { liveDataMissing = true; return ''; }),
   fetch('data/trending_sources_bandaid.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))
-]).then(([csvText, bandaid]) => {
+]).then(([archiveText, liveText, bandaid]) => {
   trendingSources = bandaid;
-  stories = dedup(parseCSV(csvText));
+  stories = dedup(mergeLive(parseCSV(archiveText), parseCSV(liveText)));
   // apply band-aid sources to trending stories missing a publication
   stories.forEach(s => {
     if (s.section === 'trending' && !s.publication && s.link && trendingSources[s.link]) {
@@ -134,6 +154,8 @@ Promise.all([
     }
   });
   populateFilters();
+  if (liveDataMissing)
+    document.getElementById('latest-run').textContent += ' (newer data could not be loaded)';
   initDateSlider();
   renderCharts();
   renderCoverage();

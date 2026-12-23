@@ -124,8 +124,12 @@ CSV columns:
 
 ## Web Dashboard
 
-`docs/` is a static dashboard (the "Apple News Story Explorer") that loads
-`docs/data/stories.csv` and lets you browse and filter collected stories. It's
+`docs/` is a static dashboard (the "Apple News Story Explorer") that lets you
+browse and filter collected stories. It loads two files: `docs/data/stories.csv`,
+the archive from before the hourly collector (Mar 20 to May 5, 2026), and the
+live `data_output/stories.csv` on `master`, read from
+`raw.githubusercontent.com` so the site stays current without copying data into
+`docs/`. If the live file can't be fetched, the site shows the archive alone. It's
 plain HTML/CSS/JS — open `docs/index.html` directly, or serve the folder
 (`python3 -m http.server` from `docs/`). It can be published with GitHub Pages
 (Settings → Pages → source: `docs/`).
