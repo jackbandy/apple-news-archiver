@@ -1,14 +1,4 @@
-const COVERAGE_SECTIONS = ['top', 'trending', 'reader_favorites'];
 const COLLECTION_INTERVAL_MS = 20 * 60 * 1000;
-
-const COVERAGE_COL_LABELS = {
-  date:             'Date / Time',
-  top:              'Top',
-  trending:         'Trending',
-  reader_favorites: 'Favorites',
-};
-
-const COVERAGE_COL_ORDER = ['date', 'top', 'trending', 'reader_favorites'];
 
 let cvSortDir = 1;  // 1 = descending (newest first), -1 = ascending
 let cvJumpDate = '';
@@ -26,7 +16,7 @@ function buildCoverageRows() {
   });
   return Object.keys(runSection).map(run => {
     const row = { run };
-    COVERAGE_SECTIONS.forEach(sec => { row[sec] = runSection[run][sec] || 0; });
+    sections.forEach(sec => { row[sec] = runSection[run][sec] || 0; });
     return row;
   });
 }
@@ -75,16 +65,17 @@ function renderCoverageInner(sorted) {
            : sorted;
   if (cvFilterSection) rows = rows.filter(r => r[cvFilterSection] > 0);
 
-  const hdrs = COVERAGE_COL_ORDER.map(col => {
+  const columns = ['date', ...sections];
+  const hdrs = columns.map(col => {
     if (col === 'date') {
       const arrow = cvSortDir === 1 ? ' ↓' : ' ↑';
-      return `<th class="cv2-th cv2-sorted" data-col="date">${COVERAGE_COL_LABELS.date}${arrow}</th>`;
+      return `<th class="cv2-th cv2-sorted" data-col="date">Date / Time${arrow}</th>`;
     }
     const active = cvFilterSection === col;
-    return `<th class="cv2-th${active ? ' cv2-sorted' : ''}" data-col="${col}">${COVERAGE_COL_LABELS[col]}${active ? ' ✕' : ''}</th>`;
+    return `<th class="cv2-th${active ? ' cv2-sorted' : ''}" data-col="${esc(col)}">${esc(sectionLabel(col))}${active ? ' ✕' : ''}</th>`;
   }).join('');
 
-  const colCount = COVERAGE_COL_ORDER.length;
+  const colCount = columns.length;
   const interleaved = interleaveGaps(rows);
 
   const trs = interleaved.map(item => {
@@ -93,12 +84,12 @@ function renderCoverageInner(sorted) {
       return `<tr class="cv2-gap-row"><td colspan="${colCount}" class="cv2-gap-cell">⚠ Gap of ${fmtGapDuration(gapMs)}</td></tr>`;
     }
     const { row } = item;
-    const cells = COVERAGE_COL_ORDER.map(col => {
+    const cells = columns.map(col => {
       if (col === 'date') return `<td class="cv2-date">${fmtCvDate(row.run)}</td>`;
       const n = row[col];
       if (n > 0) {
-        const tip = `Click to view ${COVERAGE_COL_LABELS[col]} stories from this run in the Data Table`;
-        return `<td class="cv2-check"><button class="cv2-pill cv2-${col}" data-section="${col}" data-run="${row.run}" title="${tip}">✓</button></td>`;
+        const tip = `Click to view ${esc(sectionLabel(col))} stories from this run in the Data Table`;
+        return `<td class="cv2-check"><button class="cv2-pill cv2-${esc(col)}" data-section="${esc(col)}" data-run="${esc(row.run)}" title="${tip}">✓</button></td>`;
       }
       return `<td class="cv2-check"></td>`;
     }).join('');

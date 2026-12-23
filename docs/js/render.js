@@ -7,13 +7,33 @@ function esc(s) {
 }
 
 const SECTION_LABELS = { reader_favorites: 'Reader Favorites', popular: 'Popular in News+', top: 'Top', trending: 'Trending' };
-function badge(section) {
-  const label = SECTION_LABELS[section] || section;
-  return `<span class="badge ${section}">${label}</span>`;
+function sectionLabel(section) {
+  return SECTION_LABELS[section] || section.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 }
 
+function badge(section) {
+  return `<span class="badge ${esc(section)}">${esc(sectionLabel(section))}</span>`;
+}
+
+const PAGE_SIZE = 100;
+let page = 0;
+let sorted = [];
+
 function render() {
-  const sorted = getSorted(getFiltered());
+  sorted = getSorted(getFiltered());
+  showPage(0);
+}
+
+function showPage(index) {
+  page = index;
+  const pages = Math.ceil(sorted.length / PAGE_SIZE);
+  document.getElementById('pagination').hidden = pages <= 1;
+  document.getElementById('page-number').textContent = `${page + 1} / ${pages}`;
+  document.getElementById('previous-page').disabled = page === 0;
+  document.getElementById('next-page').disabled = page + 1 >= pages;
+  const run = document.getElementById('run-filter');
+  run.hidden = !filterRunTime;
+  run.textContent = `Run: ${filterRunTime} ×`;
   document.getElementById('result-count').textContent =
     `${sorted.length} stor${sorted.length === 1 ? 'y' : 'ies'}`;
 
@@ -26,7 +46,7 @@ function render() {
   msg.style.display = empty ? '' : 'none';
   if (empty) { msg.textContent = 'No stories match your filters.'; return; }
 
-  sorted.forEach(s => {
+  sorted.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE).forEach(s => {
     const tr = document.createElement('tr');
     const n  = s.appearances.length;
     const countNote = n > 1 ? ` <span class="count">(${n}&times;)</span>` : '';
@@ -54,3 +74,6 @@ function render() {
     if (th.dataset.col === sortCol) th.classList.add(sortDir === 1 ? 'sorted-asc' : 'sorted-desc');
   });
 }
+
+document.getElementById('previous-page').addEventListener('click', () => showPage(page - 1));
+document.getElementById('next-page').addEventListener('click', () => showPage(page + 1));

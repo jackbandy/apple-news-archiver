@@ -1,7 +1,8 @@
 let stories = [];
 let sortCol = 'last_seen', sortDir = -1;
 let dateDays = [], dateMinIdx = 0, dateMaxIdx = 0;
-let filterRunTime = '', filterRunSection = '';
+let filterRunTime = '';
+const sections = [];
 
 function parseReaderAuthor(headline) {
   // "., Author" pattern — period-comma split (e.g. "Story., Katharine Chan, MSc, BSc, PMP")
@@ -22,10 +23,25 @@ function parseReaderAuthor(headline) {
 
 const STORY_LABELS = new Set(['Video', 'DEVELOPING', 'BREAKING', 'LIVE']);
 
-// Bandaid: podcast cards where the episode title is mistakenly scraped as publication
-const SUPPRESS_PUBLICATION = new Set([
-  'https://apple.news/AYZ4Iae4tSyySB4dYS_daqw', // "The chaotic road from Twitter to X" — podcast episode title, not a publisher
-]);
+// Some cards put the title in the publisher slot and metadata or a subtitle below it.
+function normalizeCard(r, { headline, publication, label }) {
+  const age = /^\d+ (?:minutes?|hours?|days?) ago(?:,|$)/i.test(headline);
+  const podcast = /Play Now\s+\d+ min/i.test(headline);
+  const splitTitle = publication.length > 25 && r.article_headline?.startsWith(publication);
+  const titleAndSubtitle = publication.length > 45 && !r.article_headline &&
+    (/[.!?]$/.test(headline) || /[.!?]$/.test(publication));
+  const separator = publication.lastIndexOf(' - ');
+  const fragment = publication.slice(0, separator);
+  if (separator > 0 && (headline.includes(fragment) || /[—–]$/.test(headline) || /^[a-z]/.test(fragment))) {
+    // Scraper retained the end of a headline before the source separator.
+    publication = publication.slice(separator + 3);
+  } else if (publication && (podcast || splitTitle || titleAndSubtitle || (age && publication.length > 25))) {
+    const subtitle = headline.replace(/,?\s*Play Now\s+\d+ min.*$/i, '');
+    headline = splitTitle ? r.article_headline : age || !subtitle ? publication : `${publication} — ${subtitle}`;
+    publication = '';
+  }
+  return { headline, publication, label };
+}
 
 function extractStoryLabel(headline, publication) {
   // Pattern A: publication field is the label, real pub is the headline prefix
@@ -47,15 +63,14 @@ function extractStoryLabel(headline, publication) {
 function dedup(rows) {
   const map = new Map();
   rows.forEach(r => {
-    const { headline: h0, publication: pub0, label } = extractStoryLabel(r.headline || '', r.publication || '');
-    const key = r.link || `${h0}||${pub0}`;
+    const card = extractStoryLabel(r.headline || '', r.publication || '');
+    const key = r.link || `${card.headline}||${card.publication}`;
     if (!map.has(key)) {
-      let headline = h0;
+      let { headline, publication, label } = normalizeCard(r, card);
       let author = null;
       if (r.section === 'reader_favorites' && headline) {
         ({ headline, author } = parseReaderAuthor(headline));
       }
-      const publication = SUPPRESS_PUBLICATION.has(r.link) ? '' : pub0;
       map.set(key, { link: r.link, headline, article_headline: r.article_headline, publication, author, label, appearances: [] });
     }
     map.get(key).appearances.push({ run_time: r.run_time, rank: r.rank, section: r.section });
@@ -74,11 +89,19 @@ function populateFilters() {
   const sel  = document.getElementById('filter-pub');
   pubs.forEach(p => sel.appendChild(new Option(p, p)));
 
-  const sectionCounts = { top: 0, trending: 0, reader_favorites: 0 };
-  stories.forEach(s => { if (s.section in sectionCounts) sectionCounts[s.section]++; });
-  const sectionLabels = { top: 'Top', trending: 'Trending', reader_favorites: 'Favorites' };
-  const rows = Object.keys(sectionCounts).map(sec =>
-    `<div class="stats-row"><span class="stats-label">${sectionLabels[sec]}</span><span class="stats-val">${sectionCounts[sec].toLocaleString()}</span></div>`
+  const counts = new Map();
+  for (const story of stories) {
+    for (const section of new Set(story.appearances.map(a => a.section))) {
+      if (section) counts.set(section, (counts.get(section) || 0) + 1);
+    }
+  }
+  const preferred = ['top', 'trending', 'reader_favorites', 'popular'];
+  sections.push(...preferred.filter(sec => counts.has(sec)),
+    ...[...counts.keys()].filter(sec => !preferred.includes(sec)).sort());
+  const sectionSelect = document.getElementById('filter-section');
+  sections.forEach(sec => sectionSelect.add(new Option(sectionLabel(sec), sec)));
+  const rows = sections.map(sec =>
+    `<div class="stats-row"><span class="stats-label">${esc(sectionLabel(sec))}</span><span class="stats-val">${counts.get(sec).toLocaleString()}</span></div>`
   ).join('');
   document.getElementById('stats-tooltip').innerHTML =
     `<div class="stats-table">${rows}</div>`;
@@ -137,31 +160,35 @@ function headlinesWordDiffer(appleHeadline, articleHeadline, publication) {
 }
 
 function getFiltered() {
-  if (filterRunTime) {
-    return stories.filter(s =>
-      s.appearances.some(a => a.run_time === filterRunTime && a.section === filterRunSection)
-    );
-  }
   const section  = document.getElementById('filter-section').value;
   const pub      = document.getElementById('filter-pub').value;
   const q        = document.getElementById('search').value.toLowerCase();
   const edited   = document.getElementById('filter-edited').checked;
   const hasLink  = document.getElementById('filter-has-link').checked;
-  return stories.filter(s => {
-    if (!s.headline && !s.publication) return false;
-    if (section && s.section !== section) return false;
-    if (pub     && s.publication !== pub) return false;
-    if (q       && !`${s.headline} ${s.publication}`.toLowerCase().includes(q)) return false;
-    if (edited  && !(s.section === 'top' && s.article_headline && headlinesWordDiffer(s.headline, s.article_headline, s.publication))) return false;
-    if (hasLink && !s.link) return false;
-    if (dateDays.length) {
-      const minDate = dateDays[dateMinIdx];
-      const maxDate = dateDays[dateMaxIdx];
-      if (s.first_seen && s.first_seen.slice(0, 10) > maxDate) return false;
-      if (s.last_seen  && s.last_seen.slice(0, 10)  < minDate) return false;
+  const dateFiltered = dateMinIdx > 0 || dateMaxIdx < dateDays.length - 1;
+  const results = [];
+  stories.forEach(s => {
+    if (!s.headline && !s.publication) return;
+    if (pub && s.publication !== pub) return;
+    if (q && !`${s.headline} ${s.publication}`.toLowerCase().includes(q)) return;
+    if (hasLink && !s.link) return;
+    if (edited && !(s.article_headline && headlinesWordDiffer(s.headline, s.article_headline, s.publication))) return;
+    // Require the same observation to satisfy all the active constraints.
+    if (filterRunTime || section || dateFiltered || edited) {
+      const match = s.appearances.findLast(a => {
+        if (filterRunTime && a.run_time !== filterRunTime) return false;
+        if (section && a.section !== section) return false;
+        if (edited && a.section !== 'top') return false;
+        if (!dateFiltered) return true;
+        const day = a.run_time.slice(0, 10);
+        return day >= dateDays[dateMinIdx] && day <= dateDays[dateMaxIdx];
+      });
+      if (!match) return;
+      if (match.section !== s.section) s = { ...s, section: match.section };
     }
-    return true;
+    results.push(s);
   });
+  return results;
 }
 
 function getSorted(list) {

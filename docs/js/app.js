@@ -50,11 +50,11 @@ function initDateSlider() {
   if (!observed.length) return;
   // Fill in every calendar day between first and last observation
   dateDays = [];
-  const cur = new Date(observed[0] + 'T00:00:00');
-  const end = new Date(observed[observed.length - 1] + 'T00:00:00');
+  const cur = new Date(observed[0] + 'T00:00:00Z');
+  const end = new Date(observed[observed.length - 1] + 'T00:00:00Z');
   while (cur <= end) {
     dateDays.push(cur.toISOString().slice(0, 10));
-    cur.setDate(cur.getDate() + 1);
+    cur.setUTCDate(cur.getUTCDate() + 1);
   }
   dateMinIdx = 0;
   dateMaxIdx = dateDays.length - 1;
@@ -157,9 +157,8 @@ Promise.all([
   if (liveDataMissing)
     document.getElementById('latest-run').textContent += ' (newer data could not be loaded)';
   initDateSlider();
-  renderCharts();
-  renderCoverage();
   render();
+  loadTab(document.querySelector('.tab-btn.active').dataset.tab);
 }).catch(err => {
   document.getElementById('message').textContent =
     'Could not load data. (' + err.message + ')';
@@ -180,8 +179,8 @@ function updateClearBtn() {
   document.getElementById('clear-filters-btn').style.display = isFiltered() ? '' : 'none';
 }
 
-function clearFilters() {
-  filterRunTime = ''; filterRunSection = '';
+function resetFilters() {
+  filterRunTime = '';
   document.getElementById('filter-section').value = '';
   document.getElementById('filter-pub').value = '';
   document.getElementById('search').value = '';
@@ -189,14 +188,28 @@ function clearFilters() {
   document.getElementById('filter-has-link').checked = false;
   dateMinIdx = 0; dateMaxIdx = dateDays.length - 1;
   updateDateUI();
-  updateClearBtn();
-  render();
 }
 
-document.getElementById('clear-filters-btn').addEventListener('click', clearFilters);
+document.getElementById('clear-filters-btn').addEventListener('click', () => {
+  resetFilters();
+  updateClearBtn();
+  render();
+});
+document.getElementById('run-filter').addEventListener('click', () => {
+  filterRunTime = '';
+  updateClearBtn();
+  render();
+});
 
 // ── Other listeners ──────────────────────────────────────────
-['filter-section', 'filter-pub', 'search', 'filter-edited', 'filter-has-link'].forEach(id =>
+let searchTimer;
+document.getElementById('search').addEventListener('input', () => {
+  updateClearBtn();
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(render, 150);
+});
+
+['filter-section', 'filter-pub', 'filter-edited', 'filter-has-link'].forEach(id =>
   document.getElementById(id).addEventListener('input', () => { updateClearBtn(); render(); })
 );
 
@@ -208,28 +221,30 @@ document.querySelectorAll('#story-table thead th[data-col]').forEach(th => {
   });
 });
 
+const loadedTabs = new Set();
+function loadTab(tab) {
+  if (!stories.length || loadedTabs.has(tab)) return;
+  if (tab === 'visuals') renderCharts();
+  if (tab === 'coverage') renderCoverage();
+  loadedTabs.add(tab);
+}
+
 document.querySelectorAll('.tab-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
     btn.classList.add('active');
     document.getElementById(btn.dataset.tab).classList.add('active');
+    loadTab(btn.dataset.tab);
   });
 });
 
 // ── Coverage → Data Table ────────────────────────────────────
 function jumpFromCoverage(section, run) {
+  resetFilters();
   filterRunTime = run;
-  filterRunSection = section;
   document.getElementById('filter-section').value = section;
-  document.getElementById('filter-pub').value = '';
-  document.getElementById('search').value = '';
-  document.getElementById('filter-edited').checked = false;
-  document.getElementById('filter-has-link').checked = false;
-  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-  document.querySelector('.tab-btn[data-tab="data-table"]').classList.add('active');
-  document.getElementById('data-table').classList.add('active');
+  document.querySelector('.tab-btn[data-tab="data-table"]').click();
   updateClearBtn();
   render();
   window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -240,11 +255,9 @@ function jumpToSource(pub) {
   const sel = document.getElementById('filter-pub');
   // Only jump if the option exists in the select
   if (![...sel.options].some(o => o.value === pub)) return;
+  resetFilters();
   sel.value = pub;
-  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-  document.querySelector('.tab-btn[data-tab="data-table"]').classList.add('active');
-  document.getElementById('data-table').classList.add('active');
+  document.querySelector('.tab-btn[data-tab="data-table"]').click();
   updateClearBtn();
   render();
   window.scrollTo({ top: 0, behavior: 'smooth' });

@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="referrer" content="no-referrer" />
   <title>Apple News Story Explorer</title>
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="stylesheet" href="style.css" />
@@ -35,9 +37,6 @@
       <label>Section
         <select id="filter-section">
           <option value="">All</option>
-          <option value="top">Top</option>
-          <option value="trending">Trending</option>
-          <option value="reader_favorites">Reader Favorites</option>
         </select>
       </label>
       <label>Publication <select id="filter-pub"><option value="">All</option></select></label>
@@ -66,7 +65,13 @@
         </div>
       </div>
       <button id="clear-filters-btn" style="display:none">Clear filters</button>
-      <span id="result-count"></span>
+      <button id="run-filter" hidden></button>
+      <span id="result-count" role="status"></span>
+      <nav id="pagination" aria-label="Story pages" hidden>
+        <button id="previous-page">Previous</button>
+        <span id="page-number"></span>
+        <button id="next-page">Next</button>
+      </nav>
     </div>
 
     <div id="table-wrap">
