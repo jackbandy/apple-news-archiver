@@ -1,0 +1,133 @@
+{
+  "run_time": "2026-12-23 04:43:25",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AXsDrmNPLTUOPmSpuJb-0aw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "2026-12-23 00:43:31",
+      "publication": "The Wall Street Journal",
+      "author": "Jon Gambrell",
+      "headline": "Attacks spread across Persian Gulf, as targets in Iraq and Kuwait are hit",
+      "article_headline": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit"
+    },
+    {
+      "link": "https://apple.news/AEhOv00ILQAOJXd8qOICPag",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "",
+      "publication": "Variety",
+      "author": "",
+      "headline": "Clint Eastwood, legendary actor and Oscar-winning director and producer, dies at 96",
+      "article_headline": "Clint Eastwood, 'Dirty Harry' star and Oscar-winning director, dies at 96"
+    },
+    {
+      "link": "https://apple.news/AtamsU00vQnaeEvvA51nIpw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "2026-12-23 00:44:47",
+      "publication": "Reuters",
+      "author": "Maya Gebeily",
+      "headline": "Israeli-occupied south Lebanon on edge as U.N. force exits after decades",
+      "article_headline": "Israeli-occupied south Lebanon on edge as U.N. force exits after decades"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "",
+      "publication": "The Athletic",
+      "author": "",
+      "headline": "The NBA just added its first expansion team since 2004. Here’s what to know.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "2026-12-23 00:45:19",
+      "publication": "The Atlantic",
+      "author": "Joshua Partlow",
+      "headline": "A 26-year-old thinks he’s solved the West’s water crisis",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "2026-12-22 08:45:19",
+      "publication": "",
+      "author": "Adam England",
+      "headline": "Woman Renovating Historic Farmhouse Discovers Secret Room Sealed Off for Nearly 100 Years (Exclusive)",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "2026-12-22 17:45:42",
+      "publication": "‘Sopranos’ actor Richard Portnow dies by suicide at 79",
+      "author": "",
+      "headline": "11 hours ago, Alexandra Del Rosario",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A4MplQLtJTUKMau1UO9m0Pw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "2026-12-22 19:45:42",
+      "publication": "87-year-old poultry giant shuts down major plant",
+      "author": "Aparajita Chatterjee and Celine Provini",
+      "headline": "cuts 1,382 jobs",
+      "article_headline": "87-year-old poultry giant shuts down major plant, cuts 1,382 jobs"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "",
+      "publication": "MarketWatch",
+      "author": "",
+      "headline": "Are you wealthy for your age? The net worth that puts you in the top 10%. , Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-23 04:43:25",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
