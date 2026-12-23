@@ -1,0 +1,110 @@
+{
+  "run_time": "2026-12-23 03:29:40",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AXsDrmNPLTUOPmSpuJb-0aw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-23 03:29:40",
+      "pub_time": "2026-12-23 00:29:45",
+      "publication": "The Wall Street Journal",
+      "author": "Jon Gambrell",
+      "headline": "Attacks spread across Persian Gulf, as targets in Iraq and Kuwait are hit",
+      "article_headline": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit"
+    },
+    {
+      "link": "https://apple.news/AEhOv00ILQAOJXd8qOICPag",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-23 03:29:40",
+      "pub_time": "",
+      "publication": "Variety",
+      "author": "",
+      "headline": "Clint Eastwood, legendary actor and Oscar-winning director and producer, dies at 96",
+      "article_headline": "Clint Eastwood, 'Dirty Harry' star and Oscar-winning director, dies at 96"
+    },
+    {
+      "link": "https://apple.news/AtamsU00vQnaeEvvA51nIpw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-23 03:29:40",
+      "pub_time": "2026-12-23 00:31:49",
+      "publication": "Reuters",
+      "author": "Maya Gebeily",
+      "headline": "Israeli-occupied south Lebanon on edge as U.N. force exits after decades",
+      "article_headline": "Israeli-occupied south Lebanon on edge as U.N. force exits after decades"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-23 03:29:40",
+      "pub_time": "",
+      "publication": "The Athletic",
+      "author": "",
+      "headline": "The NBA just added its first expansion team since 2004. Here’s what to know.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-23 03:29:40",
+      "pub_time": "2026-12-23 00:32:24",
+      "publication": "The Atlantic",
+      "author": "Joshua Partlow",
+      "headline": "A 26-year-old thinks he’s solved the West’s water crisis",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AT2nlxZRnQ6GUa9GXykRNJA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-23 03:29:40",
+      "pub_time": "2026-12-22 05:32:42",
+      "publication": "55 Photos That Will Be Deliciously Nostalgic To Anyone Over The Age Of 55",
+      "author": "",
+      "headline": "22 hours ago, Andy Golder",
+      "article_headline": "55 Photos That Will Be Deliciously Nostalgic To Anyone Over The Age Of 55"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-23 03:29:40",
+      "pub_time": "2026-12-22 10:33:32",
+      "publication": "What It’s Like to Go Broke As a Lifestyle Influencer",
+      "author": "",
+      "headline": "17 hours ago, Angelina Chapin",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-23 03:29:40",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-23 03:29:40",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
