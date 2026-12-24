@@ -1,0 +1,110 @@
+{
+  "run_time": "2026-12-24 16:38:27",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/Aj64k-fgySoqRGOm5lvujYA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-24 16:38:27",
+      "pub_time": "2026-12-24 16:00:33",
+      "publication": "ABC News",
+      "author": "Kenton Gewecke",
+      "headline": "Hundreds of flights canceled as Christmas Eve storm batters the East Coast",
+      "article_headline": "Hundreds of flights canceled as Christmas Eve storm batters the East Coast"
+    },
+    {
+      "link": "https://apple.news/A1jycTpvxRfiqyHX7U4Gmgg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-24 16:38:27",
+      "pub_time": "2026-12-24 16:01:07",
+      "publication": "TIME",
+      "author": "Callum Sutherland",
+      "headline": "“We have made history”: The U.N. finally appoints its first woman leader — but only temporarily",
+      "article_headline": "“We have made history”: The U.N. finally appoints its first woman leader — but only temporarily"
+    },
+    {
+      "link": "https://apple.news/Aat3jVtY9TFeC0SYXkA16uA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-24 16:38:27",
+      "pub_time": "2026-12-24 15:59:54",
+      "publication": "Year in Review 2026",
+      "author": "",
+      "headline": "Year in Review, The people we lost this year",
+      "article_headline": "The people we lost this year"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-24 16:38:27",
+      "pub_time": "2026-12-24 16:00:29",
+      "publication": "The New Yorker",
+      "author": "Constance Grady",
+      "headline": "The adults who love American Girl dolls",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-24 16:38:27",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-24 16:38:27",
+      "pub_time": "",
+      "publication": "MarketWatch",
+      "author": "",
+      "headline": "Are you wealthy for your age? The net worth that puts you in the top 10%. , Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ARE36QstSSRO_aekIYWnSVQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-24 16:38:27",
+      "pub_time": "",
+      "publication": "People",
+      "author": "",
+      "headline": "Andrew Zimmern Ignored Warnings from Alaska Natives While Eating Fermented Whale Fat. Minutes Later, He Woke up to Being Piled in Snow, Chiara Kim",
+      "article_headline": "Andrew Zimmern Ignored Warnings from Alaska Natives While Eating Fermented Whale Fat. Minutes Later, He Woke up to Being Piled in Snow"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-24 16:38:27",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "FOOD & WINE, RECIPE, 2 minutes,  4.5 (12)",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-24 16:38:27",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "EatingWell, RECIPE, 55 minutes,  3.5 (14)",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
