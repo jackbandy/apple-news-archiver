@@ -1,0 +1,120 @@
+{
+  "run_time": "2026-12-23 19:01:54",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/ActWO6frmRjmp_P6PDpZK2g",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-23 19:01:54",
+      "pub_time": "",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "Trump signs $1.4 trillion farm bill, postponing food-stamp cuts. Here’s what the law does.",
+      "article_headline": "Trump signs $1.4 trillion farm bill, postponing food-stamp cuts. Here’s what the law does."
+    },
+    {
+      "link": "https://apple.news/AEnYoJ_BNT2WcOhtYEfgE0Q",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-23 19:01:54",
+      "pub_time": "2026-12-23 18:02:39",
+      "publication": "AccuWeather",
+      "author": "",
+      "headline": "Nighttime severe weather and tornado threats will expand before Christmas",
+      "article_headline": "Nighttime severe weather and tornado threats will expand before Christmas"
+    },
+    {
+      "link": "https://apple.news/ArdjpzK_-RKKxL1sqf2CufA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-23 19:01:54",
+      "pub_time": "2026-12-23 18:03:26",
+      "publication": "Video",
+      "author": "Camilo Montoya-Galvez",
+      "headline": "CBS News, U.S. deportees say they’re stranded in dangerous African capital: “We feel hopeless”",
+      "article_headline": "U.S. deportees say they’re stranded in dangerous African capital: “We feel hopeless”"
+    },
+    {
+      "link": "https://apple.news/Aw_d7_fF1Sla2OPUHPVkwVQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-23 19:01:54",
+      "pub_time": "2026-12-23 18:04:02",
+      "publication": "Laredo Morning Times",
+      "author": "",
+      "headline": "3 dead, 3 injured after warehouse collapse near Laredo, Texas",
+      "article_headline": "3 dead, 3 injured after warehouse collapse near Laredo, Texas"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-23 19:01:54",
+      "pub_time": "2026-12-23 18:04:36",
+      "publication": "Boston.com",
+      "author": "",
+      "headline": "The summer camp where off-duty Santas trade improv tips and business strategies",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AlaZsEk8tRxGx-yMBHgARUQ",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-23 19:01:54",
+      "pub_time": "2026-12-23 10:04:36",
+      "publication": "People",
+      "author": "Rebecca Aizin",
+      "headline": "Kyle Eastwood Shared Rare Insight into Dad Clint Eastwood’s Life During His Final Month",
+      "article_headline": "Kyle Eastwood Shared Rare Insight into Dad Clint Eastwood’s Life During His Final Month"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-23 19:01:54",
+      "pub_time": "2026-12-23 13:05:29",
+      "publication": "Former child star speaks out amid photos of actress with canister",
+      "author": "",
+      "headline": "6 hours ago, Marina Watts",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AQstQFsZgThaOWwqcsDRfcg",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-23 19:01:54",
+      "pub_time": "2026-12-23 11:05:29",
+      "publication": "Delete This Payment Habit Before It Costs You Real Money",
+      "author": "",
+      "headline": "8 hours ago, Marc Guberti",
+      "article_headline": "Delete This Payment Habit Before It Costs You Real Money"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-23 19:01:54",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-23 19:01:54",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
