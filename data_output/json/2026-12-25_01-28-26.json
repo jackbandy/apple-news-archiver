@@ -1,0 +1,110 @@
+{
+  "run_time": "2026-12-25 01:28:26",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/A1wQX7BufSzGzmOlig6QJeg",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-25 01:28:26",
+      "pub_time": "2026-12-25 00:28:31",
+      "publication": "NBC News",
+      "author": "NBC News, Phil Helsel, Rebecca Cohen, and Matt Lavietes",
+      "headline": "Winter storm creates Christmas travel nightmare across the U.S.",
+      "article_headline": "Winter storm disrupts travel, causes severe flooding in parts of U.S. ahead of Christmas"
+    },
+    {
+      "link": "https://apple.news/Ad_ASEPHaRnGefe0cAZbCyw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-25 01:28:26",
+      "pub_time": "",
+      "publication": "The Washington Sun",
+      "author": "",
+      "headline": "Trump says he’ll sign chip-export bill he warned could spark a trade war",
+      "article_headline": "Trump says he’ll sign chip-export bill he warned could spark a trade war"
+    },
+    {
+      "link": "https://apple.news/AVBynTxojRi2NbcAuV6my2A",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-25 01:28:26",
+      "pub_time": "2026-12-25 00:29:59",
+      "publication": "The Associated Press",
+      "author": "Hyung-Jin Kim",
+      "headline": "The North Koreans risking it all on the perilous journey to reach South Korea",
+      "article_headline": "The North Koreans risking it all on the perilous journey to reach South Korea"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-25 01:28:26",
+      "pub_time": "2026-12-25 00:30:35",
+      "publication": "New York Magazine",
+      "author": "Christopher Bonanos",
+      "headline": "How big Manhattan apartment buildings deal with 1,000 packages a day during the holiday season",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-25 01:28:26",
+      "pub_time": "",
+      "publication": "MarketWatch",
+      "author": "",
+      "headline": "Are you wealthy for your age? The net worth that puts you in the top 10%. , Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-25 01:28:26",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ARE36QstSSRO_aekIYWnSVQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-25 01:28:26",
+      "pub_time": "",
+      "publication": "People",
+      "author": "",
+      "headline": "Andrew Zimmern Ignored Warnings from Alaska Natives While Eating Fermented Whale Fat. Minutes Later, He Woke up to Being Piled in Snow, Chiara Kim",
+      "article_headline": "Andrew Zimmern Ignored Warnings from Alaska Natives While Eating Fermented Whale Fat. Minutes Later, He Woke up to Being Piled in Snow"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-25 01:28:26",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "FOOD & WINE, RECIPE, 2 minutes,  4.5 (12)",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-25 01:28:26",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "EatingWell, RECIPE, 55 minutes,  3.5 (14)",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
