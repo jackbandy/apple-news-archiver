@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-25 19:30:30",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AIDQgE8-dQ9Ksw4Wi6YQvOQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-25 19:30:30",
+      "pub_time": "2026-12-25 18:30:37",
+      "publication": "AccuWeather",
+      "author": "",
+      "headline": "“Nasty Nor’easter” may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm",
+      "article_headline": "“Nasty Nor’easter” may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm"
+    },
+    {
+      "link": "https://apple.news/AFcb1ZVNqQbCMsEEPOBNYVA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-25 19:30:30",
+      "pub_time": "2026-12-25 18:31:18",
+      "publication": "The Wall Street Journal",
+      "author": "Bojan Pancevski, Daniel Michaels, and Matthew Luxmoore",
+      "headline": "Finland says Russia has violated its airspace a second time this week",
+      "article_headline": "Finland says Russia has violated its airspace a second time this week"
+    },
+    {
+      "link": "https://apple.news/AThkn7L11Sw-e-UgUlfBuqQ",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-25 19:30:30",
+      "pub_time": "",
+      "publication": "ESPN",
+      "author": "",
+      "headline": "The Bears escaped the Packers on Christmas Day to clinch a spot in the NFL playoffs",
+      "article_headline": "The Bears escaped the Packers on Christmas Day to clinch a spot in the NFL playoffs"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-25 19:30:30",
+      "pub_time": "",
+      "publication": "The New Yorker",
+      "author": "",
+      "headline": "How the Grinch really stole Christmas — and became the season’s biggest star, Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-25 19:30:30",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-25 19:30:30",
+      "pub_time": "",
+      "publication": "MarketWatch",
+      "author": "",
+      "headline": "Are you wealthy for your age? The net worth that puts you in the top 10%. , Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Aat3jVtY9TFeC0SYXkA16uA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-25 19:30:30",
+      "pub_time": "",
+      "publication": "Year in Review 2026",
+      "author": "",
+      "headline": "The people we lost this year",
+      "article_headline": "The people we lost this year"
+    },
+    {
+      "link": "https://apple.news/AnmBvdmB9SKqX0QT5_S6aJw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-25 19:30:30",
+      "pub_time": "2026-12-25 15:34:46",
+      "publication": "Page Six",
+      "author": "Nicki Gostin",
+      "headline": "'Jaws' and 'Indiana Jones' actor dead at 95: 'He lived a long, adventure-filled life'",
+      "article_headline": "'Jaws' and 'Indiana Jones' actor dead at 95: 'He lived a long, adventure-filled life'"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-25 19:30:30",
+      "pub_time": "2026-12-25 14:35:47",
+      "publication": "BBC Wildlife Magazine",
+      "author": "",
+      "headline": "At the bottom of the Indian Ocean a deep sea robot discovered something huge and truly incredible",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
