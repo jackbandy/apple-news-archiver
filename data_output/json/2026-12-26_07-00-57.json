@@ -1,0 +1,98 @@
+{
+  "run_time": "2026-12-26 07:00:57",
+  "story_count": 8,
+  "stories": [
+    {
+      "link": "https://apple.news/A8qSQaemkQgef_QvC_uHXGg",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-26 07:00:57",
+      "pub_time": "2026-12-26 00:01:02",
+      "publication": "AFP News",
+      "author": "",
+      "headline": "Russia restarts strikes across Ukraine as Christmas ceasefire ends",
+      "article_headline": "Russia restarts strikes across Ukraine as Christmas ceasefire ends"
+    },
+    {
+      "link": "https://apple.news/ASH1jCoRYSPm8qAj57TK45A",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-26 07:00:57",
+      "pub_time": "",
+      "publication": "Los Angeles Times",
+      "author": "",
+      "headline": "Sean McVay takes blame for controversial play in Rams' crushing loss to Seahawks",
+      "article_headline": "Sean McVay takes blame for controversial play in Rams' crushing loss to Seahawks"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-26 07:00:57",
+      "pub_time": "",
+      "publication": "The New Yorker",
+      "author": "",
+      "headline": "How the Grinch really stole Christmas — and became the season’s biggest star, Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AiGZYvL7SS9ucuY4j6jZi1Q",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-26 07:00:57",
+      "pub_time": "",
+      "publication": "Travel + Leisure",
+      "author": "",
+      "headline": "Rick Steves Says More Thieves Are Targeting This No. 1 Item—After Mine Was Stolen, I Swear by the Same Fix, Rosie Marder",
+      "article_headline": "Rick Steves Says More Thieves Are Targeting This No. 1 Item—After Mine Was Stolen, I Swear by the Same Fix"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-26 07:00:57",
+      "pub_time": "",
+      "publication": "Entertainment Weekly",
+      "author": "",
+      "headline": "Clint Eastwood’s cause of death revealed, Rance Collins",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A3tRoWKzmSIyOjqAiHEJrlg",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-26 07:00:57",
+      "pub_time": "2026-12-24 07:04:17",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+      "article_headline": "Apple says security flaw exploited in 'extremely sophisticated attack'"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-26 07:00:57",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-26 07:00:57",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
