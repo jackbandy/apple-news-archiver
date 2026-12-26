@@ -1,0 +1,142 @@
+{
+  "run_time": "2026-12-26 16:59:46",
+  "story_count": 12,
+  "stories": [
+    {
+      "link": "https://apple.news/AYPO-ZYqQRVC8mKXILZUnPA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "2026-12-26 16:35:55",
+      "publication": "NBC News",
+      "author": "Christine Rapp",
+      "headline": "Nor’easter threatens post-Christmas travel as 62 million people face flood alerts",
+      "article_headline": "Nor’easter threatens post-Christmas travel as 62 million people face flood alerts"
+    },
+    {
+      "link": "https://apple.news/A3K-kQNwARISXRaZImFLtWg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "2026-12-26 16:36:41",
+      "publication": "Miami Herald",
+      "author": "",
+      "headline": "Air Force tankers land in Florida as Trump weighs military action against Cuba",
+      "article_headline": "Air Force tankers land in Florida as Trump weighs military action against Cuba"
+    },
+    {
+      "link": "https://apple.news/AiFBikStfQkiq4fnY2320fg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "2026-12-26 16:37:22",
+      "publication": "The Hill",
+      "author": "Laura Kelly",
+      "headline": "Trump enters lame-duck era with depleted ambassador corps",
+      "article_headline": "Trump enters lame-duck era with depleted ambassador corps"
+    },
+    {
+      "link": "https://apple.news/Aw7UG12UCTOuZjhQtCRbHmQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "2026-12-26 16:36:10",
+      "publication": "NPR",
+      "author": "Selena Simmons-Duffin",
+      "headline": "As ACA enrollment winds down, a family faces $30,000 for health coverage",
+      "article_headline": "As ACA enrollment winds down, a family faces $30,000 for health coverage"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "2026-12-26 16:36:51",
+      "publication": "The Atlantic",
+      "author": "Lindsay Owens and Alex Jacquez",
+      "headline": "Do AI bots really help shoppers score a better deal?",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AjxEEdmpARc2gazjP5hNYYw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AiGZYvL7SS9ucuY4j6jZi1Q",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "",
+      "publication": "Travel + Leisure",
+      "author": "",
+      "headline": "Rick Steves Says More Thieves Are Targeting This No. 1 Item—After Mine Was Stolen, I Swear by the Same Fix, Rosie Marder",
+      "article_headline": "Rick Steves Says More Thieves Are Targeting This No. 1 Item—After Mine Was Stolen, I Swear by the Same Fix"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AoWkxFZw9TJ-kDpezIENjUQ",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "2026-12-26 16:05:11",
+      "publication": "BuzzFeed",
+      "author": "Matt Stopera",
+      "headline": "A Joke About White People On Christmas Has Taken An Unexpectedly Wholesome Turn",
+      "article_headline": "A Joke About White People On Christmas Has Taken An Unexpectedly Wholesome Turn"
+    },
+    {
+      "link": "https://apple.news/ALtIwkTfvQS2bmqagza2xEA",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-26 16:59:46",
+      "pub_time": "2026-12-26 06:05:58",
+      "publication": "HuffPost",
+      "author": "Ashley Broadwater",
+      "headline": "Doctors Reveal The Unexpected Cough Remedy That Kicks In ASAP",
+      "article_headline": "Doctors Reveal The Unexpected Cough Remedy That Kicks In ASAP"
+    }
+  ]
+}
