@@ -1,0 +1,131 @@
+{
+  "run_time": "2026-12-26 18:01:14",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AYPO-ZYqQRVC8mKXILZUnPA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "2026-12-26 17:01:18",
+      "publication": "NBC News",
+      "author": "Christine Rapp",
+      "headline": "Nor’easter threatens post-Christmas travel as 62 million people face flood alerts",
+      "article_headline": "Nor’easter threatens post-Christmas travel as 62 million people face flood alerts"
+    },
+    {
+      "link": "https://apple.news/A3K-kQNwARISXRaZImFLtWg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "2026-12-26 17:01:53",
+      "publication": "Miami Herald",
+      "author": "",
+      "headline": "Air Force tankers land in Florida as Trump weighs military action against Cuba",
+      "article_headline": "Air Force tankers land in Florida as Trump weighs military action against Cuba"
+    },
+    {
+      "link": "https://apple.news/AiFBikStfQkiq4fnY2320fg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "2026-12-26 17:02:30",
+      "publication": "The Hill",
+      "author": "Laura Kelly",
+      "headline": "Trump enters lame-duck era with depleted ambassador corps",
+      "article_headline": "Trump enters lame-duck era with depleted ambassador corps"
+    },
+    {
+      "link": "https://apple.news/ALX1MoUuYR_WDZ4-mZ_SO6A",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "2026-12-26 17:03:29",
+      "publication": "Year in Review 2026",
+      "author": "",
+      "headline": "Year in Review, An unexpected side effect of quitting Ozempic — and more popular reads from 2026",
+      "article_headline": "What no one tells you about quitting Ozempic — and more popular stories"
+    },
+    {
+      "link": "https://apple.news/Aw7UG12UCTOuZjhQtCRbHmQ",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "2026-12-26 17:04:09",
+      "publication": "NPR",
+      "author": "Selena Simmons-Duffin",
+      "headline": "As ACA enrollment winds down, a family faces $30,000 for health coverage",
+      "article_headline": "As ACA enrollment winds down, a family faces $30,000 for health coverage"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "2026-12-26 17:04:49",
+      "publication": "The Atlantic",
+      "author": "Lindsay Owens and Alex Jacquez",
+      "headline": "Do AI bots really help shoppers score a better deal?",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AjxEEdmpARc2gazjP5hNYYw",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Aq-AGlASlSpi5XNtHtP0PBA",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-26 18:01:14",
+      "pub_time": "2026-12-26 06:06:01",
+      "publication": "HuffPost",
+      "author": "Geoff Williams",
+      "headline": "Experts Warn The Internet Will Go Down In A Big Way — And You'd Better Be Ready",
+      "article_headline": "Experts Warn The Internet Will Go Down In A Big Way — And You'd Better Be Ready"
+    }
+  ]
+}
