@@ -1,0 +1,129 @@
+{
+  "run_time": "2026-12-27 12:03:17",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AlS240A2wSyCGOKNblanZeA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "2026-12-27 12:00:22",
+      "publication": "ABC News",
+      "author": "Nadine El-Bawab, Marissa Lautenbacher, and Michelle Simmons",
+      "headline": "Powerful storms set to slam East and West coasts, making travel challenging",
+      "article_headline": "Powerful storms set to slam East and West coasts, making travel challenging"
+    },
+    {
+      "link": "https://apple.news/AGPFzcm97Q6CoX5Ceg5irRQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "2026-12-27 12:01:20",
+      "publication": "NBC News",
+      "author": "Freddie Clayton",
+      "headline": "Israel’s new leader escalates abroad amid turmoil at home",
+      "article_headline": "Israel’s new leader escalates abroad amid turmoil at home"
+    },
+    {
+      "link": "https://apple.news/AlS240A2wSyCGOKNblanZeA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "2026-12-27 11:59:16",
+      "publication": "ABC News",
+      "author": "Nadine El-Bawab, Marissa Lautenbacher, and Michelle Simmons",
+      "headline": "Powerful storms set to slam East and West coasts, making travel challenging",
+      "article_headline": "Powerful storms set to slam East and West coasts, making travel challenging"
+    },
+    {
+      "link": "https://apple.news/AGPFzcm97Q6CoX5Ceg5irRQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "2026-12-27 11:59:50",
+      "publication": "NBC News",
+      "author": "Freddie Clayton",
+      "headline": "Israel’s new leader escalates abroad amid turmoil at home",
+      "article_headline": "Israel’s new leader escalates abroad amid turmoil at home"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "2026-12-27 11:59:36",
+      "publication": "The Washington Post",
+      "author": "Maggie Penman",
+      "headline": "The good news we learned this year about getting older",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AjxEEdmpARc2gazjP5hNYYw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AKM9PCvszTn6G5GlNDiWBSw",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "2026-12-25 12:08:03",
+      "publication": "InStyle",
+      "author": "Rachel Burchfield",
+      "headline": "How Princess Diana's 3 Words to Camilla Parker Bowles Left a Room Speechless",
+      "article_headline": "How Princess Diana's 3 Words to Camilla Parker Bowles Left a Room Speechless"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "2026-12-26 20:09:30",
+      "publication": "Inc.",
+      "author": "KEVIN HAYNES",
+      "headline": "Hackers Planted Credit Card-Stealing Software Where Shoppers Least Expect It",
+      "article_headline": "Hackers Planted Credit Card-Stealing Software Where Shoppers Least Expect It"
+    },
+    {
+      "link": "https://apple.news/AIrw1PBURQuGONnKnV2BBOQ",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "2026-12-26 13:10:39",
+      "publication": "Mic",
+      "author": "Erin Celletti",
+      "headline": "Handymen say these weird things you didn't know about make your home 10x better",
+      "article_headline": "Handymen say these weird things you didn't know about make your home 10x better"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "2026-12-26 12:11:32",
+      "publication": "",
+      "author": "Dobrina Zhekova",
+      "headline": "This Is the Cheapest Place in the World for Retirees to Live—and It Has Gorgeous Beaches and Affordable Healthcare",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AoWkxFZw9TJ-kDpezIENjUQ",
+      "rank": 4,
+      "section": "trending",
+      "run_time": "2026-12-27 12:03:17",
+      "pub_time": "2026-12-26 16:11:32",
+      "publication": "BuzzFeed",
+      "author": "Matt Stopera",
+      "headline": "A Joke About White People On Christmas Has Taken An Unexpectedly Wholesome Turn",
+      "article_headline": "A Joke About White People On Christmas Has Taken An Unexpectedly Wholesome Turn"
+    }
+  ]
+}
