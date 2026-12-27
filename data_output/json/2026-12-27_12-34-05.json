@@ -1,0 +1,142 @@
+{
+  "run_time": "2026-12-27 12:34:05",
+  "story_count": 12,
+  "stories": [
+    {
+      "link": "https://apple.news/AlS240A2wSyCGOKNblanZeA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "2026-12-27 12:13:08",
+      "publication": "ABC News",
+      "author": "Nadine El-Bawab, Marissa Lautenbacher, and Michelle Simmons",
+      "headline": "Powerful storms set to slam East and West coasts, making travel challenging",
+      "article_headline": "Powerful storms set to slam East and West coasts, making travel challenging"
+    },
+    {
+      "link": "https://apple.news/AGPFzcm97Q6CoX5Ceg5irRQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "2026-12-27 12:13:42",
+      "publication": "NBC News",
+      "author": "Freddie Clayton",
+      "headline": "Israel’s new leader escalates tensions abroad amid turmoil at home",
+      "article_headline": "Israel’s new leader escalates tensions abroad amid turmoil at home"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "2026-12-27 12:12:23",
+      "publication": "The Washington Post",
+      "author": "Maggie Penman",
+      "headline": "The good news we learned this year about getting older",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AjxEEdmpARc2gazjP5hNYYw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AAaOwlHPCQw-I-_t3wj1v5A",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "2026-12-27 06:36:11",
+      "publication": "The Guardian",
+      "author": "Annalisa Barbieri",
+      "headline": "My libido is high, but my wife sees sex as something to cross off her to-do list",
+      "article_headline": "My libido is high, but my wife sees sex as something to cross off her to-do list"
+    },
+    {
+      "link": "https://apple.news/A5PJO-bRfRPySehphdzaG3w",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "2026-12-27 12:18:54",
+      "publication": "Bleacher Report",
+      "author": "Joseph Zucker",
+      "headline": "Paul Skenes, Livvy Dunne Get Engaged and Post Photos from Proposal During Christmas Week",
+      "article_headline": "Paul Skenes, Livvy Dunne Get Engaged and Post Photos from Proposal During Christmas Week"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "",
+      "publication": "Entertainment Weekly",
+      "author": "",
+      "headline": "Clint Eastwood’s cause of death revealed, Rance Collins",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AlMD292vKQJytOPVQCtiIOg",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "2026-12-26 20:38:23",
+      "publication": "Inc.",
+      "author": "KEVIN HAYNES",
+      "headline": "Hackers Planted Credit Card-Stealing Software Where Shoppers Least Expect It",
+      "article_headline": "Hackers Planted Credit Card-Stealing Software Where Shoppers Least Expect It"
+    },
+    {
+      "link": "https://apple.news/AYpqrjLhlSviqRqtRjf3hhg",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "2026-12-27 06:39:02",
+      "publication": "HuffPost",
+      "author": "Brittany Wong",
+      "headline": "Apparently American Tourists All Stand In A Particular Way — And They Even Have A Name For It",
+      "article_headline": "Apparently American Tourists All Stand In A Particular Way — And They Even Have A Name For It"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "2026-12-26 12:39:42",
+      "publication": "",
+      "author": "Howard Blume",
+      "headline": "Landslide shuts down Pacific Coast Highway near Malibu",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A8EjLyIMbR_ecbM4xZCzCDw",
+      "rank": 4,
+      "section": "trending",
+      "run_time": "2026-12-27 12:34:05",
+      "pub_time": "2026-12-26 23:39:42",
+      "publication": "BuzzFeed",
+      "author": "Michele Bird",
+      "headline": "Restaurant Chefs Are Sharing The Common Menu Items That Are Actually \"Total Rip-Offs\"",
+      "article_headline": "Restaurant Chefs Are Sharing The Common Menu Items That Are Actually \"Total Rip-Offs\""
+    }
+  ]
+}
