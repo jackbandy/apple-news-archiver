@@ -1,0 +1,120 @@
+{
+  "run_time": "2026-12-27 13:44:41",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/AlS240A2wSyCGOKNblanZeA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-27 13:44:41",
+      "pub_time": "2026-12-27 12:44:43",
+      "publication": "ABC News",
+      "author": "Nadine El-Bawab, Marissa Lautenbacher, and Michelle Simmons",
+      "headline": "Powerful storms set to slam East and West coasts, making travel challenging",
+      "article_headline": "Powerful storms set to slam East and West coasts, making travel challenging"
+    },
+    {
+      "link": "https://apple.news/AGPFzcm97Q6CoX5Ceg5irRQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-27 13:44:41",
+      "pub_time": "2026-12-27 12:45:16",
+      "publication": "NBC News",
+      "author": "Freddie Clayton",
+      "headline": "Israel’s new leader escalates tensions abroad amid turmoil at home",
+      "article_headline": "Israel’s new leader escalates tensions abroad amid turmoil at home"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-27 13:44:41",
+      "pub_time": "2026-12-27 12:45:56",
+      "publication": "The Washington Post",
+      "author": "Maggie Penman",
+      "headline": "The good news we learned this year about getting older",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AjxEEdmpARc2gazjP5hNYYw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-27 13:44:41",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-27 13:44:41",
+      "pub_time": "",
+      "publication": "The Hollywood Reporter",
+      "author": "",
+      "headline": "The Actress Who Scored 100 With Women, Seija Rankin",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-27 13:44:41",
+      "pub_time": "",
+      "publication": "The Atlantic",
+      "author": "",
+      "headline": "A Country Full of Expensive, Underwhelming Cars, Saahil Desai",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Aq4d5l88qRkmKePkIMVHN2Q",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-27 13:44:41",
+      "pub_time": "2026-12-23 13:46:41",
+      "publication": "Los Angeles Times",
+      "author": "Hannah Fry",
+      "headline": "This California beach town is being swallowed by the ocean. Residents doubt it can be saved",
+      "article_headline": "This California beach town is being swallowed by the ocean. Residents doubt it can be saved"
+    },
+    {
+      "link": "https://apple.news/AlMD292vKQJytOPVQCtiIOg",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-27 13:44:41",
+      "pub_time": "2026-12-26 19:47:48",
+      "publication": "Inc.",
+      "author": "KEVIN HAYNES",
+      "headline": "Hackers Planted Credit Card-Stealing Software Where Shoppers Least Expect It",
+      "article_headline": "Hackers Planted Credit Card-Stealing Software Where Shoppers Least Expect It"
+    },
+    {
+      "link": "https://apple.news/A8EjLyIMbR_ecbM4xZCzCDw",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-27 13:44:41",
+      "pub_time": "2026-12-26 22:48:21",
+      "publication": "BuzzFeed",
+      "author": "Michele Bird",
+      "headline": "Restaurant Chefs Are Sharing The Common Menu Items That Are Actually \"Total Rip-Offs\"",
+      "article_headline": "Restaurant Chefs Are Sharing The Common Menu Items That Are Actually \"Total Rip-Offs\""
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2026-12-27 13:44:41",
+      "pub_time": "2026-12-26 13:48:54",
+      "publication": "",
+      "author": "Dobrina Zhekova",
+      "headline": "This Is the Cheapest Place in the World for Retirees to Live—and It Has Gorgeous Beaches and Affordable Healthcare",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
