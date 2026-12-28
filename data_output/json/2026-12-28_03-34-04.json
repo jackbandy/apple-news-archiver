@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-28 03:34:04",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AkF9q0Ln9SjygSnArvZIXWQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-28 03:34:04",
+      "pub_time": "",
+      "publication": "DEVELOPING",
+      "author": "",
+      "headline": "The Wall Street Journal, Trump says U.S. has launched strike against Cuba, LIVE",
+      "article_headline": "U.S. Launches Attack on Cuba Targeting Drone, Missile Programs"
+    },
+    {
+      "link": "https://apple.news/A-QBU3OP7RlCuv-L_BAQslw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-28 03:34:04",
+      "pub_time": "2026-12-28 03:10:44",
+      "publication": "NBC News",
+      "author": "Christine Rapp",
+      "headline": "Powerful nor’easter threatens millions with flooding, snow and strong winds",
+      "article_headline": "Powerful nor’easter threatens millions with flooding, snow and strong winds"
+    },
+    {
+      "link": "https://apple.news/AULu-doRDRYypnEvdKCk-BA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-28 03:34:04",
+      "pub_time": "2026-12-28 03:11:17",
+      "publication": "BBC News",
+      "author": "",
+      "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "article_headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
+    },
+    {
+      "link": "https://apple.news/AsG5mgfqzSOSh_D36Yx0SLQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-28 03:34:04",
+      "pub_time": "2026-12-28 03:10:05",
+      "publication": "Reuters",
+      "author": "Douglas Gillison",
+      "headline": "Appeals court temporarily blocks border wall opposed by Native Americans",
+      "article_headline": "Appeals court temporarily blocks border wall opposed by Native Americans"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-28 03:34:04",
+      "pub_time": "2026-12-28 03:10:41",
+      "publication": "The Wall Street Journal",
+      "author": "Jim Carlton",
+      "headline": "The bitter breakup that uprooted Idaho’s annual potato drop",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-28 03:34:04",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-28 03:34:04",
+      "pub_time": "",
+      "publication": "MarketWatch",
+      "author": "",
+      "headline": "Are you wealthy for your age? The net worth that puts you in the top 10%. , Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AXnSyLoBST6eImUy7hP9k8A",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-28 03:34:04",
+      "pub_time": "",
+      "publication": "Good Housekeeping",
+      "author": "",
+      "headline": "The Surprising Thing You Should Always Pair With Your Morning Coffee, Stephanie Anderson Witmer",
+      "article_headline": "The Surprising Thing You Should Always Pair With Your Morning Coffee"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-28 03:34:04",
+      "pub_time": "",
+      "publication": "Business Insider",
+      "author": "",
+      "headline": "I'm a sommelier who shops at Costco. Here are 5 of my favorite wines to buy when I'm having company over., Lucia Palm",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
