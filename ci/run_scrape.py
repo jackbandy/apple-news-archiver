@@ -112,17 +112,19 @@ def leave_article(driver, why):
 
 
 ENGAGEMENT_SHEETS = ('AMSUIEngagementView', 'AMSUIEngagementWrapperView')
-CLOSE_BUTTON = "type == 'XCUIElementTypeButton' AND (name == 'Close' OR label == 'Close')"
+# The sheet's dismiss button is usually Close; its "Cannot Connect" variant shows Cancel.
+CLOSE_BUTTON = ("type == 'XCUIElementTypeButton' AND "
+                "(name == 'Close' OR label == 'Close' OR name == 'Cancel' OR label == 'Cancel')")
 
 
 def close_engagement_sheet(driver, why):
-    '''Tap Close on Apple's promotional sheet if it is covering the feed.'''
+    '''Tap Close (or Cancel) on Apple's promotional sheet if it is covering the feed.'''
     try:
         if not any(driver.find_elements(AppiumBy.ACCESSIBILITY_ID, name)
                    for name in ENGAGEMENT_SHEETS):
             return False
         for el in _shown(driver, AppiumBy.IOS_PREDICATE, CLOSE_BUTTON):
-            print('CI: {}: promotional sheet is covering the feed; tapping Close'.format(why))
+            print('CI: {}: promotional sheet is covering the feed; tapping Close/Cancel'.format(why))
             el.click()
             time.sleep(2)
             return True
