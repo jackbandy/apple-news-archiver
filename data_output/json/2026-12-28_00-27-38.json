@@ -1,0 +1,42 @@
+{
+  "run_time": "2026-12-28 00:27:38",
+  "story_count": 3,
+  "stories": [
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-28 00:27:38",
+      "pub_time": "2026-12-27 23:45:20",
+      "publication": "The Wall Street Journal",
+      "author": "Jim Carlton",
+      "headline": "The bitter breakup that uprooted Idaho’s annual potato drop",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-28 00:27:38",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-28 00:27:38",
+      "pub_time": "",
+      "publication": "MarketWatch",
+      "author": "",
+      "headline": "Are you wealthy for your age? The net worth that puts you in the top 10%. , Venessa Wong",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
