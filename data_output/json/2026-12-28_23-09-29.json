@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-28 23:09:29",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AwILP9WfiTmWEciU37Oan8A",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "",
+      "publication": "The Associated Press",
+      "author": "",
+      "headline": "Experts question U.S. claims about Cuban drones",
+      "article_headline": "Experts question U.S. claims about Cuban drones"
+    },
+    {
+      "link": "https://apple.news/ADjLmJfNjQgSQt6XmgjuMHw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "2026-12-28 22:10:31",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "Winter storm sweeps across nation as millions face holiday travel disruptions",
+      "article_headline": "Winter storm sweeps across nation as millions face holiday travel disruptions"
+    },
+    {
+      "link": "https://apple.news/AUGWaXTirQUuLQv84APza1Q",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "2026-12-28 22:11:15",
+      "publication": "POLITICO",
+      "author": "Casey He",
+      "headline": "There are new sheriffs in town. They are saying no to ICE.",
+      "article_headline": "There are new sheriffs in town. They are saying no to ICE."
+    },
+    {
+      "link": "https://apple.news/A2UPghhndQIS4ILunxTlLag",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "",
+      "publication": "Fast Company",
+      "author": "",
+      "headline": "These Americans are getting bigger Social Security payments this week",
+      "article_headline": "These Americans are getting bigger Social Security payments this week"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "2026-12-28 22:12:52",
+      "publication": "San Francisco Chronicle",
+      "author": "",
+      "headline": "California found a novel way to boost affordable homeownership. Almost no one has used it.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AQgqr2qOUTMGxw4ce1t7AFg",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "2026-12-28 19:12:52",
+      "publication": "HuffPost",
+      "author": "David Moye",
+      "headline": "The Pope Just Got A Pup — And, God, It’s Adorable",
+      "article_headline": "The Pope Just Got A Pup — And, God, It’s Adorable"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "2026-12-27 23:13:52",
+      "publication": "Youngest of Clint Eastwood's children breaks silence on father's death",
+      "author": "",
+      "headline": "1 day ago, Rance Collins",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AdJD8yEIXQ3qrKQR40G--Dw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "2026-12-28 05:13:52",
+      "publication": "Our Grandmas Swore By These 6 Household Habits—and They Still Work Wonders Today",
+      "author": "",
+      "headline": "18 hours ago, Lauren Barnhill",
+      "article_headline": "Our Grandmas Swore By These 6 Household Habits—and They Still Work Wonders Today"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-28 23:09:29",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
