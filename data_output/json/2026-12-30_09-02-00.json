@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-30 09:02:00",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/A7KomnHXEQEu6UndEKhFUGA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-30 09:02:00",
+      "pub_time": "2026-12-30 08:47:50",
+      "publication": "Year in Review 2026",
+      "author": "",
+      "headline": "Year in Review, The most unforgettable photos of 2026",
+      "article_headline": "The most unforgettable photos of the year"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 09:02:00",
+      "pub_time": "2026-12-30 08:48:54",
+      "publication": "Scientific American",
+      "author": "Allison Parshall",
+      "headline": "10 incredible advancements in understanding the brain",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-30 09:02:00",
+      "pub_time": "2026-12-29 15:03:54",
+      "publication": "People",
+      "author": "Virginia Chamlee",
+      "headline": "In 1975, Mary Tyler Moore Ditched Her Signature Demure Attire for a Jaw-Dropping Risqué Dress. The Footage Is Going Viral on Her 90th Birthday",
+      "article_headline": "In 1975, Mary Tyler Moore Ditched Her Signature Demure Attire for a Jaw-Dropping Risqué Dress. The Footage Is Going Viral on Her 90th Birthday"
+    },
+    {
+      "link": "https://apple.news/A80i1SAurTPCwl2oZWFdKuw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-30 09:02:00",
+      "pub_time": "2026-12-30 01:05:37",
+      "publication": "People Who Grew Up Poor Are Sharing The Little \"Poverty Habits\" They Still Can't Shake As Adults",
+      "author": "",
+      "headline": "8 hours ago, Nicole Beckett",
+      "article_headline": "People Who Grew Up Poor Are Sharing The Little \"Poverty Habits\" They Still Can't Shake As Adults"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 09:02:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 09:02:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "An electric comb might offer a new treatment for hair loss",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 09:02:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/KukJS-AZaMnS1btkDyTZjfA?article_id=A6ea1Lp9RQ9CzSczSF-iV5A",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-30 09:02:00",
+      "pub_time": "",
+      "publication": "America's Test Kitchen",
+      "author": "",
+      "headline": "RECIPE, 1 hour,  3.9 (92), High-Protein Peanut Butter Banana Muffins",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/KukJS-AZaMnS1btkDyTZjfA?article_id=A6ea1Lp9RQ9CzSczSF-iV5A",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-30 09:02:00",
+      "pub_time": "",
+      "publication": "Delish",
+      "author": "",
+      "headline": "RECIPE, 1 hour, 25 minutes,  4.0 (182), Sheet Pan Citrus-Glazed Chicken",
+      "article_headline": ""
+    }
+  ]
+}
