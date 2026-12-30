@@ -1,0 +1,134 @@
+{
+  "run_time": "2026-12-30 07:24:24",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AnthQ_9EwTgi9I1mkGKmEeA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Google says hacker stole code of two AI models in data breach",
+      "article_headline": "Google says hacker stole code of two AI models in data breach"
+    },
+    {
+      "link": "https://apple.news/A7KomnHXEQEu6UndEKhFUGA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "2026-12-30 06:59:16",
+      "publication": "Year in Review 2026",
+      "author": "",
+      "headline": "Year in Review, The most unforgettable photos of 2026",
+      "article_headline": "The most unforgettable photos of the year"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "2026-12-30 06:59:51",
+      "publication": "Scientific American",
+      "author": "Allison Parshall",
+      "headline": "10 incredible advancements in understanding the brain",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AqCAB68y0Rkm9cOe3NVRiMg",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "2026-12-29 11:26:51",
+      "publication": "Southern Living",
+      "author": "Abby Price",
+      "headline": "What Does It Mean When You See A Metal Star On The Outside Of A House?",
+      "article_headline": "What Does It Mean When You See A Metal Star On The Outside Of A House?"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "2026-12-29 14:27:43",
+      "publication": "",
+      "author": "Marina Watts",
+      "headline": "'Seinfeld' and 'Days of Our Lives' actor dies at 79, sister reveals cause of death",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AYUNRExaRRK2GMMyljvj_RA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "2026-12-29 14:27:43",
+      "publication": "Goldman Sachs CEO delivers a blunt warning behind closed doors",
+      "author": "",
+      "headline": "17 hours ago, Faizan Farooque and Aparajita Chatterjee",
+      "article_headline": "Goldman Sachs CEO delivers a blunt warning behind closed doors"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "An electric comb might offer a new treatment for hair loss",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "28 people took a single dose of psychedelics for a study. A month later, their personalities had changed dramatically. ",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "",
+      "publication": "Apple News Plus",
+      "author": "",
+      "headline": "The Wall Street Journal, Big Food is betting that this tea will be the next matcha, Adam Chandler",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 07:24:24",
+      "pub_time": "",
+      "publication": "EatingWell",
+      "author": "",
+      "headline": "Clint Eastwood’s Son Reveals the 2-Ingredient Breakfast His Dad Ate Every Morning, Natalie Onkst",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
