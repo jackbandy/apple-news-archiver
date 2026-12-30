@@ -1,0 +1,121 @@
+{
+  "run_time": "2026-12-30 16:57:59",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/Aqq1ncBTLRuKs6-5jfLvCAQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-30 16:57:59",
+      "pub_time": "2026-12-30 15:58:04",
+      "publication": "ABC News",
+      "author": "Steven Portnoy",
+      "headline": "White House sends war-powers notification on Cuba to Congress",
+      "article_headline": "White House sends war-powers notification on Cuba to Congress"
+    },
+    {
+      "link": "https://apple.news/ARjV-A8DiQgOzejECKN9VIg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-30 16:57:59",
+      "pub_time": "",
+      "publication": "The Wall Street Journal",
+      "author": "",
+      "headline": "Fed officials worried this month that inflation progress has stalled",
+      "article_headline": "Fed officials worried this month that inflation progress has stalled"
+    },
+    {
+      "link": "https://apple.news/ApNLMq2keThiPQhB_cKYnDA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-30 16:57:59",
+      "pub_time": "",
+      "publication": "Fox News",
+      "author": "",
+      "headline": "Schumer passes over El-Sayed for Senate Foreign Relations Committee, gives Fetterman coveted seat",
+      "article_headline": "Schumer passes over El-Sayed for Senate Foreign Relations Committee, gives Fetterman coveted seat"
+    },
+    {
+      "link": "https://apple.news/AaGM92xltTYWqRSQnvvEmpA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-30 16:57:59",
+      "pub_time": "2026-12-30 16:00:05",
+      "publication": "NBC News",
+      "author": "Kaitlin Sullivan",
+      "headline": "Your “mystery virus” probably isn’t a mystery after all",
+      "article_headline": "Your ‘mystery virus’ probably isn’t a mystery after all"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 16:57:59",
+      "pub_time": "2026-12-30 16:00:41",
+      "publication": "Scientific American",
+      "author": "Allison Parshall",
+      "headline": "10 incredible advancements in understanding the brain",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 16:57:59",
+      "pub_time": "",
+      "publication": "“My husband died at 30 from colon cancer. This one symptom was shockingly common”",
+      "author": "",
+      "headline": "Shay Martin",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AEAZ3uJgwSZq8-lCEzFFLUw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-30 16:57:59",
+      "pub_time": "2026-12-30 11:01:05",
+      "publication": "Cyclist calls cops on driver",
+      "author": "Kurt Knutsson, CyberGuy Report",
+      "headline": "then dashcam changes everything",
+      "article_headline": "Cyclist calls cops on driver, then dashcam changes everything"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 16:57:59",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 16:57:59",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 16:57:59",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
