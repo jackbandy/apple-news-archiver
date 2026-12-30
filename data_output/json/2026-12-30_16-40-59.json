@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-30 16:40:59",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/Aqq1ncBTLRuKs6-5jfLvCAQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-30 16:40:59",
+      "pub_time": "2026-12-30 15:46:04",
+      "publication": "ABC News",
+      "author": "Steven Portnoy",
+      "headline": "White House sends war-powers notification on Cuba to Congress",
+      "article_headline": "White House sends war-powers notification on Cuba to Congress"
+    },
+    {
+      "link": "https://apple.news/ARjV-A8DiQgOzejECKN9VIg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-30 16:40:59",
+      "pub_time": "",
+      "publication": "The Wall Street Journal",
+      "author": "",
+      "headline": "Fed officials worried this month that inflation progress has stalled",
+      "article_headline": "Fed officials worried this month that inflation progress has stalled"
+    },
+    {
+      "link": "https://apple.news/ApNLMq2keThiPQhB_cKYnDA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-30 16:40:59",
+      "pub_time": "",
+      "publication": "Fox News",
+      "author": "",
+      "headline": "Schumer passes over El-Sayed for Senate Foreign Relations Committee, gives Fetterman coveted seat",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AaGM92xltTYWqRSQnvvEmpA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-30 16:40:59",
+      "pub_time": "2026-12-30 15:46:04",
+      "publication": "NBC News",
+      "author": "Kaitlin Sullivan",
+      "headline": "Your “mystery virus” probably isn’t a mystery after all",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 16:40:59",
+      "pub_time": "2026-12-30 15:46:39",
+      "publication": "Scientific American",
+      "author": "Allison Parshall",
+      "headline": "10 incredible advancements in understanding the brain",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Acyri58eiTq-xIJktzfJzJA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-30 16:40:59",
+      "pub_time": "2026-12-30 09:43:53",
+      "publication": "Doctors Are Revealing The Warning Signs They Beg Patients To Stop Ignoring",
+      "author": "Hannah Loewentheil",
+      "headline": "And Some Are Easy To Miss",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 16:40:59",
+      "pub_time": "",
+      "publication": "“My husband died at 30 from colon cancer. This one symptom was shockingly common”",
+      "author": "",
+      "headline": "Shay Martin",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 16:40:59",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 16:40:59",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
