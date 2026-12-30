@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-30 12:03:11",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AMsdnu4QtQVSieY0i8LYUWA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "2026-12-30 11:46:16",
+      "publication": "Los Angeles Times",
+      "author": "Rong-Gong Lin II",
+      "headline": "Catastrophic rain feared as L.A. New Year’s storm forecast worsens considerably",
+      "article_headline": "Catastrophic rain feared as L.A. New Year's storm forecast worsens considerably"
+    },
+    {
+      "link": "https://apple.news/Ab2QgXb47RPmmyKnVQNq_-g",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "China joins global condemnation of U.S. attack as Trump vows a “free Cuba”",
+      "article_headline": "China joins global condemnation of U.S. attack as Trump vows a “free Cuba”"
+    },
+    {
+      "link": "https://apple.news/ALx---p9JRcC-ZilZ0ZqEqA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "2026-12-30 11:45:40",
+      "publication": "The Associated Press",
+      "author": "Corey Williams",
+      "headline": "Trump signs bill designating the 1921 Tulsa Race Massacre site as a national monument",
+      "article_headline": "Trump signs bill designating the 1921 Tulsa Race Massacre site as a national monument"
+    },
+    {
+      "link": "https://apple.news/A7KomnHXEQEu6UndEKhFUGA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "2026-12-30 11:46:42",
+      "publication": "Year in Review 2026",
+      "author": "",
+      "headline": "Year in Review, The most unforgettable photos of 2026",
+      "article_headline": "The most unforgettable photos of the year"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "2026-12-30 11:47:33",
+      "publication": "Scientific American",
+      "author": "Allison Parshall",
+      "headline": "10 incredible advancements in understanding the brain",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A80i1SAurTPCwl2oZWFdKuw",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "2026-12-30 01:07:33",
+      "publication": "BuzzFeed",
+      "author": "Nicole Beckett",
+      "headline": "People Who Grew Up Poor Are Sharing The Little \"Poverty Habits\" They Still Can't Shake As Adults",
+      "article_headline": "People Who Grew Up Poor Are Sharing The Little \"Poverty Habits\" They Still Can't Shake As Adults"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "2026-12-30 11:08:45",
+      "publication": "My Year of Grieving My Son in Front of Millions",
+      "author": "",
+      "headline": "1 hour ago, Emilie Kiser",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AYUNRExaRRK2GMMyljvj_RA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "2026-12-29 14:08:45",
+      "publication": "Goldman Sachs CEO delivers a blunt warning behind closed doors",
+      "author": "",
+      "headline": "22 hours ago, Faizan Farooque and Aparajita Chatterjee",
+      "article_headline": "Goldman Sachs CEO delivers a blunt warning behind closed doors"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "An electric comb might offer a new treatment for hair loss",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 12:03:11",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
