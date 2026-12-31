@@ -1,0 +1,84 @@
+{
+  "run_time": "2026-12-31 14:02:25",
+  "story_count": 7,
+  "stories": [
+    {
+      "link": "https://apple.news/AujdLIcDESuuYWvJo2I1Yqw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-31 14:02:25",
+      "pub_time": "",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Trump’s Cuba strikes open new chapter with no clear endgame",
+      "article_headline": "Trump’s Cuba strikes open new chapter with no clear endgame"
+    },
+    {
+      "link": "https://apple.news/AwP94YIZpSIS3CoDUgxOAfg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-31 14:02:25",
+      "pub_time": "2026-12-31 13:03:14",
+      "publication": "The Washington Post",
+      "author": "Matthew Cappucci and Tim Craig",
+      "headline": "Catastrophic rainfall possible in parts of Southern California, forecasters warn",
+      "article_headline": "Catastrophic rainfall possible in parts of Southern California, forecasters warn"
+    },
+    {
+      "link": "https://apple.news/AiSZEGlxWQFiXo4B1d3pXVQ",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-31 14:02:25",
+      "pub_time": "2026-12-31 13:04:07",
+      "publication": "The Associated Press",
+      "author": "Josh Funk",
+      "headline": "Trump signs aviation-safety bill based on lessons from 2025 midair collision near D.C. that killed 67",
+      "article_headline": "Trump signs aviation-safety bill based on lessons from 2025 midair collision near D.C. that killed 67"
+    },
+    {
+      "link": "https://apple.news/AcniMWxw3SGSDe43oVqHj3g",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-31 14:02:25",
+      "pub_time": "2026-12-31 13:05:16",
+      "publication": "The Oklahoman",
+      "author": "",
+      "headline": "Tulsa’s Black Wall Street, site of 1921 race massacre, to become national monument",
+      "article_headline": "Tulsa’s Black Wall Street, site of 1921 race massacre, to become national monument"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 14:02:25",
+      "pub_time": "2026-12-31 13:06:17",
+      "publication": "The Wall Street Journal",
+      "author": "Anna Silman",
+      "headline": "Why the 1% of the One Percent keep coming back to St. Barts",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AOq6FtriIRpaV8zzs4iFBQg",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-31 14:02:25",
+      "pub_time": "2026-12-30 19:06:17",
+      "publication": "BuzzFeed",
+      "author": "Claudia Santos",
+      "headline": "Older Adults Are Sharing The Hard Truths About Aging Nobody Warned Them About, And I Was Not Ready For These",
+      "article_headline": "Older Adults Are Sharing The Hard Truths About Aging Nobody Warned Them About, And I Was Not Ready For These"
+    },
+    {
+      "link": "https://apple.news/AlJcYebekQcaoa-dZ3ULPtg",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-31 14:02:25",
+      "pub_time": "",
+      "publication": "FOOD & WINE",
+      "author": "",
+      "headline": "If Your Bananas Always Go Brown and Mushy Before You Can Eat Them, Try This Simple Storage Trick, Yumi Tallud",
+      "article_headline": "If Your Bananas Always Go Brown and Mushy Before You Can Eat Them, Try This Simple Storage Trick"
+    }
+  ]
+}
