@@ -1,0 +1,120 @@
+{
+  "run_time": "2026-12-30 18:48:20",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/Aqq1ncBTLRuKs6-5jfLvCAQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-30 18:48:20",
+      "pub_time": "2026-12-30 17:56:26",
+      "publication": "ABC News",
+      "author": "Steven Portnoy",
+      "headline": "White House sends war-powers notification on Cuba to Congress",
+      "article_headline": "White House sends war-powers notification on Cuba to Congress"
+    },
+    {
+      "link": "https://apple.news/AG90dF3O6TdO9G-ET3y7fBw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-30 18:48:20",
+      "pub_time": "2026-12-30 17:57:03",
+      "publication": "Axios",
+      "author": "Courtenay Brown",
+      "headline": "Fed worries businesses are getting comfortable raising prices",
+      "article_headline": "Fed worries businesses are getting comfortable raising prices"
+    },
+    {
+      "link": "https://apple.news/AgVI1f2tURmePXmy8D18KMA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-30 18:48:20",
+      "pub_time": "2026-12-30 17:56:44",
+      "publication": "KTLA Los Angeles",
+      "author": "Jocelyn Fiset",
+      "headline": "Rose Parade is postponed as powerful storm slams Southern California",
+      "article_headline": "Rose Parade is postponed as powerful storm slams Southern California"
+    },
+    {
+      "link": "https://apple.news/An5yJR3uISomB6HG9aDlP0A",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-30 18:48:20",
+      "pub_time": "2026-12-30 17:57:15",
+      "publication": "The Associated Press",
+      "author": "Claire Savage and Sophie Austin",
+      "headline": "Snap settles with dozens of states as social media faces growing pushback",
+      "article_headline": "Snap settles with dozens of states as social media faces growing pushback"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 18:48:20",
+      "pub_time": "",
+      "publication": "The New Yorker",
+      "author": "",
+      "headline": "She designed a pharmacy to help people who couldn’t afford medication. It was a disaster., Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-30 18:48:20",
+      "pub_time": "2026-12-30 05:50:51",
+      "publication": "",
+      "author": "Arsheen Kaur Sahni",
+      "headline": "30 Unbelievably Rare Historical Photos That Are So Surreal, I'm Having A Really, Really, Really, Really, Really, Really, Really Hard Time Believing They're Real",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AS2Wvh6_qTiiGyoUp2zTlOA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-30 18:48:20",
+      "pub_time": "2026-12-29 19:51:20",
+      "publication": "This Frozen Pizza Is So Good",
+      "author": "Alana Al-Hatlani",
+      "headline": "You’ll Want To Keep A Few Boxes On Hand",
+      "article_headline": "This Frozen Pizza Is So Good, You’ll Want To Keep A Few Boxes On Hand"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 18:48:20",
+      "pub_time": "2026-12-29 18:51:53",
+      "publication": "Clint Eastwood’s cause of death revealed",
+      "author": "",
+      "headline": "1 day ago, Rance Collins",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 18:48:20",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 18:48:20",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
