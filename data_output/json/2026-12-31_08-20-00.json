@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-31 08:20:00",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AZuRTfaWGRISfD521urlE1w",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-31 08:20:00",
+      "pub_time": "",
+      "publication": "The Wall Street Journal",
+      "author": "",
+      "headline": "Trump issues surprise vetoes in new challenge to Congress",
+      "article_headline": "Trump issues surprise vetoes in new challenge to Congress"
+    },
+    {
+      "link": "https://apple.news/AeUv8SY6ZSK6Wiaay3rNQAA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-31 08:20:00",
+      "pub_time": "",
+      "publication": "The Associated Press",
+      "author": "",
+      "headline": "U.S. automakers score a win as Trump signs 15-year ban on Chinese autos",
+      "article_headline": "U.S. automakers score a win as Trump signs 15-year ban on Chinese autos"
+    },
+    {
+      "link": "https://apple.news/AtJHG7_LATWWDLL6IClx65Q",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-31 08:20:00",
+      "pub_time": "2026-12-31 08:12:24",
+      "publication": "Source New Mexico",
+      "author": "Joshua Bowling",
+      "headline": "Report details how failures to investigate Epstein’s New Mexico ranch enabled him to commit crimes",
+      "article_headline": "Report details how failures to investigate Epstein’s New Mexico ranch enabled him to commit crimes"
+    },
+    {
+      "link": "https://apple.news/AfG35F7xpSDepeEvEn0iplw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-31 08:20:00",
+      "pub_time": "2026-12-31 08:12:55",
+      "publication": "Reuters",
+      "author": "Fayaz Bukhari",
+      "headline": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+      "article_headline": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 08:20:00",
+      "pub_time": "2026-12-31 08:13:28",
+      "publication": "The Wall Street Journal",
+      "author": "Anna Silman",
+      "headline": "Why the 1% of the One Percent keep coming back to St. Barts",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AOq6FtriIRpaV8zzs4iFBQg",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-31 08:20:00",
+      "pub_time": "2026-12-30 19:22:42",
+      "publication": "Older Adults Are Sharing The Hard Truths About Aging Nobody Warned Them About",
+      "author": "Claudia Santos",
+      "headline": "And I Was Not Ready For These",
+      "article_headline": "Older Adults Are Sharing The Hard Truths About Aging Nobody Warned Them About, And I Was Not Ready For These"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 08:20:00",
+      "pub_time": "2026-12-31 00:23:15",
+      "publication": "Katherine Schwarzenegger Shares Sweet Family Photos with Dad Arnold Schwarzenegger and Mom Maria Shriver from Christmas Celebration",
+      "author": "",
+      "headline": "8 hours ago, Angelique Brenes",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 08:20:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 08:20:00",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "An electric comb might offer a new treatment for hair loss",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
