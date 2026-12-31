@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-31 15:03:18",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AEDr80l9vSJWGZMCU8d8riQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "2026-12-31 14:45:23",
+      "publication": "Los Angeles Times",
+      "author": "Hannah Fry, Grace Toohey, and Rong-Gong Lin II",
+      "headline": "El Niño–fueled storm triggers evacuation orders in Southern California",
+      "article_headline": "Homes evacuated near SoCal burn scar amid dangerous rainstorm. 'We've been inundated here'"
+    },
+    {
+      "link": "https://apple.news/A8DWcA_BuRVe_7wVNl7IDJA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "",
+      "publication": "The Washington Sun",
+      "author": "",
+      "headline": "Trump signs landmark aviation-safety bill",
+      "article_headline": "Trump signs landmark aviation-safety bill"
+    },
+    {
+      "link": "https://apple.news/A1aRa7b2OQqiG8D4gs716bQ",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "",
+      "publication": "BBC News",
+      "author": "",
+      "headline": "Why has the U.S. banned Chinese cars?",
+      "article_headline": "Why has the U.S. banned Chinese cars?"
+    },
+    {
+      "link": "https://apple.news/ATXp2kXtHQDeywH0ZbudDsw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "2026-12-31 14:46:10",
+      "publication": "The Associated Press",
+      "author": "Erika Kinetz",
+      "headline": "A scam center was about to sell him for $15,000. He asked ChatGPT for help.",
+      "article_headline": "A scam center was about to sell him for $15,000. He asked ChatGPT for help."
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "2026-12-31 14:47:02",
+      "publication": "The Wall Street Journal",
+      "author": "Anna Silman",
+      "headline": "Why the 1% of the One Percent keep coming back to St. Barts",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AOq6FtriIRpaV8zzs4iFBQg",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "2026-12-30 19:07:02",
+      "publication": "BuzzFeed",
+      "author": "Claudia Santos",
+      "headline": "Older Adults Are Sharing The Hard Truths About Aging Nobody Warned Them About, And I Was Not Ready For These",
+      "article_headline": "Older Adults Are Sharing The Hard Truths About Aging Nobody Warned Them About, And I Was Not Ready For These"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "She vaped for a decade, then came a life-changing discovery",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A_o3KqvltTFCev7CeR9Glfw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "2026-12-31 06:08:24",
+      "publication": "If I could buy one affordable car to keep for 10 years",
+      "author": "",
+      "headline": "it'd be this",
+      "article_headline": "If I could buy one affordable car to keep for 10 years, it'd be this"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Can dementia patients regain clarity? What scientists know about “terminal lucidity.”",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 15:03:18",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
