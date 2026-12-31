@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-31 15:29:22",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AEDr80l9vSJWGZMCU8d8riQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "2026-12-31 14:45:25",
+      "publication": "Los Angeles Times",
+      "author": "Hannah Fry, Grace Toohey, and Rong-Gong Lin II",
+      "headline": "El Niño–fueled storm triggers evacuation orders in Southern California",
+      "article_headline": "Homes evacuated near SoCal burn scar amid dangerous rainstorm. 'We've been inundated here'"
+    },
+    {
+      "link": "https://apple.news/A8DWcA_BuRVe_7wVNl7IDJA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "",
+      "publication": "The Washington Sun",
+      "author": "",
+      "headline": "Trump signs landmark aviation-safety bill",
+      "article_headline": "Trump signs landmark aviation-safety bill"
+    },
+    {
+      "link": "https://apple.news/A1aRa7b2OQqiG8D4gs716bQ",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "",
+      "publication": "BBC News",
+      "author": "",
+      "headline": "Why has the U.S. banned Chinese cars?",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/ATXp2kXtHQDeywH0ZbudDsw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "2026-12-31 14:45:21",
+      "publication": "The Associated Press",
+      "author": "Erika Kinetz",
+      "headline": "A scam center was about to sell him for $15,000. He asked ChatGPT for help.",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "2026-12-31 14:45:55",
+      "publication": "The Wall Street Journal",
+      "author": "Anna Silman",
+      "headline": "Why the 1% of the One Percent keep coming back to St. Barts",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ABdGJtyg2Sx-RBzOBbBQtdg",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "2026-12-31 13:31:55",
+      "publication": "BuzzFeed",
+      "author": "Gabrielle LaFrank",
+      "headline": "\"We Were Yelled At By Our Boss For Laughing\": 40 Creative Insults People Heard That Were So Masterfully Executed, They Couldn’t Even Be Mad At ‘Em",
+      "article_headline": "\"We Were Yelled At By Our Boss For Laughing\": 40 Creative Insults People Heard That Were So Masterfully Executed, They Couldn’t Even Be Mad At ‘Em"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "She vaped for a decade, then came a life-changing discovery",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A_o3KqvltTFCev7CeR9Glfw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "2026-12-31 06:32:41",
+      "publication": "If I could buy one affordable car to keep for 10 years",
+      "author": "",
+      "headline": "it'd be this",
+      "article_headline": "If I could buy one affordable car to keep for 10 years, it'd be this"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 15:29:22",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
