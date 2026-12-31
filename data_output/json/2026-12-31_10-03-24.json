@@ -1,0 +1,108 @@
+{
+  "run_time": "2026-12-31 10:03:24",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AeUv8SY6ZSK6Wiaay3rNQAA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-31 10:03:24",
+      "pub_time": "",
+      "publication": "The Associated Press",
+      "author": "",
+      "headline": "U.S. automakers score a win as Trump signs 15-year ban on Chinese autos",
+      "article_headline": "U.S. automakers score a win as Trump signs 15-year ban on Chinese autos"
+    },
+    {
+      "link": "https://apple.news/AowWI4r7qQ9yPNd55cQ-zNg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-31 10:03:24",
+      "pub_time": "2026-12-31 09:21:32",
+      "publication": "NBC News",
+      "author": "Phil Helsel, Rebecca Cohen, and Kathryn Prociv",
+      "headline": "Rains hit California as a major atmospheric-river storm is set to soak New Year’s Eve",
+      "article_headline": "Rains hit California as a major atmospheric-river storm is set to soak New Year’s Eve"
+    },
+    {
+      "link": "https://apple.news/AowWI4r7qQ9yPNd55cQ-zNg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-31 10:03:24",
+      "pub_time": "2026-12-31 09:22:22",
+      "publication": "CBS News",
+      "author": "Tucker Reals and Imtiaz Tyab",
+      "headline": "Ukraine and Russia swap prisoners as shaky holiday ceasefire takes hold",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AaiMmVKegSNCJv7nYLBjlWQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-31 10:03:24",
+      "pub_time": "2026-12-31 09:19:20",
+      "publication": "Reuters",
+      "author": "Tim Reid",
+      "headline": "Trump’s Washington makeover faces New Year’s Eve showdown",
+      "article_headline": "Trump’s Washington makeover faces New Year’s Eve showdown"
+    },
+    {
+      "link": "https://apple.news/AaiMmVKegSNCJv7nYLBjlWQ",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-31 10:03:24",
+      "pub_time": "2026-12-31 09:20:02",
+      "publication": "The Washington Post",
+      "author": "Rachel Lerman",
+      "headline": "More than a dozen states will increase the minimum wage in 2027",
+      "article_headline": "More than a dozen states will increase the minimum wage in 2027"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 10:03:24",
+      "pub_time": "2026-12-31 09:20:38",
+      "publication": "The Wall Street Journal",
+      "author": "Anna Silman",
+      "headline": "Why the 1% of the One Percent keep coming back to St. Barts",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AW-CCVC92S2GLdslfzMEJxg",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2026-12-31 10:03:24",
+      "pub_time": "2026-12-30 14:07:57",
+      "publication": "The US Postal Service Is Making Changes in 2027—Here's What to Expect",
+      "author": "",
+      "headline": "20 hours ago, Anne Erickson",
+      "article_headline": "The US Postal Service Is Making Changes in 2027—Here's What to Expect"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 10:03:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 10:03:24",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "An electric comb might offer a new treatment for hair loss",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
