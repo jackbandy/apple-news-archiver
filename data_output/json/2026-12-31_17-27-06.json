@@ -1,0 +1,110 @@
+{
+  "run_time": "2026-12-31 17:27:06",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AEDr80l9vSJWGZMCU8d8riQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-31 17:27:06",
+      "pub_time": "2026-12-31 16:50:10",
+      "publication": "Los Angeles Times",
+      "author": "Hannah Fry, Grace Toohey, and Rong-Gong Lin II",
+      "headline": "El Niño–fueled storm triggers evacuation orders in Southern California",
+      "article_headline": "El Niño-fueled superstorm tears up SoCal with mudslides, possible tornado"
+    },
+    {
+      "link": "https://apple.news/AH9GSvA4qR_ereXpGzLLFoQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-31 17:27:06",
+      "pub_time": "",
+      "publication": "NBC News",
+      "author": "",
+      "headline": "Trump to impose 35% tariff on Canadian cars and auto parts",
+      "article_headline": "Trump to slap 35% tariff on Canadian cars and auto parts"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 17:27:06",
+      "pub_time": "2026-12-31 16:49:27",
+      "publication": "Smithsonian Magazine",
+      "author": "Gabby Shell",
+      "headline": "In 1968, Apollo 8 photographed a nuclear explosion on Earth. No one knew for decades.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ATXp2kXtHQDeywH0ZbudDsw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-31 17:27:06",
+      "pub_time": "2026-12-31 16:49:27",
+      "publication": "The Associated Press",
+      "author": "Erika Kinetz",
+      "headline": "A scam center was about to sell him for $15,000. He asked ChatGPT for help.",
+      "article_headline": "A scam center was about to sell him for $15,000. He asked ChatGPT for help."
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 17:27:06",
+      "pub_time": "2026-12-31 16:50:05",
+      "publication": "The Wall Street Journal",
+      "author": "Anna Silman",
+      "headline": "Why the 1% of the One Percent keep coming back to St. Barts",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AlBmd9QYYSwaiZp_HIqa_XA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-31 17:27:06",
+      "pub_time": "2026-12-31 13:29:17",
+      "publication": "6 companies warn they might not survive 2027",
+      "author": "",
+      "headline": "4 hours ago, Daniel Kline and Celine Provini",
+      "article_headline": "6 companies warn they might not survive 2027"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 17:27:06",
+      "pub_time": "2026-12-31 09:29:54",
+      "publication": "Marvel pays tribute to original Avenger 5 years after Disney lawsuit",
+      "author": "",
+      "headline": "8 hours ago, Tabor Brewster",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 17:27:06",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 17:27:06",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Can dementia patients regain clarity? What scientists know about “terminal lucidity.”",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
