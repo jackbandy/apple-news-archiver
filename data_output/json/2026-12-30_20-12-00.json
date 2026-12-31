@@ -1,0 +1,97 @@
+{
+  "run_time": "2026-12-30 20:12:00",
+  "story_count": 8,
+  "stories": [
+    {
+      "link": "https://apple.news/Aqq1ncBTLRuKs6-5jfLvCAQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-30 20:12:00",
+      "pub_time": "2026-12-30 20:10:06",
+      "publication": "ABC News",
+      "author": "Steven Portnoy",
+      "headline": "White House sends war-powers notification on Cuba to Congress",
+      "article_headline": "White House sends war-powers notification on Cuba to Congress"
+    },
+    {
+      "link": "https://apple.news/Akb0KNFsoS_KUX86Jfpz0IQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-30 20:12:00",
+      "pub_time": "2026-12-30 20:10:51",
+      "publication": "Reuters",
+      "author": "Andrew Hay",
+      "headline": "New Mexico Epstein report exposes missed chances to investigate abuse",
+      "article_headline": "New Mexico Epstein report exposes missed chances to investigate abuse"
+    },
+    {
+      "link": "https://apple.news/AgVI1f2tURmePXmy8D18KMA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-30 20:12:00",
+      "pub_time": "2026-12-30 20:09:48",
+      "publication": "KTLA Los Angeles",
+      "author": "Jocelyn Fiset",
+      "headline": "Rose Parade is postponed for first time in its history as powerful storm slams Southern California",
+      "article_headline": "Rose Parade will not take place New Year's Day as powerful storm slams Southern California"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 20:12:00",
+      "pub_time": "",
+      "publication": "The New Yorker",
+      "author": "",
+      "headline": "She designed a pharmacy to help people who couldn’t afford medication. It was a disaster., Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A1Knvd8AoRUi_yr_xx3Q9Ag",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-30 20:12:00",
+      "pub_time": "2026-12-30 05:14:21",
+      "publication": "BuzzFeed",
+      "author": "Arsheen Kaur Sahni",
+      "headline": "30 Unbelievably Rare Historical Photos That Are So Surreal, I'm Having A Really, Really, Really, Really, Really, Really, Really Hard Time Believing They're Real",
+      "article_headline": "30 Unbelievably Rare Historical Photos That Are So Surreal, I'm Having A Really, Really, Really, Really, Really, Really, Really Hard Time Believing They're Real"
+    },
+    {
+      "link": "https://apple.news/A8xMaV0IrQPmM9hbbv4XHWQ",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2026-12-30 20:12:00",
+      "pub_time": "2026-12-30 09:14:59",
+      "publication": "Reuters",
+      "author": "Simon Gardner, James Pearson, and Blake Morrison",
+      "headline": "Banksy, anonymous no more, carries on with his cheeky street art",
+      "article_headline": "Banksy, anonymous no more, carries on with his cheeky street art"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 20:12:00",
+      "pub_time": "",
+      "publication": "Apple News Plus",
+      "author": "",
+      "headline": "The Wall Street Journal, Big Food is betting that this tea will be the next matcha, Adam Chandler",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 20:12:00",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "EatingWell, RECIPE, 1 hour, 10 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
