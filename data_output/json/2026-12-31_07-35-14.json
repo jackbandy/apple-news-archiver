@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-31 07:35:14",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AZuRTfaWGRISfD521urlE1w",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "",
+      "publication": "The Wall Street Journal",
+      "author": "",
+      "headline": "Trump issues surprise vetoes in new challenge to Congress",
+      "article_headline": "Trump issues surprise vetoes in new challenge to Congress"
+    },
+    {
+      "link": "https://apple.news/AZpuhKJVISjyGgIABtBiUmA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "2026-12-31 06:35:57",
+      "publication": "The Washington Post",
+      "author": "John Hudson, Teo Armus, Noah Robertson, and Joshua Keating",
+      "headline": "Marco Rubio dreamed of setting foot in a free Cuba. Now he’s under fire to deliver it.",
+      "article_headline": "Marco Rubio dreamed of setting foot in a free Cuba. Now he’s under fire to deliver it."
+    },
+    {
+      "link": "https://apple.news/AYA1Ou1kTQxS01DOX0b1fYg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "2026-12-31 06:36:31",
+      "publication": "The Associated Press",
+      "author": "Susan Montoya Bryan",
+      "headline": "“People chose to look the other way”: Report details failures to investigate Epstein’s ranch",
+      "article_headline": "“People chose to look the other way”: Report details failures to investigate Epstein’s ranch"
+    },
+    {
+      "link": "https://apple.news/AfG35F7xpSDepeEvEn0iplw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "2026-12-31 06:37:19",
+      "publication": "Reuters",
+      "author": "Fayaz Bukhari",
+      "headline": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+      "article_headline": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades"
+    },
+    {
+      "link": "https://apple.news/A0JtXILTrSZGXU2pFjcchDQ",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "2026-12-31 06:37:56",
+      "publication": "NBC News",
+      "author": "Gary Grumbach and Megan Brand",
+      "headline": "4 of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
+      "article_headline": "4 of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "2026-12-31 06:38:33",
+      "publication": "The Wall Street Journal",
+      "author": "Anna Silman",
+      "headline": "Why the 1% of the 1% keeps coming back to St. Barts",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/APcWmtI_LTWOLgdZFmIioLA",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "2026-12-30 12:38:33",
+      "publication": "TODAY",
+      "author": "Rachel Paula Abrahamson",
+      "headline": "A Little Girl Was Spotted Walking Alone in 21-Degrees on Christmas. Then Police Learned Why",
+      "article_headline": "A Little Girl Was Spotted Walking Alone in 21-Degrees on Christmas. Then Police Learned Why"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "2026-12-30 08:39:34",
+      "publication": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+      "author": "",
+      "headline": "23 hours ago, Jim VandeHei",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 07:35:14",
+      "pub_time": "",
+      "publication": "Consumer Reports",
+      "author": "",
+      "headline": "Popular cars to avoid — and what to buy instead",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
