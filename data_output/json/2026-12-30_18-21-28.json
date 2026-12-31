@@ -1,0 +1,132 @@
+{
+  "run_time": "2026-12-30 18:21:28",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/Aqq1ncBTLRuKs6-5jfLvCAQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "2026-12-30 17:57:33",
+      "publication": "ABC News",
+      "author": "Steven Portnoy",
+      "headline": "White House sends war-powers notification on Cuba to Congress",
+      "article_headline": "White House sends war-powers notification on Cuba to Congress"
+    },
+    {
+      "link": "https://apple.news/AG90dF3O6TdO9G-ET3y7fBw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "2026-12-30 18:00:18",
+      "publication": "Axios",
+      "author": "Courtenay Brown",
+      "headline": "Fed worries businesses are getting comfortable raising prices",
+      "article_headline": "Fed worries businesses are getting comfortable raising prices"
+    },
+    {
+      "link": "https://apple.news/AgVI1f2tURmePXmy8D18KMA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "2026-12-30 17:57:14",
+      "publication": "KTLA Los Angeles",
+      "author": "Jocelyn Fiset",
+      "headline": "Rose Parade is postponed as powerful storm slams Southern California",
+      "article_headline": "Rose Parade is postponed as powerful storm slams Southern California"
+    },
+    {
+      "link": "https://apple.news/An5yJR3uISomB6HG9aDlP0A",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "2026-12-30 17:57:52",
+      "publication": "The Associated Press",
+      "author": "Claire Savage and Sophie Austin",
+      "headline": "Snap settles with dozens of states as social media faces growing pushback",
+      "article_headline": "Snap settles with dozens of states as social media faces growing pushback"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "",
+      "publication": "The New Yorker",
+      "author": "",
+      "headline": "She designed a pharmacy to help people who couldn’t afford medication. It was a disaster., Audio, 1 min",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/APcWmtI_LTWOLgdZFmIioLA",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "2026-12-30 12:26:30",
+      "publication": "TODAY",
+      "author": "Rachel Paula Abrahamson",
+      "headline": "A Little Girl Was Spotted Walking Alone in 21-Degrees on Christmas. Then Police Learned Why",
+      "article_headline": "A Little Girl Was Spotted Walking Alone in 21-Degrees on Christmas. Then Police Learned Why"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "2026-12-30 11:27:32",
+      "publication": "My Year of Grieving My Son in Front of Millions",
+      "author": "",
+      "headline": "7 hours ago, Emilie Kiser",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AEAZ3uJgwSZq8-lCEzFFLUw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "2026-12-30 11:27:32",
+      "publication": "Cyclist calls cops on driver",
+      "author": "Kurt Knutsson, CyberGuy Report",
+      "headline": "then dashcam changes everything",
+      "article_headline": "Cyclist calls cops on driver, then dashcam changes everything"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2026-12-30 18:21:28",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "An electric comb might offer a new treatment for hair loss",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
