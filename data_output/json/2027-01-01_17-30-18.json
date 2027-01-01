@@ -1,0 +1,109 @@
+{
+  "run_time": "2027-01-01 17:30:18",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/ANKUufLqVT8y4f4OxPEkghQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 17:30:18",
+      "pub_time": "",
+      "publication": "Axios",
+      "author": "",
+      "headline": "U.S. and Israel launch major strikes against Iran",
+      "article_headline": "U.S. and Israel launch major strikes against Iran"
+    },
+    {
+      "link": "https://apple.news/AMTKjXRy5Tki_wMA4yKWK8g",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 17:30:18",
+      "pub_time": "2027-01-01 17:14:59",
+      "publication": "The Washington Post",
+      "author": "Warren Strobel",
+      "headline": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+      "article_headline": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress"
+    },
+    {
+      "link": "https://apple.news/ATqSGS91XT1ej7fKN3iv4Gw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 17:30:18",
+      "pub_time": "2027-01-01 17:15:37",
+      "publication": "Reuters",
+      "author": "Fayaz Bukhari",
+      "headline": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+      "article_headline": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site"
+    },
+    {
+      "link": "https://apple.news/A6tnjlCf_TlCh00e64R0Wmw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-01 17:30:18",
+      "pub_time": "",
+      "publication": "Los Angeles Times",
+      "author": "",
+      "headline": "Rose Bowl postponed to Saturday amid massive rain in Pasadena",
+      "article_headline": "Rose Bowl postponed to Saturday amid massive rain in Pasadena"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 17:30:18",
+      "pub_time": "2027-01-01 17:14:59",
+      "publication": "National Geographic",
+      "author": "Hannah Howard",
+      "headline": "Why you should resolve to savor ordinary moments in 2027",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AKUPo26-vQpyzSQXa6Gamnw?route=aHR0cHM6Ly9hcHBsZS5uZXdzL1RNMk5BclBsOFN4YWFRTktQTGNvZXZRI25mZl9paWQ%3D",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2027-01-01 17:30:18",
+      "pub_time": "",
+      "publication": "Apple News Spotlight",
+      "author": "",
+      "headline": "New Year’s Wellness, How to build a routine that actually sticks this year",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 17:30:18",
+      "pub_time": "2027-01-01 17:15:34",
+      "publication": "The Wall Street Journal",
+      "author": "Ashley Wong and Sara Ashley O’Brien",
+      "headline": "Behind the risky world of looksmaxxing is a 20-year-old facing criminal charges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 17:30:18",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 17:30:18",
+      "pub_time": "",
+      "publication": "Consumer Reports",
+      "author": "",
+      "headline": "Popular cars to avoid — and what to buy instead",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
