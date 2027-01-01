@@ -1,0 +1,109 @@
+{
+  "run_time": "2027-01-01 14:41:20",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/A-AV8BAMxRhSHRqYETUDzYA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 14:41:20",
+      "pub_time": "",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Historic election gains put new faces in power as Congress convenes",
+      "article_headline": "Historic election gains put new faces in power as Congress convenes"
+    },
+    {
+      "link": "https://apple.news/An5UiLKq8TlG-ugKkAH9kAQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 14:41:20",
+      "pub_time": "2027-01-01 14:24:00",
+      "publication": "The Associated Press",
+      "author": "Collin Binkley and Kevin Freking",
+      "headline": "U.S. intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
+      "article_headline": "U.S. intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack"
+    },
+    {
+      "link": "https://apple.news/AkWQtMWR0TgOsMaPNtYzedQ",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 14:41:20",
+      "pub_time": "2027-01-01 14:24:33",
+      "publication": "BBC News",
+      "author": "",
+      "headline": "Russian attacks kill 6 people in Ukraine during new year ceasefire, Kyiv says",
+      "article_headline": "Russian attacks kill 6 people in Ukraine during new year ceasefire, Kyiv says"
+    },
+    {
+      "link": "https://apple.news/A6tnjlCf_TlCh00e64R0Wmw",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-01 14:41:20",
+      "pub_time": "",
+      "publication": "Los Angeles Times",
+      "author": "",
+      "headline": "Rose Bowl postponed to Saturday amid massive rain in Pasadena",
+      "article_headline": "Rose Bowl postponed to Saturday amid massive rain in Pasadena"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 14:41:20",
+      "pub_time": "2027-01-01 14:22:53",
+      "publication": "Outside",
+      "author": "Sheeka Sanahori",
+      "headline": "America just got its 65th national park. Here’s what it’s like to visit Ocmulgee Mounds.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AKUPo26-vQpyzSQXa6Gamnw?route=aHR0cHM6Ly9hcHBsZS5uZXdzL1RNMk5BclBsOFN4YWFRTktQTGNvZXZRI25mZl9paWQ%3D",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2027-01-01 14:41:20",
+      "pub_time": "",
+      "publication": "Apple News Spotlight",
+      "author": "",
+      "headline": "New Year’s Wellness, How to build a routine that actually sticks this year",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 14:41:20",
+      "pub_time": "2027-01-01 14:23:26",
+      "publication": "The Wall Street Journal",
+      "author": "Ashley Wong and Sara Ashley O’Brien",
+      "headline": "Behind the risky world of looksmaxxing is a 20-year-old facing criminal charges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 14:41:20",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 14:41:20",
+      "pub_time": "",
+      "publication": "Consumer Reports",
+      "author": "",
+      "headline": "Popular cars to avoid — and what to buy instead",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
