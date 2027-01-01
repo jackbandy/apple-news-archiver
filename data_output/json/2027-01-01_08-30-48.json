@@ -1,0 +1,133 @@
+{
+  "run_time": "2027-01-01 08:30:48",
+  "story_count": 11,
+  "stories": [
+    {
+      "link": "https://apple.news/AQRYJo2pyT2iF-npe72hhWA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "2027-01-01 07:30:52",
+      "publication": "Reuters",
+      "author": "Steve Holland, Humeyra Pamuk, and Nayera Abdallah",
+      "headline": "Trump says “nothing imminent” on Iran strikes, while Tehran seeks regional talks",
+      "article_headline": "Trump says “nothing imminent” on Iran strikes, while Tehran seeks regional talks"
+    },
+    {
+      "link": "https://apple.news/AwZuC_dOZSBCuH5_9Nm9Jlw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "2027-01-01 07:31:27",
+      "publication": "NBC News",
+      "author": "Erik Ortiz, Joe Kottke, and David K. Li",
+      "headline": "California Supreme Court rejects Newsom’s bid to commute all death sentences",
+      "article_headline": "California Supreme Court rejects Newsom’s bid to commute all death sentences"
+    },
+    {
+      "link": "https://apple.news/ATpZ_u4z8ROyIzPtiyMmgxA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "2027-01-01 07:32:01",
+      "publication": "Detroit Free Press",
+      "author": "",
+      "headline": "“Wrong direction”: Auto industry and Democrats slam Trump’s Canada tariff hike",
+      "article_headline": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "2027-01-01 06:32:43",
+      "publication": "Outside",
+      "author": "Sheeka Sanahori",
+      "headline": "America just got its 65th national park. Here’s what it’s like to visit Ocmulgee Mounds.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AKUPo26-vQpyzSQXa6Gamnw?route=aHR0cHM6Ly9hcHBsZS5uZXdzL1RNMk5BclBsOFN4YWFRTktQTGNvZXZRI25mZl9paWQ%3D",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "",
+      "publication": "Apple News Spotlight",
+      "author": "",
+      "headline": "New Year’s Wellness, How to build a routine that actually sticks this year",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "2027-01-01 06:33:15",
+      "publication": "The Wall Street Journal",
+      "author": "Rachel Louise Ensign",
+      "headline": "Meet the “super Boomers” who are chasing extreme pursuits in retirement",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "2026-12-31 20:33:15",
+      "publication": "",
+      "author": "Krista Torres",
+      "headline": "Here Is The Ultimate Mega List Of The Funniest Signs From 2026, And They Will Not Disappoint",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "2026-12-31 23:33:43",
+      "publication": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+      "author": "",
+      "headline": "9 hours ago, Althea Legaspi",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 08:30:48",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
