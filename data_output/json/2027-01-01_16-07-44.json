@@ -1,0 +1,98 @@
+{
+  "run_time": "2027-01-01 16:07:44",
+  "story_count": 8,
+  "stories": [
+    {
+      "link": "https://apple.news/AkWQtMWR0TgOsMaPNtYzedQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 16:07:44",
+      "pub_time": "2027-01-01 15:30:50",
+      "publication": "BBC News",
+      "author": "",
+      "headline": "Russian attacks kill 6 people in Ukraine during new year ceasefire, Kyiv says",
+      "article_headline": "Russian attacks kill 6 people in Ukraine during new year ceasefire, Kyiv says"
+    },
+    {
+      "link": "https://apple.news/AcaYoqmomSTmm8gLxwk-cJw",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 16:07:44",
+      "pub_time": "2027-01-01 15:32:02",
+      "publication": "NBC News",
+      "author": "Alexander Smith",
+      "headline": "Britain bans cigarette sales for anyone born after 2008",
+      "article_headline": "Britain bans cigarette sales for anyone born after 2008"
+    },
+    {
+      "link": "https://apple.news/AiW2BE-zIQDKuDCqYmrch4A",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-01 16:07:44",
+      "pub_time": "2027-01-01 14:13:17",
+      "publication": "Graveyard Shift Employees Are Sharing Their \"Nobody Believes Me\" Stories",
+      "author": "Jeremy Hayes",
+      "headline": "And I Have Chills All Over My Body",
+      "article_headline": "Graveyard Shift Employees Are Sharing Their \"Nobody Believes Me\" Stories, And I Have Chills All Over My Body"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 16:07:44",
+      "pub_time": "2027-01-01 11:14:07",
+      "publication": "Mark Wahlberg hopes God forgives him for 'Boogie Nights' — but how does his costar Julianne Moore feel about the film? ",
+      "author": "",
+      "headline": "5 hours ago, Kaitlin Simpson",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ATGkeUmlQTPah3x_tvhaURA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2027-01-01 16:07:44",
+      "pub_time": "2027-01-01 14:14:07",
+      "publication": "Dunkin' exits entire country after 15 years",
+      "author": "",
+      "headline": "2 hours ago, Veronika Bondarenko and Celine Provini",
+      "article_headline": "Dunkin' exits entire country after 15 years"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 16:07:44",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 16:07:44",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 16:07:44",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "The Kitchn, RECIPE, 3 hours, 15 minutes,  4.0 (112)",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
