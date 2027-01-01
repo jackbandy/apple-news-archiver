@@ -1,0 +1,109 @@
+{
+  "run_time": "2026-12-31 18:06:36",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AH9GSvA4qR_ereXpGzLLFoQ",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-31 18:06:36",
+      "pub_time": "2026-12-31 17:46:35",
+      "publication": "NBC News",
+      "author": "Steve Kopack",
+      "headline": "Trump to impose 35% tariff on Canadian cars and auto parts",
+      "article_headline": "Trump to slap 35% tariff on Canadian cars and auto parts"
+    },
+    {
+      "link": "https://apple.news/ADB8B56WVRyOYEUUJHa5erw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-31 18:06:36",
+      "pub_time": "2026-12-31 17:47:43",
+      "publication": "The Washington Post",
+      "author": "Rick Maese",
+      "headline": "Trump’s East Potomac golf course plan clears federal planning commission",
+      "article_headline": "Trump’s East Potomac golf course plan clears federal planning commission"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 18:06:36",
+      "pub_time": "2026-12-31 17:48:36",
+      "publication": "Los Angeles Times",
+      "author": "Queenie Wong",
+      "headline": "From “doom loop” to “boom loop”: Is San Francisco’s mayor bringing the city back?",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2026-12-31 18:06:36",
+      "pub_time": "2026-12-30 19:09:36",
+      "publication": "",
+      "author": "Claudia Santos",
+      "headline": "Older Adults Are Sharing The Hard Truths About Aging Nobody Warned Them About, And I Was Not Ready For These",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AP9viPKi5SgOrrtcbrNAZWA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-31 18:06:36",
+      "pub_time": "2026-12-30 18:10:02",
+      "publication": "JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees",
+      "author": "",
+      "headline": "1 day ago, Jean Christine and Celine Provini",
+      "article_headline": "JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 18:06:36",
+      "pub_time": "2026-12-30 18:10:37",
+      "publication": "Clint Eastwood’s death certificate reveals new details",
+      "author": "",
+      "headline": "1 day ago, Daysia Tolentino",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AuTCKCl2TSKm2sCTvwKoafA",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-31 18:06:36",
+      "pub_time": "2026-12-31 13:10:37",
+      "publication": "Paying Cash for a Car and Trading In Your Old One Can Cost You Thousands",
+      "author": "",
+      "headline": "5 hours ago, Roy Robles",
+      "article_headline": "Paying Cash for a Car and Trading In Your Old One Can Cost You Thousands"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 18:06:36",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 18:06:36",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
