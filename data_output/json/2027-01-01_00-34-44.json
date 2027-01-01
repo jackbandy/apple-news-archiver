@@ -1,0 +1,166 @@
+{
+  "run_time": "2027-01-01 00:34:44",
+  "story_count": 14,
+  "stories": [
+    {
+      "link": "https://apple.news/AZqod73GxQ2SUxLYn4U7CLw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Trump to raise tariffs on Canadian autos, intensifying trade war",
+      "article_headline": "US raises tariff on Canadian autos, intensifying trade war"
+    },
+    {
+      "link": "https://apple.news/AiND8j57WQGeX9Y8DcTzgKA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "2026-12-31 22:35:25",
+      "publication": "Los Angeles Times",
+      "author": "Sonja Sharp",
+      "headline": "California Supreme Court rejects Newsom’s request to commute hundreds of death sentences",
+      "article_headline": "California Supreme Court rejects Newsom’s request to commute hundreds of death sentences"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "2026-12-31 22:36:17",
+      "publication": "The Wall Street Journal",
+      "author": "Caitlin Ostroff, Katherine Long, Kevin T. Dugan, and Neil Mehta",
+      "headline": "How betting apps have hooked a new generation of teenage gamblers",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ABN5BMS2SQuKGg9wu0bC5Jw",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "2026-12-31 22:36:17",
+      "publication": "CBS News",
+      "author": "Aimee Picchi",
+      "headline": "Millions of iPhones may be vulnerable to hackers. Here's what to know.",
+      "article_headline": "Millions of iPhones may be vulnerable to hackers. Here's what to know."
+    },
+    {
+      "link": "https://apple.news/A42WqkOBTRDGEcr-oumR_gA",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "2026-12-31 23:37:52",
+      "publication": "BuzzFeed",
+      "author": "Michele Bird",
+      "headline": "Older People Are Sharing The Things That Started To Annoy Them As They Aged, And Everything Sounds Valid To Me",
+      "article_headline": "Older People Are Sharing The Things That Started To Annoy Them As They Aged, And Everything Sounds Valid To Me"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "2026-12-31 21:37:32",
+      "publication": "",
+      "author": "Hannah Miao",
+      "headline": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A7KomnHXEQEu6UndEKhFUGA",
+      "rank": 4,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "",
+      "publication": "Year in Review 2026",
+      "author": "",
+      "headline": "The most unforgettable photos of the year",
+      "article_headline": "The most unforgettable photos of the year"
+    },
+    {
+      "link": "https://apple.news/AZuRTfaWGRISfD521urlE1w",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "2026-12-31 00:39:01",
+      "publication": "The Wall Street Journal",
+      "author": "Marianne LeVine",
+      "headline": "Trump Issues Surprise Vetoes in New Challenge to Congress",
+      "article_headline": "Trump Issues Surprise Vetoes in New Challenge to Congress"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "2026-12-31 18:39:47",
+      "publication": "The Atlantic",
+      "author": "Anne Applebaum",
+      "headline": "Zelensky Has News for Trump’s Negotiators",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AdP9IaRMmQxOCNIWrCtZS6Q",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "2026-12-31 23:55:47",
+      "publication": "Variety",
+      "author": "William Earl",
+      "headline": "Dave Chappelle Makes Homophobic Joke About Andy Cohen's Engagement During 'New Year's Eve Live': 'I Thought You Was a Wife!'",
+      "article_headline": "Dave Chappelle Makes Homophobic Joke About Andy Cohen's Engagement During 'New Year's Eve Live': 'I Thought You Was a Wife!'"
+    },
+    {
+      "link": "https://apple.news/AKCUjM7qPRxmMjI1yAHYzWw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2027-01-01 00:34:44",
+      "pub_time": "2026-12-31 12:40:24",
+      "publication": "Entertainment Weekly",
+      "author": "Shelby Stivale",
+      "headline": "Oscar winner shares rare ‘embarrassing’ photos of her teenage son while celebrating his 17th birthday on New Year's Eve",
+      "article_headline": "Oscar winner shares rare ‘embarrassing’ photos of her teenage son while celebrating his 17th birthday on New Year's Eve"
+    }
+  ]
+}
