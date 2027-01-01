@@ -1,0 +1,110 @@
+{
+  "run_time": "2027-01-01 04:28:20",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AQRYJo2pyT2iF-npe72hhWA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 04:28:20",
+      "pub_time": "2027-01-01 04:25:26",
+      "publication": "Reuters",
+      "author": "Steve Holland, Humeyra Pamuk, and Nayera Abdallah",
+      "headline": "Trump says “nothing imminent” on Iran strikes, while Tehran seeks regional talks",
+      "article_headline": "Trump says “nothing imminent” on Iran strikes, while Tehran seeks regional talks"
+    },
+    {
+      "link": "https://apple.news/AiND8j57WQGeX9Y8DcTzgKA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 04:28:20",
+      "pub_time": "2027-01-01 04:26:06",
+      "publication": "Los Angeles Times",
+      "author": "Sonja Sharp",
+      "headline": "California Supreme Court rejects Newsom’s request to commute hundreds of death sentences",
+      "article_headline": "California Supreme Court rejects Newsom’s request to commute hundreds of death sentences"
+    },
+    {
+      "link": "https://apple.news/ATpZ_u4z8ROyIzPtiyMmgxA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 04:28:20",
+      "pub_time": "2027-01-01 04:26:40",
+      "publication": "Detroit Free Press",
+      "author": "",
+      "headline": "“Wrong direction”: Auto industry and Democrats slam Trump’s Canada tariff hike",
+      "article_headline": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike"
+    },
+    {
+      "link": "https://apple.news/AKUPo26-vQpyzSQXa6Gamnw?route=aHR0cHM6Ly9hcHBsZS5uZXdzL1RNMk5BclBsOFN4YWFRTktQTGNvZXZRI25mZl9paWQ%3D",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-01 04:28:20",
+      "pub_time": "",
+      "publication": "Apple News Spotlight",
+      "author": "",
+      "headline": "New Year’s Wellness, How to build a routine that actually sticks this year",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 04:28:20",
+      "pub_time": "2027-01-01 04:24:58",
+      "publication": "The Wall Street Journal",
+      "author": "Caitlin Ostroff, Katherine Long, Kevin T. Dugan, and Neil Mehta",
+      "headline": "Betting apps have hooked a new generation of teenage gamblers",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 04:28:20",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 04:28:20",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Science-backed strategies for handling social anxiety",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 04:28:20",
+      "pub_time": "2026-12-31 23:31:24",
+      "publication": "Apple News Plus",
+      "author": "Althea Legaspi",
+      "headline": "Rolling Stone, Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 04:28:20",
+      "pub_time": "2026-12-31 21:31:38",
+      "publication": "The Wall Street Journal",
+      "author": "Hannah Miao",
+      "headline": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
