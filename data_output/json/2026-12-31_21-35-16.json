@@ -1,0 +1,110 @@
+{
+  "run_time": "2026-12-31 21:35:16",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AH9GSvA4qR_ereXpGzLLFoQ",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-31 21:35:16",
+      "pub_time": "",
+      "publication": "NBC News",
+      "author": "",
+      "headline": "Trump to impose 35% tariff on Canadian cars and auto parts",
+      "article_headline": "Trump to slap 35% tariff on Canadian cars and auto parts"
+    },
+    {
+      "link": "https://apple.news/APfuNWnFDQZqtQlfX6RPoHg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-31 21:35:16",
+      "pub_time": "2026-12-31 20:41:01",
+      "publication": "Los Angeles Times",
+      "author": "Rong-Gong Lin II and Hannah Fry",
+      "headline": "Tornadoes, flooding, mudslides, wind: why forecasters are so alarmed by this L.A. storm",
+      "article_headline": "Tornadoes, flooding, mudslides, wind: Why forecasters are so alarmed by this L.A. storm"
+    },
+    {
+      "link": "https://apple.news/ARqYIDh8cREmMBGTPNf9HvA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-31 21:35:16",
+      "pub_time": "2026-12-31 20:40:01",
+      "publication": "Axios",
+      "author": "Russell Contreras",
+      "headline": "America’s historic homicide decline could change the fortunes of a generation",
+      "article_headline": "America’s historic homicide decline could change the fortunes of a generation"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 21:35:16",
+      "pub_time": "2026-12-31 20:40:38",
+      "publication": "The Wall Street Journal",
+      "author": "Caitlin Ostroff, Katherine Long, Kevin T. Dugan, and Neil Mehta",
+      "headline": "How betting apps have hooked a new generation of teenage gamblers",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 21:35:16",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 21:35:16",
+      "pub_time": "",
+      "publication": "Consumer Reports",
+      "author": "",
+      "headline": "Popular cars to avoid — and what to buy instead",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A7KomnHXEQEu6UndEKhFUGA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-31 21:35:16",
+      "pub_time": "",
+      "publication": "Year in Review 2026",
+      "author": "",
+      "headline": "The most unforgettable photos of the year",
+      "article_headline": "The most unforgettable photos of the year"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 21:35:16",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "EatingWell, RECIPE, 1 hour, 10 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 21:35:16",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Bon Appétit, RECIPE",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
