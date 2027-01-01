@@ -1,0 +1,158 @@
+{
+  "run_time": "2027-01-01 00:02:37",
+  "story_count": 13,
+  "stories": [
+    {
+      "link": "https://apple.news/ARqYIDh8cREmMBGTPNf9HvA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "2026-12-31 22:04:07",
+      "publication": "Axios",
+      "author": "Russell Contreras",
+      "headline": "America’s historic homicide decline could change the fortunes of a generation",
+      "article_headline": "America’s historic homicide decline could change the fortunes of a generation"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "2026-12-31 22:05:07",
+      "publication": "The Wall Street Journal",
+      "author": "Caitlin Ostroff, Katherine Long, Kevin T. Dugan, and Neil Mehta",
+      "headline": "How betting apps have hooked a new generation of teenage gamblers",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ADk1WVNY2RQ-6WIQmtd74aw",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "2026-12-31 20:05:07",
+      "publication": "BuzzFeed",
+      "author": "Krista Torres",
+      "headline": "Here Is The Ultimate Mega List Of The Funniest Signs From 2026, And They Will Not Disappoint",
+      "article_headline": "Here Is The Ultimate Mega List Of The Funniest Signs From 2026, And They Will Not Disappoint"
+    },
+    {
+      "link": "https://apple.news/A5qexVe4hSlSX_g3iLVH9wA",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "2026-12-31 23:20:54",
+      "publication": "Variety",
+      "author": "Cynthia Littleton",
+      "headline": "Taylor Swift Delivers Surprise Message to Fans on 'Dick Clark's New Year's Rockin' Eve With Ryan Seacrest'",
+      "article_headline": "Taylor Swift Delivers Surprise Message to Fans on 'Dick Clark's New Year's Rockin' Eve With Ryan Seacrest'"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "2026-12-31 21:06:34",
+      "publication": "",
+      "author": "Hannah Miao",
+      "headline": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A7KomnHXEQEu6UndEKhFUGA",
+      "rank": 4,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "",
+      "publication": "Year in Review 2026",
+      "author": "",
+      "headline": "The most unforgettable photos of the year",
+      "article_headline": "The most unforgettable photos of the year"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "",
+      "publication": "Real Simple",
+      "author": "",
+      "headline": "Just 1/2 Tablespoon a Day of This Common Pantry Staple Could Significantly Improve Brain Health, New Study Says, Ria Bhagwat",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Real Simple, RECIPE, 40 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "FOOD & WINE, RECIPE, 50 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 00:02:37",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "The Washington Post, RECIPE, 2 hours, 5 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
