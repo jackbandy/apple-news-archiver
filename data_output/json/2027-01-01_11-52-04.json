@@ -1,0 +1,121 @@
+{
+  "run_time": "2027-01-01 11:52:04",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/A-AV8BAMxRhSHRqYETUDzYA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 11:52:04",
+      "pub_time": "",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Historic election gains put new faces in power as Congress convenes",
+      "article_headline": "Historic election gains put new faces in power as Congress convenes"
+    },
+    {
+      "link": "https://apple.news/AYhuLFUyBSr2lyMdX8vKl1g",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 11:52:04",
+      "pub_time": "2027-01-01 11:31:45",
+      "publication": "USA TODAY",
+      "author": "",
+      "headline": "California braces for dangerous flooding, snowfall, more rain",
+      "article_headline": "California braces for dangerous flooding, snowfall, more rain: Updates"
+    },
+    {
+      "link": "https://apple.news/An5UiLKq8TlG-ugKkAH9kAQ",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 11:52:04",
+      "pub_time": "2027-01-01 11:32:24",
+      "publication": "The Associated Press",
+      "author": "Collin Binkley and Kevin Freking",
+      "headline": "U.S. intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
+      "article_headline": "U.S. intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack"
+    },
+    {
+      "link": "https://apple.news/AMsAEU60oSHKNsWJBZiSpzg",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-01 11:52:04",
+      "pub_time": "2027-01-01 11:30:07",
+      "publication": "BBC News",
+      "author": "",
+      "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "article_headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 11:52:04",
+      "pub_time": "2027-01-01 11:30:42",
+      "publication": "Outside",
+      "author": "Sheeka Sanahori",
+      "headline": "America just got its 65th national park. Here’s what it’s like to visit Ocmulgee Mounds.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 11:52:04",
+      "pub_time": "2027-01-01 11:31:11",
+      "publication": "The Wall Street Journal",
+      "author": "Rachel Louise Ensign",
+      "headline": "Meet the “super Boomers” who are chasing extreme pursuits in retirement",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AMsAEU60oSHKNsWJBZiSpzg",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2027-01-01 11:52:04",
+      "pub_time": "2027-01-01 11:30:19",
+      "publication": "BBC News",
+      "author": "",
+      "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "article_headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 11:52:04",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 11:52:04",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Science-backed strategies for handling social anxiety",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 11:52:04",
+      "pub_time": "",
+      "publication": "Consumer Reports",
+      "author": "",
+      "headline": "Popular cars to avoid — and what to buy instead",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
