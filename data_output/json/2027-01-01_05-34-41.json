@@ -1,0 +1,157 @@
+{
+  "run_time": "2027-01-01 05:34:41",
+  "story_count": 13,
+  "stories": [
+    {
+      "link": "https://apple.news/AQRYJo2pyT2iF-npe72hhWA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "2027-01-01 05:04:44",
+      "publication": "Reuters",
+      "author": "Steve Holland, Humeyra Pamuk, and Nayera Abdallah",
+      "headline": "Trump says “nothing imminent” on Iran strikes, while Tehran seeks regional talks",
+      "article_headline": "Trump says “nothing imminent” on Iran strikes, while Tehran seeks regional talks"
+    },
+    {
+      "link": "https://apple.news/AiND8j57WQGeX9Y8DcTzgKA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "2027-01-01 05:05:18",
+      "publication": "Los Angeles Times",
+      "author": "Sonja Sharp",
+      "headline": "California Supreme Court rejects Newsom’s request to commute hundreds of death sentences",
+      "article_headline": "California Supreme Court rejects Newsom’s request to commute hundreds of death sentences"
+    },
+    {
+      "link": "https://apple.news/ATpZ_u4z8ROyIzPtiyMmgxA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "2027-01-01 05:05:51",
+      "publication": "Detroit Free Press",
+      "author": "",
+      "headline": "“Wrong direction”: Auto industry and Democrats slam Trump’s Canada tariff hike",
+      "article_headline": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "2027-01-01 05:04:32",
+      "publication": "The Wall Street Journal",
+      "author": "Rachel Louise Ensign",
+      "headline": "Meet the “super Boomers” who are chasing extreme pursuits in retirement",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ABN5BMS2SQuKGg9wu0bC5Jw",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "2026-12-31 22:36:32",
+      "publication": "CBS News",
+      "author": "Aimee Picchi",
+      "headline": "Millions of iPhones may be vulnerable to hackers. Here's what to know.",
+      "article_headline": "Millions of iPhones may be vulnerable to hackers. Here's what to know."
+    },
+    {
+      "link": "https://apple.news/A42WqkOBTRDGEcr-oumR_gA",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "2027-01-01 00:37:05",
+      "publication": "BuzzFeed",
+      "author": "Michele Bird",
+      "headline": "Older People Are Sharing The Things That Started To Annoy Them As They Aged, And Everything Sounds Valid To Me",
+      "article_headline": "Older People Are Sharing The Things That Started To Annoy Them As They Aged, And Everything Sounds Valid To Me"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "2026-12-31 05:37:37",
+      "publication": "",
+      "author": "Jim VandeHei",
+      "headline": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "",
+      "publication": "Consumer Reports",
+      "author": "",
+      "headline": "Popular cars to avoid — and what to buy instead",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "EatingWell, RECIPE, 55 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Good Housekeeping, RECIPE, 15 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 05:34:41",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "The Wall Street Journal, RECIPE, 20 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
