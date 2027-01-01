@@ -1,0 +1,157 @@
+{
+  "run_time": "2027-01-01 01:02:07",
+  "story_count": 13,
+  "stories": [
+    {
+      "link": "https://apple.news/AZqod73GxQ2SUxLYn4U7CLw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Trump to raise tariffs on Canadian autos, intensifying trade war",
+      "article_headline": "US raises tariff on Canadian autos, intensifying trade war"
+    },
+    {
+      "link": "https://apple.news/ARqYIDh8cREmMBGTPNf9HvA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "2026-12-31 22:04:34",
+      "publication": "Axios",
+      "author": "Russell Contreras",
+      "headline": "America’s historic homicide decline could change the fortunes of a generation",
+      "article_headline": "America’s historic homicide decline could change the fortunes of a generation"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "2026-12-31 22:05:26",
+      "publication": "The Wall Street Journal",
+      "author": "Caitlin Ostroff, Katherine Long, Kevin T. Dugan, and Neil Mehta",
+      "headline": "How betting apps have hooked a new generation of teenage gamblers",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ABN5BMS2SQuKGg9wu0bC5Jw",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "2026-12-31 22:05:26",
+      "publication": "CBS News",
+      "author": "Aimee Picchi",
+      "headline": "Millions of iPhones may be vulnerable to hackers. Here's what to know.",
+      "article_headline": "Millions of iPhones may be vulnerable to hackers. Here's what to know."
+    },
+    {
+      "link": "https://apple.news/AYXqfQFcXRBm5pLsj3OL4EQ",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "2026-12-31 19:06:04",
+      "publication": "BuzzFeed",
+      "author": "Jennifer McPhee",
+      "headline": "Married Men Are Sharing The One Thing Single Men Should Know Before They Tie The Knot, And It Just Got REAL",
+      "article_headline": "Married Men Are Sharing The One Thing Single Men Should Know Before They Tie The Knot, And It Just Got REAL"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "2026-12-31 23:06:41",
+      "publication": "",
+      "author": "Althea Legaspi",
+      "headline": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A7KomnHXEQEu6UndEKhFUGA",
+      "rank": 4,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "",
+      "publication": "Year in Review 2026",
+      "author": "",
+      "headline": "The most unforgettable photos of the year",
+      "article_headline": "The most unforgettable photos of the year"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "",
+      "publication": "FOOD & WINE",
+      "author": "",
+      "headline": "These 4 Common Habits Are Ruining Your Morning Cup of Coffee — Here’s What to Do Instead, Yumi Tallud",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "FOOD & WINE, RECIPE, 50 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 01:02:07",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "The Washington Post, RECIPE, 2 hours, 5 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
