@@ -1,0 +1,110 @@
+{
+  "run_time": "2027-01-01 02:29:38",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/AZqod73GxQ2SUxLYn4U7CLw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 02:29:38",
+      "pub_time": "",
+      "publication": "Reuters",
+      "author": "",
+      "headline": "Trump to raise tariffs on Canadian autos, intensifying trade war",
+      "article_headline": "US raises tariff on Canadian autos, intensifying trade war"
+    },
+    {
+      "link": "https://apple.news/AiND8j57WQGeX9Y8DcTzgKA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 02:29:38",
+      "pub_time": "2027-01-01 01:55:22",
+      "publication": "Los Angeles Times",
+      "author": "Sonja Sharp",
+      "headline": "California Supreme Court rejects Newsom’s request to commute hundreds of death sentences",
+      "article_headline": "California Supreme Court rejects Newsom’s request to commute hundreds of death sentences"
+    },
+    {
+      "link": "https://apple.news/ARqYIDh8cREmMBGTPNf9HvA",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 02:29:38",
+      "pub_time": "2027-01-01 01:53:30",
+      "publication": "Axios",
+      "author": "Russell Contreras",
+      "headline": "America’s historic homicide decline could change the fortunes of a generation",
+      "article_headline": "America’s historic homicide decline could change the fortunes of a generation"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 02:29:38",
+      "pub_time": "2027-01-01 01:54:07",
+      "publication": "The Wall Street Journal",
+      "author": "Caitlin Ostroff, Katherine Long, Kevin T. Dugan, and Neil Mehta",
+      "headline": "How betting apps have hooked a new generation of teenage gamblers",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 02:29:38",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 02:29:38",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Science-backed strategies for handling social anxiety",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/A-hwv5HphR0ybXyBX7Rnvdg",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-01 02:29:38",
+      "pub_time": "",
+      "publication": "Serious Eats",
+      "author": "",
+      "headline": "For Creamier Scrambled Eggs That Are Nearly Impossible to Overcook, Add This Pantry Staple, Genevieve Yam",
+      "article_headline": "For Creamier Scrambled Eggs That Are Nearly Impossible to Overcook, Add This Pantry Staple"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 02:29:38",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "EatingWell, RECIPE, 55 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 02:29:38",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Good Housekeeping, RECIPE, 15 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
