@@ -1,0 +1,97 @@
+{
+  "run_time": "2026-12-31 18:30:28",
+  "story_count": 8,
+  "stories": [
+    {
+      "link": "https://apple.news/A0szvNTeASfGKjmXm9gGQXw",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2026-12-31 18:30:28",
+      "pub_time": "2026-12-31 17:47:31",
+      "publication": "Video",
+      "author": "",
+      "headline": "CBS News, New Year’s celebrations ring in 2027 around the world",
+      "article_headline": "New Year’s celebrations ring in 2027 around the world"
+    },
+    {
+      "link": "https://apple.news/ARqYIDh8cREmMBGTPNf9HvA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2026-12-31 18:30:28",
+      "pub_time": "2026-12-31 17:48:07",
+      "publication": "Axios",
+      "author": "Russell Contreras",
+      "headline": "America’s historic homicide decline could change the fortunes of a generation",
+      "article_headline": "America’s historic homicide decline could change the fortunes of a generation"
+    },
+    {
+      "link": "https://apple.news/A4pdlpscGQOai_VBkVrZFsw",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2026-12-31 18:30:28",
+      "pub_time": "2026-12-31 17:48:41",
+      "publication": "Fox News",
+      "author": "Stepheny Price",
+      "headline": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
+      "article_headline": "Virginia governor declares state of emergency as cyberattacks plague government agencies"
+    },
+    {
+      "link": "https://apple.news/AH9GSvA4qR_ereXpGzLLFoQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2026-12-31 18:30:28",
+      "pub_time": "2026-12-31 17:46:29",
+      "publication": "NBC News",
+      "author": "Steve Kopack",
+      "headline": "Trump to impose 35% tariff on Canadian cars and auto parts",
+      "article_headline": "Trump to slap 35% tariff on Canadian cars and auto parts"
+    },
+    {
+      "link": "https://apple.news/ADB8B56WVRyOYEUUJHa5erw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2026-12-31 18:30:28",
+      "pub_time": "2026-12-31 17:47:05",
+      "publication": "The Washington Post",
+      "author": "Rick Maese",
+      "headline": "Trump’s East Potomac golf course plan clears federal planning commission",
+      "article_headline": "Trump’s East Potomac golf course plan clears federal planning commission"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 18:30:28",
+      "pub_time": "2026-12-31 17:47:42",
+      "publication": "Los Angeles Times",
+      "author": "Queenie Wong",
+      "headline": "From “doom loop” to “boom loop”: Is San Francisco’s mayor bringing the city back?",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2026-12-31 18:30:28",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2026-12-31 18:30:28",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "An electric comb might offer a new treatment for hair loss",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
