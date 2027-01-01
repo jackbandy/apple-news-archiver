@@ -1,0 +1,143 @@
+{
+  "run_time": "2027-01-01 02:49:39",
+  "story_count": 12,
+  "stories": [
+    {
+      "link": "https://apple.news/AiND8j57WQGeX9Y8DcTzgKA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "2027-01-01 01:55:27",
+      "publication": "Los Angeles Times",
+      "author": "Sonja Sharp",
+      "headline": "California Supreme Court rejects Newsom’s request to commute hundreds of death sentences",
+      "article_headline": "California Supreme Court rejects Newsom’s request to commute hundreds of death sentences"
+    },
+    {
+      "link": "https://apple.news/ARqYIDh8cREmMBGTPNf9HvA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "2027-01-01 01:53:45",
+      "publication": "Axios",
+      "author": "Russell Contreras",
+      "headline": "America’s historic homicide decline could change the fortunes of a generation",
+      "article_headline": "America’s historic homicide decline could change the fortunes of a generation"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "2027-01-01 01:54:24",
+      "publication": "The Wall Street Journal",
+      "author": "Caitlin Ostroff, Katherine Long, Kevin T. Dugan, and Neil Mehta",
+      "headline": "How betting apps have hooked a new generation of teenage gamblers",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/ABN5BMS2SQuKGg9wu0bC5Jw",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "2026-12-31 21:52:24",
+      "publication": "CBS News",
+      "author": "Aimee Picchi",
+      "headline": "Millions of iPhones may be vulnerable to hackers. Here's what to know.",
+      "article_headline": "Millions of iPhones may be vulnerable to hackers. Here's what to know."
+    },
+    {
+      "link": "https://apple.news/AYXqfQFcXRBm5pLsj3OL4EQ",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "2026-12-31 18:53:02",
+      "publication": "BuzzFeed",
+      "author": "Jennifer McPhee",
+      "headline": "Married Men Are Sharing The One Thing Single Men Should Know Before They Tie The Knot, And It Just Got REAL",
+      "article_headline": "Married Men Are Sharing The One Thing Single Men Should Know Before They Tie The Knot, And It Just Got REAL"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "",
+      "publication": "FOOD & WINE",
+      "author": "",
+      "headline": "These 4 Common Habits Are Ruining Your Morning Cup of Coffee — Here’s What to Do Instead, Yumi Tallud",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AlJcYebekQcaoa-dZ3ULPtg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "",
+      "publication": "FOOD & WINE",
+      "author": "",
+      "headline": "If Your Bananas Always Go Brown and Mushy Before You Can Eat Them, Try This Simple Storage Trick, Yumi Tallud",
+      "article_headline": "If Your Bananas Always Go Brown and Mushy Before You Can Eat Them, Try This Simple Storage Trick"
+    },
+    {
+      "link": "https://apple.news/AlJcYebekQcaoa-dZ3ULPtg",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "2026-12-31 02:54:43",
+      "publication": "The Wall Street Journal",
+      "author": "Marianne LeVine",
+      "headline": "Trump Issues Surprise Vetoes in New Challenge to Congress",
+      "article_headline": ""
+    },
+    {
+      "link": "https://apple.news/AdP9IaRMmQxOCNIWrCtZS6Q",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2027-01-01 02:49:39",
+      "pub_time": "2026-12-31 23:55:44",
+      "publication": "Variety",
+      "author": "William Earl",
+      "headline": "Dave Chappelle Makes Homophobic Joke About Andy Cohen's Engagement During 'New Year's Eve Live': 'I Thought You Was a Wife!'",
+      "article_headline": "Dave Chappelle Makes Homophobic Joke About Andy Cohen's Engagement During 'New Year's Eve Live': 'I Thought You Was a Wife!'"
+    }
+  ]
+}
