@@ -1,0 +1,144 @@
+{
+  "run_time": "2027-01-01 10:09:28",
+  "story_count": 12,
+  "stories": [
+    {
+      "link": "https://apple.news/AcRrHv0mXQ5y4Q_oePhX7lA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "2027-01-01 09:10:17",
+      "publication": "The Associated Press",
+      "author": "",
+      "headline": "New Year’s storm batters California with more drenching rains and a blizzard in the mountains",
+      "article_headline": "New Year’s storm batters California with more drenching rains and a blizzard in the mountains"
+    },
+    {
+      "link": "https://apple.news/ATpZ_u4z8ROyIzPtiyMmgxA",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "2027-01-01 09:11:09",
+      "publication": "Detroit Free Press",
+      "author": "",
+      "headline": "“Wrong direction”: Auto industry and Democrats slam Trump’s Canada tariff hike",
+      "article_headline": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike"
+    },
+    {
+      "link": "https://apple.news/AsuwgN1MfShmJYCv-JdnJzg",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "2027-01-01 09:13:17",
+      "publication": "The Washington Post",
+      "author": "Maegan Vazquez",
+      "headline": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+      "article_headline": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "2027-01-01 09:14:00",
+      "publication": "Outside",
+      "author": "Sheeka Sanahori",
+      "headline": "America just got its 65th national park. Here’s what it’s like to visit Ocmulgee Mounds.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AKUPo26-vQpyzSQXa6Gamnw?route=aHR0cHM6Ly9hcHBsZS5uZXdzL1RNMk5BclBsOFN4YWFRTktQTGNvZXZRI25mZl9paWQ%3D",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "",
+      "publication": "Apple News Spotlight",
+      "author": "",
+      "headline": "New Year’s Wellness, How to build a routine that actually sticks this year",
+      "article_headline": ""
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "2027-01-01 09:14:32",
+      "publication": "The Wall Street Journal",
+      "author": "Rachel Louise Ensign",
+      "headline": "Meet the “super Boomers” who are chasing extreme pursuits in retirement",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/Am4VOkySSROWkRUZ8BFBwCQ",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "2027-01-01 06:14:51",
+      "publication": "Fox News",
+      "author": "Peter Burke",
+      "headline": "Nutrition coach says one cheap breakfast staple is worth eating every single day",
+      "article_headline": "Nutrition coach says one cheap breakfast staple is worth eating every single day"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "She vaped for a decade, then came a life-changing discovery, Apple News Plus, Alyce Collins",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AuTCKCl2TSKm2sCTvwKoafA",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "2026-12-31 13:15:35",
+      "publication": "Autoblog",
+      "author": "Roy Robles",
+      "headline": "Paying Cash for a Car and Trading In Your Old One Can Cost You Thousands",
+      "article_headline": "Paying Cash for a Car and Trading In Your Old One Can Cost You Thousands"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 10:09:28",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Bon Appétit, RECIPE",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
