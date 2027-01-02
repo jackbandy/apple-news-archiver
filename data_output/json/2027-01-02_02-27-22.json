@@ -1,0 +1,121 @@
+{
+  "run_time": "2027-01-02 02:27:22",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/Ab8yiV6bJT82CVRKPaQQ3MA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-02 02:27:22",
+      "pub_time": "2027-01-02 00:27:26",
+      "publication": "The Associated Press",
+      "author": "Aamer Madhani, Samy Magdy, Sam Mednick, and Konstantin Toropin",
+      "headline": "U.S. and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates again, MORE COVERAGE",
+      "article_headline": "The US embassy in the Saudi capital is on fire after being struck in attack, 2 officials say"
+    },
+    {
+      "link": "https://apple.news/AayGeBA22QrmZp_6puVOnGg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-02 02:27:22",
+      "pub_time": "2027-01-02 00:28:28",
+      "publication": "Axios",
+      "author": "Andrew Solender",
+      "headline": "Iran, AI and insulin: House Democrats plot their first 25 votes back in power",
+      "article_headline": "Iran, AI and insulin: House Democrats plot their first 25 votes back in power"
+    },
+    {
+      "link": "https://apple.news/A39HsFLyOQ9uLV8AW11yfog",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-02 02:27:22",
+      "pub_time": "2027-01-02 00:29:04",
+      "publication": "NPR",
+      "author": "Eliana Aponte Tobar and Eyder Peralta",
+      "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "article_headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-02 02:27:22",
+      "pub_time": "2027-01-02 00:29:44",
+      "publication": "Slate",
+      "author": "Dan Kois",
+      "headline": "This Icelandic-style yogurt has taken over U.S. supermarkets. But not all brands are what they seem.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-02 02:27:22",
+      "pub_time": "2027-01-01 19:29:57",
+      "publication": "Entertainment Weekly",
+      "author": "Raechal Shewfelt",
+      "headline": "Jessica Alba to pay ex-husband Cash Warren half of her acting pension for life following divorce",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AZBDimx_eRgGZNgcACsvYMA",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-02 02:27:22",
+      "pub_time": "2027-01-01 22:29:57",
+      "publication": "Reuters",
+      "author": "Steve Gorman, Lisa Baertlein, and Renee Hickman",
+      "headline": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "article_headline": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens"
+    },
+    {
+      "link": "https://apple.news/AKCUjM7qPRxmMjI1yAHYzWw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2027-01-02 02:27:22",
+      "pub_time": "",
+      "publication": "Entertainment Weekly",
+      "author": "",
+      "headline": "Oscar winner shares rare ‘embarrassing’ photos of her teenage son while celebrating his 17th birthday on New Year's Eve, Shelby Stivale",
+      "article_headline": "Oscar winner shares rare ‘embarrassing’ photos of her teenage son while celebrating his 17th birthday on New Year's Eve"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-02 02:27:22",
+      "pub_time": "",
+      "publication": "The Washington Post",
+      "author": "",
+      "headline": "Five things therapists wish you’d stop saying to your adult kids, Anna Borges",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-02 02:27:22",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The three health habits that could give you 13 more years without dementia",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2027-01-02 02:27:22",
+      "pub_time": "",
+      "publication": "Consumer Reports",
+      "author": "",
+      "headline": "Popular cars to avoid — and what to buy instead",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
