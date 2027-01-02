@@ -1,0 +1,52 @@
+{
+  "run_time": "2027-01-02 04:31:30",
+  "story_count": 4,
+  "stories": [
+    {
+      "link": "https://apple.news/AayGeBA22QrmZp_6puVOnGg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-02 04:31:30",
+      "pub_time": "2027-01-02 04:09:02",
+      "publication": "Axios",
+      "author": "Andrew Solender",
+      "headline": "Iran, AI, and insulin: House Democrats plot their first 25 votes back in power",
+      "article_headline": "Iran, AI, and insulin: House Democrats plot their first 25 votes back in power"
+    },
+    {
+      "link": "https://apple.news/A39HsFLyOQ9uLV8AW11yfog",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-02 04:31:30",
+      "pub_time": "2027-01-02 04:09:45",
+      "publication": "NPR",
+      "author": "Eliana Aponte Tobar and Eyder Peralta",
+      "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "article_headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-02 04:31:30",
+      "pub_time": "2027-01-02 04:10:23",
+      "publication": "Slate",
+      "author": "Dan Kois",
+      "headline": "This Icelandic-style yogurt has taken over U.S. supermarkets. But not all brands are what they seem.",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-02 04:31:30",
+      "pub_time": "",
+      "publication": "Vogue",
+      "author": "",
+      "headline": "2027 Haircut Trends: 7 Looks That Will Be Everywhere, Audrey Noble",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
