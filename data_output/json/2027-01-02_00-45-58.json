@@ -1,0 +1,109 @@
+{
+  "run_time": "2027-01-02 00:45:58",
+  "story_count": 9,
+  "stories": [
+    {
+      "link": "https://apple.news/Ab8yiV6bJT82CVRKPaQQ3MA",
+      "rank": 1,
+      "section": "top",
+      "run_time": "2027-01-02 00:45:58",
+      "pub_time": "2027-01-01 23:46:02",
+      "publication": "The Associated Press",
+      "author": "Aamer Madhani, Samy Magdy, Sam Mednick, and Konstantin Toropin",
+      "headline": "U.S. and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates again, MORE COVERAGE",
+      "article_headline": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew"
+    },
+    {
+      "link": "https://apple.news/AayGeBA22QrmZp_6puVOnGg",
+      "rank": 2,
+      "section": "top",
+      "run_time": "2027-01-02 00:45:58",
+      "pub_time": "2027-01-01 23:47:04",
+      "publication": "Axios",
+      "author": "Andrew Solender",
+      "headline": "Iran, AI and insulin: House Democrats plot their first 25 votes back in power",
+      "article_headline": "Iran, AI and insulin: House Democrats plot their first 25 votes back in power"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-02 00:45:58",
+      "pub_time": "",
+      "publication": "Vogue",
+      "author": "",
+      "headline": "2027 Haircut Trends: 7 Looks That Will Be Everywhere, Audrey Noble",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AnExGI6SXSJScOWrQcGnWWQ",
+      "rank": 4,
+      "section": "top",
+      "run_time": "2027-01-02 00:45:58",
+      "pub_time": "2027-01-01 10:51:30",
+      "publication": "People",
+      "author": "Victoria Edel",
+      "headline": "Ice-T, 68, and Coco Austin, 47, Celebrate 26 Years of Marriage: ‘The Perfect Man for Me’",
+      "article_headline": "Ice-T, 68, and Coco Austin, 47, Celebrate 26 Years of Marriage: ‘The Perfect Man for Me’"
+    },
+    {
+      "link": "https://apple.news/AV73O8wZITxqP1RpeSM_-rw",
+      "rank": 5,
+      "section": "top",
+      "run_time": "2027-01-02 00:45:58",
+      "pub_time": "2026-12-29 00:52:12",
+      "publication": "Complex",
+      "author": "Bernadette Giacomazzo",
+      "headline": "Jennifer Lopez Shows Off $293K Cartier Ring Reportedly From A-Rod in Christmas Photos",
+      "article_headline": "Jennifer Lopez Shows Off $293K Cartier Ring Reportedly From A-Rod in Christmas Photos"
+    },
+    {
+      "link": "https://apple.news/A3BLktb9rTfCqvWn09691iA",
+      "rank": 6,
+      "section": "top",
+      "run_time": "2027-01-02 00:45:58",
+      "pub_time": "2027-01-01 00:52:59",
+      "publication": "9to5Mac",
+      "author": "",
+      "headline": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
+      "article_headline": "HBO Max, Paramount+ subscribers can now access select shows from both streamers"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-02 00:45:58",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 2,
+      "section": "reader_favorites",
+      "run_time": "2027-01-02 00:45:58",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Can dementia patients regain clarity? What scientists know about “terminal lucidity.”",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "reader_favorites",
+      "run_time": "2027-01-02 00:45:58",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "The surprising real cause of prediabetes — and how to reverse it",
+      "article_headline": "",
+      "link_status": "P"
+    }
+  ]
+}
