@@ -1,0 +1,122 @@
+{
+  "run_time": "2027-01-01 20:06:48",
+  "story_count": 10,
+  "stories": [
+    {
+      "link": "https://apple.news/AiW2BE-zIQDKuDCqYmrch4A",
+      "rank": 1,
+      "section": "trending",
+      "run_time": "2027-01-01 20:06:48",
+      "pub_time": "2027-01-01 14:09:13",
+      "publication": "BuzzFeed",
+      "author": "Jeremy Hayes",
+      "headline": "Graveyard Shift Employees Are Sharing Their \"Nobody Believes Me\" Stories, And I Have Chills All Over My Body",
+      "article_headline": "Graveyard Shift Employees Are Sharing Their \"Nobody Believes Me\" Stories, And I Have Chills All Over My Body"
+    },
+    {
+      "link": "https://apple.news/ARxnsyol5QAWD3RWCwS0RTQ",
+      "rank": 2,
+      "section": "trending",
+      "run_time": "2027-01-01 20:06:48",
+      "pub_time": "2027-01-01 12:09:59",
+      "publication": "TheStreet",
+      "author": "Faizan Farooque and Celine Provini",
+      "headline": "Ford sends clear message to Americans priced out of trucks",
+      "article_headline": "Ford sends clear message to Americans priced out of trucks"
+    },
+    {
+      "link": "",
+      "rank": 3,
+      "section": "trending",
+      "run_time": "2027-01-01 20:06:48",
+      "pub_time": "2026-12-31 20:10:37",
+      "publication": "",
+      "author": "Jennifer Fields",
+      "headline": "The 6 biggest changes to medical advice this year",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AJDfugNyWQpqgYZa8AsYOYA",
+      "rank": 4,
+      "section": "trending",
+      "run_time": "2027-01-01 20:06:48",
+      "pub_time": "2027-01-01 09:10:37",
+      "publication": "Good Housekeeping",
+      "author": "Lauren O’Connor, M.S., R.D.N.",
+      "headline": "The Surprising Superfood Everyone Over 50 Should Be Eating",
+      "article_headline": "The Surprising Superfood Everyone Over 50 Should Be Eating"
+    },
+    {
+      "link": "",
+      "rank": 1,
+      "section": "reader_favorites",
+      "run_time": "2027-01-01 20:06:48",
+      "pub_time": "",
+      "publication": "BBC Science Focus Magazine",
+      "author": "",
+      "headline": "Five ways to catch a liar, according to science",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 20:06:48",
+      "pub_time": "",
+      "publication": "FOOD & WINE",
+      "author": "",
+      "headline": "These 4 Common Habits Are Ruining Your Morning Cup of Coffee — Here’s What to Do Instead, Yumi Tallud",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 20:06:48",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Serious Eats, RECIPE, 10 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 20:06:48",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Southern Living, RECIPE, 5 minutes",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "",
+      "rank": "plus",
+      "section": "top",
+      "run_time": "2027-01-01 20:06:48",
+      "pub_time": "",
+      "publication": "",
+      "author": "",
+      "headline": "Bon Appétit, RECIPE",
+      "article_headline": "",
+      "link_status": "P"
+    },
+    {
+      "link": "https://apple.news/AUZgyWLt1S5a2C480P1Ej6A",
+      "rank": 3,
+      "section": "top",
+      "run_time": "2027-01-01 20:06:48",
+      "pub_time": "2027-01-01 12:11:47",
+      "publication": "TheStreet",
+      "author": "Damilola Esebame",
+      "headline": "Mark Cuban issues a stark warning about Medicare for All",
+      "article_headline": "Mark Cuban issues a stark warning about Medicare for All"
+    }
+  ]
+}
